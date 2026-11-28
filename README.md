@@ -490,6 +490,14 @@ Letting the calculation
 which is not forced cancellation, lowered the stale share of busy GPU time in
 all 16 cells measured on one shared desktop card. The kept results were not
 fresher in general.
+A
+[queue depth study](https://github.com/T92T1914/adaptive-timing-engine/blob/6a66138ab4ef3e0cf27b53df8e120937b2b44fd4/docs/gpu-queue-depth.md)
+varies how many chunks of that calculation stay queued on one CUDA stream, on one
+card. Its runs show fewer synchronizes per pass at greater depth. The median time
+from a newer request to the end of a stopped pass was longer with every chunk
+queued than with at most one. Against predictions committed beforehand, 596 of
+960 predicted cells miss by more than 25 percent. No queued chunk is removed, and
+nothing there is a latency bound.
 These studies do not establish real time guarantees or a validated model of
 human behavior.
 
