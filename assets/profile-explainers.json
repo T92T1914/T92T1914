@@ -264,7 +264,7 @@
         "footer": "Preview checks and native acceptance remain separate.",
         "essential_text": "Named surface, text and focus roles map to each platform's package. Preview behavior does not establish native installation, restart persistence or complete host compatibility.",
         "page": "https://t92t1914.github.io/clair-obscur-themes/",
-        "composition": "semantic role to host-field mappings",
+        "composition": "semantic role to host field mappings",
         "renderer": "project-specific",
         "figure_class": "conceptual mechanism",
         "alt": "Chrome adapter mapping shows canvas to frame, panel to toolbar and text to tab_text, followed by distinct package, browser preview and native acceptance boundaries."
@@ -2120,7 +2120,7 @@
       "wide": {
         "width": 1800,
         "height": 1549,
-        "composition": "semantic role to host-field mappings",
+        "composition": "semantic role to host field mappings",
         "labels": [
           {
             "text": "Clair and Obscur",
@@ -2133,12 +2133,12 @@
             ]
           },
           {
-            "text": "SEMANTIC ROLE TO HOST-FIELD MAPPINGS",
+            "text": "SEMANTIC ROLE TO HOST FIELD MAPPINGS",
             "size": 42,
             "bounds": [
               60.0,
               149.93925781250005,
-              972.921875,
+              966.40625,
               216.00312499999995
             ]
           },
@@ -2366,7 +2366,7 @@
       "narrow": {
         "width": 960,
         "height": 2258,
-        "composition": "semantic role to host-field mappings",
+        "composition": "semantic role to host field mappings",
         "labels": [
           {
             "text": "Clair and Obscur",
@@ -2379,12 +2379,12 @@
             ]
           },
           {
-            "text": "SEMANTIC ROLE TO HOST-FIELD\nMAPPINGS",
+            "text": "SEMANTIC ROLE TO HOST FIELD\nMAPPINGS",
             "size": 42,
             "bounds": [
               60.0,
               153.08515625000018,
-              735.921875,
+              729.40625,
               285.2128906250002
             ]
           },
@@ -2961,7 +2961,7 @@
     "fonttools": "4.63.0"
   },
   "inputs_sha256_lf": {
-    "assets/profile-explainers-input.json": "f08cde1e2888796d4d3b3c91b9f952f40ab6a99cd5deea99a7b0a6399d651d0b",
+    "assets/profile-explainers-input.json": "1e3c5cb8f0721cb28a100352879bae6f93688d391e25e10ed02437e6e772c4d7",
     "assets/profile-figure-tokens.json": "65e87d918e76744e0c222c3db1452e149091affabad37764531a79bcbf6fe81f",
     "scripts/render_project_explainers.py": "fc251bb957f83a0a4ad778375734b824d28720b1569a7450c56dd6326e108b10",
     "scripts/profile_mechanisms.py": "36489ab1ce3df44f0a8b278d8c616f65b04b5aad1609417a758b08ecbfcaeb0d",
@@ -3000,10 +3000,10 @@
     "assets/explainers/adaptive-obscur-wide.svg": "58ed18e3ec40963a5189516324dc6cf7fcd596064642c6c9161ab70361ddc15e",
     "assets/explainers/adaptive-obscur-narrow.png": "375859208a361150eccf869388c6c6da9556b2e2fc0119f5b942bf2358728828",
     "assets/explainers/adaptive-obscur-narrow.svg": "fff63f615bcf3c625996cbd7e061ff33ab34ed6ef23c443f81af7321f603190c",
-    "assets/explainers/themes-obscur-wide.png": "e15a89fbdbc776f5992afc43b52284df5f9e57364046306045d4e0d6310bc116",
-    "assets/explainers/themes-obscur-wide.svg": "cc387aed56efd710acc0f32f94271c7f3fba43f8a79c24ced7d9ef96afb2cdf2",
-    "assets/explainers/themes-obscur-narrow.png": "b3f0ad6ed38c34c1a1edb03b356a3e58e28a8c0cbc76fc25e52793b3cb7aa32b",
-    "assets/explainers/themes-obscur-narrow.svg": "13a2e8ca1094a38a485ad2a04a541be68df96c3076d005ca55e3ced363e13ef6",
+    "assets/explainers/themes-obscur-wide.png": "cc8864425c43b98797bd5620455a644df22d2068a29645ca8af764eca8009ad6",
+    "assets/explainers/themes-obscur-wide.svg": "bcc525418afe7e014f406c40be94bbcbdbb7c972bd361465d7d7972cc55fe9e0",
+    "assets/explainers/themes-obscur-narrow.png": "0d7bd5e4b55fd2fec12e91bfa4ebe97f4d3b10a4bd06bc645450181bbe640a15",
+    "assets/explainers/themes-obscur-narrow.svg": "b26cfad3f6c3c0550ce2542c84aaf50db16c10aac16833c4e24ad0cf1c58a513",
     "assets/explainers/calendar-obscur-wide.png": "49f0c1851ad77b84c4ebe1589691191769f075186d79745bb9705d2009e0cca2",
     "assets/explainers/calendar-obscur-wide.svg": "8bb7d9ac985417c09cb188449deef73e17122965530231ca91c9e1522e29859a",
     "assets/explainers/calendar-obscur-narrow.png": "619b22830b1ce63493f33f89c39a1af48a5f85d764e4c7c410ba78f2b1c3553c",

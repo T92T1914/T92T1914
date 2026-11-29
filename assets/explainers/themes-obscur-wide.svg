@@ -6,7 +6,7 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:description>{"kind": "conceptual mechanism", "new_project_execution": false, "project": {"alt": "Chrome adapter mapping shows canvas to frame, panel to toolbar and text to tab_text, followed by distinct package, browser preview and native acceptance boundaries.", "composition": "semantic role to host-field mappings", "essential_text": "Named surface, text and focus roles map to each platform's package. Preview behavior does not establish native installation, restart persistence or complete host compatibility.", "figure_class": "conceptual mechanism", "footer": "Preview checks and native acceptance remain separate.", "id": "themes", "page": "https://t92t1914.github.io/clair-obscur-themes/", "renderer": "project-specific", "repository": "clair-obscur-themes", "source_paths": ["README.md", "docs/acceptance.md", "tokens.json", "tokens-monochrome.json", "themeforge/chrome.py"], "source_revision": "bfe50ba72860da600cd3923a9a454c79c158ba37", "title": "Clair and Obscur"}}</dc:description>
+    <dc:description>{"kind": "conceptual mechanism", "new_project_execution": false, "project": {"alt": "Chrome adapter mapping shows canvas to frame, panel to toolbar and text to tab_text, followed by distinct package, browser preview and native acceptance boundaries.", "composition": "semantic role to host field mappings", "essential_text": "Named surface, text and focus roles map to each platform's package. Preview behavior does not establish native installation, restart persistence or complete host compatibility.", "figure_class": "conceptual mechanism", "footer": "Preview checks and native acceptance remain separate.", "id": "themes", "page": "https://t92t1914.github.io/clair-obscur-themes/", "renderer": "project-specific", "repository": "clair-obscur-themes", "source_paths": ["README.md", "docs/acceptance.md", "tokens.json", "tokens-monochrome.json", "themeforge/chrome.py"], "source_revision": "bfe50ba72860da600cd3923a9a454c79c158ba37", "title": "Clair and Obscur"}}</dc:description>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -484,7 +484,7 @@ z
     </g>
    </g>
    <g id="text_2">
-    <!-- SEMANTIC ROLE TO HOST-FIELD MAPPINGS -->
+    <!-- SEMANTIC ROLE TO HOST FIELD MAPPINGS -->
     <g style="fill: #ffffff" transform="translate(43.2 142.717795) scale(0.3024 -0.3024)">
      <defs>
       <path id="Inter-SemiBold-18d" d="M 2103 -72 
@@ -731,13 +731,6 @@ L 1303 0
 L 469 0 
 z
 " transform="scale(0.015625)"/>
-      <path id="Inter-SemiBold-5bf" d="M 2534 2659 
-L 2534 1987 
-L 441 1987 
-L 441 2659 
-L 2534 2659 
-z
-" transform="scale(0.015625)"/>
       <path id="Inter-SemiBold-89" d="M 469 0 
 L 469 4656 
 L 3450 4656 
@@ -844,21 +837,21 @@ z
      <use xlink:href="#Inter-SemiBold-141" transform="translate(1083 0)"/>
      <use xlink:href="#Inter-SemiBold-18d" transform="translate(1159.859375 0)"/>
      <use xlink:href="#Inter-SemiBold-19b" transform="translate(1224.21875 0)"/>
-     <use xlink:href="#Inter-SemiBold-5bf" transform="translate(1284.328125 0)"/>
-     <use xlink:href="#Inter-SemiBold-89" transform="translate(1330.859375 0)"/>
-     <use xlink:href="#Inter-SemiBold-c5" transform="translate(1389.65625 0)"/>
-     <use xlink:href="#Inter-SemiBold-5f" transform="translate(1417.34375 0)"/>
-     <use xlink:href="#Inter-SemiBold-119" transform="translate(1477.890625 0)"/>
-     <use xlink:href="#Inter-SemiBold-54" transform="translate(1534.4375 0)"/>
-     <use xlink:href="#Inter-SemiBold-6f1" transform="translate(1606.65625 0)"/>
-     <use xlink:href="#Inter-SemiBold-124" transform="translate(1631.859375 0)"/>
-     <use xlink:href="#Inter-SemiBold-2" transform="translate(1724.09375 0)"/>
-     <use xlink:href="#Inter-SemiBold-177" transform="translate(1796.84375 0)"/>
-     <use xlink:href="#Inter-SemiBold-177" transform="translate(1861.34375 0)"/>
-     <use xlink:href="#Inter-SemiBold-c5" transform="translate(1925.84375 0)"/>
-     <use xlink:href="#Inter-SemiBold-12c" transform="translate(1953.53125 0)"/>
-     <use xlink:href="#Inter-SemiBold-8d" transform="translate(2029.453125 0)"/>
-     <use xlink:href="#Inter-SemiBold-18d" transform="translate(2104.359375 0)"/>
+     <use xlink:href="#Inter-SemiBold-6f1" transform="translate(1290.234375 0)"/>
+     <use xlink:href="#Inter-SemiBold-89" transform="translate(1315.4375 0)"/>
+     <use xlink:href="#Inter-SemiBold-c5" transform="translate(1374.234375 0)"/>
+     <use xlink:href="#Inter-SemiBold-5f" transform="translate(1401.921875 0)"/>
+     <use xlink:href="#Inter-SemiBold-119" transform="translate(1462.46875 0)"/>
+     <use xlink:href="#Inter-SemiBold-54" transform="translate(1519.015625 0)"/>
+     <use xlink:href="#Inter-SemiBold-6f1" transform="translate(1591.234375 0)"/>
+     <use xlink:href="#Inter-SemiBold-124" transform="translate(1616.4375 0)"/>
+     <use xlink:href="#Inter-SemiBold-2" transform="translate(1708.671875 0)"/>
+     <use xlink:href="#Inter-SemiBold-177" transform="translate(1781.421875 0)"/>
+     <use xlink:href="#Inter-SemiBold-177" transform="translate(1845.921875 0)"/>
+     <use xlink:href="#Inter-SemiBold-c5" transform="translate(1910.421875 0)"/>
+     <use xlink:href="#Inter-SemiBold-12c" transform="translate(1938.109375 0)"/>
+     <use xlink:href="#Inter-SemiBold-8d" transform="translate(2014.03125 0)"/>
+     <use xlink:href="#Inter-SemiBold-18d" transform="translate(2088.9375 0)"/>
     </g>
    </g>
    <g id="text_3">

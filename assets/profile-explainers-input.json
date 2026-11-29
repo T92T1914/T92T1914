@@ -261,7 +261,7 @@
       "footer": "Preview checks and native acceptance remain separate.",
       "essential_text": "Named surface, text and focus roles map to each platform's package. Preview behavior does not establish native installation, restart persistence or complete host compatibility.",
       "page": "https://t92t1914.github.io/clair-obscur-themes/",
-      "composition": "semantic role to host-field mappings",
+      "composition": "semantic role to host field mappings",
       "renderer": "project-specific",
       "figure_class": "conceptual mechanism",
       "alt": "Chrome adapter mapping shows canvas to frame, panel to toolbar and text to tab_text, followed by distinct package, browser preview and native acceptance boundaries."
