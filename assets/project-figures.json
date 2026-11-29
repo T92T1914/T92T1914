@@ -10,7 +10,7 @@
     },
     "solver": {
       "repository": "T92T1914/exact-blackjack-solver",
-      "revision": "c5fa104375fca65404cfdf2ddda015d9eb6a54a2",
+      "revision": "7cd97b5d686089a429b7c31dd610b3f7a034ede5",
       "figure_record": "docs/ace-terminal-reuse-figure.json",
       "scope": "One qualified H17 ace calculation with complete original action values at 82,780 states under the unchanged 100,000 cap. Not a latency comparison or larger-shoe guarantee."
     }
@@ -39,9 +39,9 @@
     },
     {
       "path": "assets/ace-terminal-reuse-obscur.png",
-      "sha256": "45fb44d6215538211af85a3207146c636b73e998d0c74e6fd43a881458cfd518",
+      "sha256": "a12e1b8b9667cdb32438beb98bfefe41f1b6104237ec47fa3f9f8ef5a2a97aa9",
       "width": 1440,
-      "height": 720,
+      "height": 912,
       "project": "solver"
     }
   ]

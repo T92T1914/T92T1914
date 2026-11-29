@@ -279,13 +279,13 @@ are separate from the original approximate split route.
   </picture>
 </a>
 
-<a href="https://github.com/T92T1914/exact-blackjack-solver/blob/4f2128eb9692bade742e6684ddc27919b2c63633/docs/visual-example.md">
+<a href="https://github.com/T92T1914/exact-blackjack-solver/blob/7cd97b5d686089a429b7c31dd610b3f7a034ede5/docs/visual-example.md">
   <picture>
-    <source media="(min-width: 1024px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/T92T1914/exact-blackjack-solver/4f2128eb9692bade742e6684ddc27919b2c63633/docs/blackjack-composition-obscur-wide.png">
-    <source media="(min-width: 1024px) and (prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/T92T1914/exact-blackjack-solver/4f2128eb9692bade742e6684ddc27919b2c63633/docs/blackjack-composition-clair-wide.png">
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/T92T1914/exact-blackjack-solver/4f2128eb9692bade742e6684ddc27919b2c63633/docs/blackjack-composition-obscur.png">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/T92T1914/exact-blackjack-solver/4f2128eb9692bade742e6684ddc27919b2c63633/docs/blackjack-composition-clair.png">
-    <img src="https://raw.githubusercontent.com/T92T1914/exact-blackjack-solver/4f2128eb9692bade742e6684ddc27919b2c63633/docs/blackjack-composition-clair.png" alt="Two recorded hard 16 hands against a dealer ten. Ten and six prefers hit, while eight, five and three prefers stand. Both expected returns are negative. The exact hit and stand examples are separate from the original approximate split path." width="900">
+    <source media="(min-width: 1024px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/T92T1914/exact-blackjack-solver/7cd97b5d686089a429b7c31dd610b3f7a034ede5/docs/blackjack-composition-obscur-wide.png">
+    <source media="(min-width: 1024px) and (prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/T92T1914/exact-blackjack-solver/7cd97b5d686089a429b7c31dd610b3f7a034ede5/docs/blackjack-composition-clair-wide.png">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/T92T1914/exact-blackjack-solver/7cd97b5d686089a429b7c31dd610b3f7a034ede5/docs/blackjack-composition-obscur.png">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/T92T1914/exact-blackjack-solver/7cd97b5d686089a429b7c31dd610b3f7a034ede5/docs/blackjack-composition-clair.png">
+    <img src="https://raw.githubusercontent.com/T92T1914/exact-blackjack-solver/7cd97b5d686089a429b7c31dd610b3f7a034ede5/docs/blackjack-composition-clair.png" alt="Two recorded hard 16 hands against a dealer ten. Ten and six prefers hit, while eight, five and three prefers stand. Both expected returns are negative. The exact hit and stand examples are separate from the original approximate split path." width="900">
   </picture>
 </a>
 
