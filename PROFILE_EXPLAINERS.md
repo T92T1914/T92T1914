@@ -1,8 +1,8 @@
 # Project specific explanations
 
 Each visible profile figure uses the structure that explains its project. The
-shared Obscur palette connects tensor groups, reward bars, decision comparisons,
-timelines, an evidence passport and file examples without imposing one layout.
+shared Obscur palette connects tensor groups, decision comparisons, timelines, an
+evidence passport and file examples without imposing one layout.
 Each project section also supplies ordinary text and full size/source links.
 
 | Project | Profile explanation | What its webpage adds |
