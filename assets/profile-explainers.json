@@ -127,27 +127,27 @@
         "reused_artifacts": {
           "wide.png": {
             "repository": "exact-blackjack-solver",
-            "revision": "4f2128eb9692bade742e6684ddc27919b2c63633",
+            "revision": "7cd97b5d686089a429b7c31dd610b3f7a034ede5",
             "path": "docs/blackjack-composition-obscur-wide.png",
-            "sha256": "a53111c32b57e1961576cf0799ba298f7b23723186feea0870a85dd8efa8a503"
+            "sha256": "9a46905986d8abede0e8f0b5c3c8cd72ad9358beb3ec4b4f8eaa31d5f84547ed"
           },
           "wide.svg": {
             "repository": "exact-blackjack-solver",
-            "revision": "4f2128eb9692bade742e6684ddc27919b2c63633",
+            "revision": "7cd97b5d686089a429b7c31dd610b3f7a034ede5",
             "path": "docs/blackjack-composition-obscur-wide.svg",
-            "sha256": "1dc0445b52208ec81fdc330a50cd0dcf3489a50013380da7b6a5c8866ac19461"
+            "sha256": "05dbb6d16793cd19ad5897e86c93088a92c1f26cb2bc286bea697a155721951b"
           },
           "narrow.png": {
             "repository": "exact-blackjack-solver",
-            "revision": "4f2128eb9692bade742e6684ddc27919b2c63633",
+            "revision": "7cd97b5d686089a429b7c31dd610b3f7a034ede5",
             "path": "docs/blackjack-composition-obscur.png",
-            "sha256": "cdb1aacf8b3bb2b84cda0a058f34344bed6a449a2f3992168e38c34032434e5a"
+            "sha256": "74995f455490f7a3242c4a8fb9f792519b1c76442f42b0818998b5096066a4d2"
           },
           "narrow.svg": {
             "repository": "exact-blackjack-solver",
-            "revision": "4f2128eb9692bade742e6684ddc27919b2c63633",
+            "revision": "7cd97b5d686089a429b7c31dd610b3f7a034ede5",
             "path": "docs/blackjack-composition-obscur.svg",
-            "sha256": "538b3bfc37051607f89d36488ca33e677b5d5753c90e2d5f552c5613db8d65d4"
+            "sha256": "e2840848023d58bc71f811cc40be99e1c770cbe6b9431c05b921e26f54035696"
           }
         },
         "alt": "Two hard-16 hands against a dealer ten have different remaining-card compositions and exact hit/stand expected returns. Hit 10 plus 6 and stand on 8 plus 5 plus 3; both returns remain negative."
@@ -889,43 +889,43 @@
     "solver": {
       "wide": {
         "width": 1800,
-        "height": 1280,
+        "height": 1471,
         "kind": "retained numerical figure",
         "composition": "paired composition and expected-return comparison",
         "reused_exact_bytes": true,
         "provenance": {
           "wide.png": {
             "repository": "exact-blackjack-solver",
-            "revision": "4f2128eb9692bade742e6684ddc27919b2c63633",
+            "revision": "7cd97b5d686089a429b7c31dd610b3f7a034ede5",
             "path": "docs/blackjack-composition-obscur-wide.png",
-            "sha256": "a53111c32b57e1961576cf0799ba298f7b23723186feea0870a85dd8efa8a503"
+            "sha256": "9a46905986d8abede0e8f0b5c3c8cd72ad9358beb3ec4b4f8eaa31d5f84547ed"
           },
           "wide.svg": {
             "repository": "exact-blackjack-solver",
-            "revision": "4f2128eb9692bade742e6684ddc27919b2c63633",
+            "revision": "7cd97b5d686089a429b7c31dd610b3f7a034ede5",
             "path": "docs/blackjack-composition-obscur-wide.svg",
-            "sha256": "1dc0445b52208ec81fdc330a50cd0dcf3489a50013380da7b6a5c8866ac19461"
+            "sha256": "05dbb6d16793cd19ad5897e86c93088a92c1f26cb2bc286bea697a155721951b"
           }
         }
       },
       "narrow": {
         "width": 960,
-        "height": 2080,
+        "height": 2452,
         "kind": "retained numerical figure",
         "composition": "paired composition and expected-return comparison",
         "reused_exact_bytes": true,
         "provenance": {
           "narrow.png": {
             "repository": "exact-blackjack-solver",
-            "revision": "4f2128eb9692bade742e6684ddc27919b2c63633",
+            "revision": "7cd97b5d686089a429b7c31dd610b3f7a034ede5",
             "path": "docs/blackjack-composition-obscur.png",
-            "sha256": "cdb1aacf8b3bb2b84cda0a058f34344bed6a449a2f3992168e38c34032434e5a"
+            "sha256": "74995f455490f7a3242c4a8fb9f792519b1c76442f42b0818998b5096066a4d2"
           },
           "narrow.svg": {
             "repository": "exact-blackjack-solver",
-            "revision": "4f2128eb9692bade742e6684ddc27919b2c63633",
+            "revision": "7cd97b5d686089a429b7c31dd610b3f7a034ede5",
             "path": "docs/blackjack-composition-obscur.svg",
-            "sha256": "538b3bfc37051607f89d36488ca33e677b5d5753c90e2d5f552c5613db8d65d4"
+            "sha256": "e2840848023d58bc71f811cc40be99e1c770cbe6b9431c05b921e26f54035696"
           }
         }
       }
@@ -2961,7 +2961,7 @@
     "fonttools": "4.63.0"
   },
   "inputs_sha256_lf": {
-    "assets/profile-explainers-input.json": "5d6e1e2c03c12ec4f6ca93aa4ee5a1d01c7cde6ecc97284a5cbe3eaf04074331",
+    "assets/profile-explainers-input.json": "f08cde1e2888796d4d3b3c91b9f952f40ab6a99cd5deea99a7b0a6399d651d0b",
     "assets/profile-figure-tokens.json": "65e87d918e76744e0c222c3db1452e149091affabad37764531a79bcbf6fe81f",
     "scripts/render_project_explainers.py": "fc251bb957f83a0a4ad778375734b824d28720b1569a7450c56dd6326e108b10",
     "scripts/profile_mechanisms.py": "36489ab1ce3df44f0a8b278d8c616f65b04b5aad1609417a758b08ecbfcaeb0d",
@@ -2980,10 +2980,10 @@
     "assets/explainers/mcts-obscur-wide.svg": "5d58c87608a8b4415d39698cdf81e2b18f57318db47b73cf13ae62c0d62fbda3",
     "assets/explainers/mcts-obscur-narrow.png": "9c1ecb602abb369d48c4823b86c275764ba46fe59e96ed81778d08b3d829f732",
     "assets/explainers/mcts-obscur-narrow.svg": "903d528061098e1223502a56eb0509152ac435f195f7af8666f30c5f247f00c4",
-    "assets/explainers/solver-obscur-wide.png": "a53111c32b57e1961576cf0799ba298f7b23723186feea0870a85dd8efa8a503",
-    "assets/explainers/solver-obscur-wide.svg": "1dc0445b52208ec81fdc330a50cd0dcf3489a50013380da7b6a5c8866ac19461",
-    "assets/explainers/solver-obscur-narrow.png": "cdb1aacf8b3bb2b84cda0a058f34344bed6a449a2f3992168e38c34032434e5a",
-    "assets/explainers/solver-obscur-narrow.svg": "538b3bfc37051607f89d36488ca33e677b5d5753c90e2d5f552c5613db8d65d4",
+    "assets/explainers/solver-obscur-wide.png": "9a46905986d8abede0e8f0b5c3c8cd72ad9358beb3ec4b4f8eaa31d5f84547ed",
+    "assets/explainers/solver-obscur-wide.svg": "05dbb6d16793cd19ad5897e86c93088a92c1f26cb2bc286bea697a155721951b",
+    "assets/explainers/solver-obscur-narrow.png": "74995f455490f7a3242c4a8fb9f792519b1c76442f42b0818998b5096066a4d2",
+    "assets/explainers/solver-obscur-narrow.svg": "e2840848023d58bc71f811cc40be99e1c770cbe6b9431c05b921e26f54035696",
     "assets/explainers/atlas-obscur-wide.png": "f518fc9d5b2e6b99e6d52c7b923d146b532836f9787bd15157d22ecfa273f7a0",
     "assets/explainers/atlas-obscur-wide.svg": "5fc91d2ade9333dfb7cf09884da621b4a809b0cd707d55151416cd746e33fdb1",
     "assets/explainers/atlas-obscur-narrow.png": "1238cf1d77ce8d6e05d8435bab7e0f838e8139620cc2035b42ea8b6c7883a940",

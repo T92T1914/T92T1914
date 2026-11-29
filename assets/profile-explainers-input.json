@@ -124,27 +124,27 @@
       "reused_artifacts": {
         "wide.png": {
           "repository": "exact-blackjack-solver",
-          "revision": "4f2128eb9692bade742e6684ddc27919b2c63633",
+          "revision": "7cd97b5d686089a429b7c31dd610b3f7a034ede5",
           "path": "docs/blackjack-composition-obscur-wide.png",
-          "sha256": "a53111c32b57e1961576cf0799ba298f7b23723186feea0870a85dd8efa8a503"
+          "sha256": "9a46905986d8abede0e8f0b5c3c8cd72ad9358beb3ec4b4f8eaa31d5f84547ed"
         },
         "wide.svg": {
           "repository": "exact-blackjack-solver",
-          "revision": "4f2128eb9692bade742e6684ddc27919b2c63633",
+          "revision": "7cd97b5d686089a429b7c31dd610b3f7a034ede5",
           "path": "docs/blackjack-composition-obscur-wide.svg",
-          "sha256": "1dc0445b52208ec81fdc330a50cd0dcf3489a50013380da7b6a5c8866ac19461"
+          "sha256": "05dbb6d16793cd19ad5897e86c93088a92c1f26cb2bc286bea697a155721951b"
         },
         "narrow.png": {
           "repository": "exact-blackjack-solver",
-          "revision": "4f2128eb9692bade742e6684ddc27919b2c63633",
+          "revision": "7cd97b5d686089a429b7c31dd610b3f7a034ede5",
           "path": "docs/blackjack-composition-obscur.png",
-          "sha256": "cdb1aacf8b3bb2b84cda0a058f34344bed6a449a2f3992168e38c34032434e5a"
+          "sha256": "74995f455490f7a3242c4a8fb9f792519b1c76442f42b0818998b5096066a4d2"
         },
         "narrow.svg": {
           "repository": "exact-blackjack-solver",
-          "revision": "4f2128eb9692bade742e6684ddc27919b2c63633",
+          "revision": "7cd97b5d686089a429b7c31dd610b3f7a034ede5",
           "path": "docs/blackjack-composition-obscur.svg",
-          "sha256": "538b3bfc37051607f89d36488ca33e677b5d5753c90e2d5f552c5613db8d65d4"
+          "sha256": "e2840848023d58bc71f811cc40be99e1c770cbe6b9431c05b921e26f54035696"
         }
       },
       "alt": "Two hard-16 hands against a dealer ten have different remaining-card compositions and exact hit/stand expected returns. Hit 10 plus 6 and stand on 8 plus 5 plus 3; both returns remain negative."
