@@ -53,9 +53,9 @@ It predicts the large uploads within 14%, but it misses most of the smallest
 copies by 40% or more and overshoots the large stencil download by 84%. One
 fixed cost and one rate per byte cannot describe the complete calls of all three
 workloads, and its worst complete call miss is 50%. The project keeps every miss.
-A [forecast committed before a second CUDA run at generation 4](https://github.com/T92T1914/heterogeneous-batch-runtime/blob/bd29ccd4e08adb55ff06f0d042f38a074b8d2185/docs/cuda-gen4-results.md)
+A [forecast committed before a second CUDA run at PCIe generation 4](https://github.com/T92T1914/heterogeneous-batch-runtime/blob/bd29ccd4e08adb55ff06f0d042f38a074b8d2185/docs/cuda-gen4-results.md)
 predicted the uploads better with its terms per byte scaled by the ratio the
-pinned runs measured, and 53 of its 108 predictions missed by more than 25%.
+two pinned input runs measured, and 53 of its 108 predictions missed by more than 25%.
 GPU sanitizer and hardware counter acceptance remain open. HIP is not implemented.
 An optional [SYCL backend](https://github.com/T92T1914/heterogeneous-batch-runtime/blob/23de9b31fa89956fe2e8c278dcd601d656772424/docs/sycl.md)
 runs all three workloads on the RTX 4090 through the oneAPI CUDA backend, checked
