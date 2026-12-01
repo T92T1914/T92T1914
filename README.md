@@ -255,6 +255,13 @@ Installed calculation and replay commands preserve reusable records. The browser
 inspector reads saved results without calculation or upload. Same engine replay
 and independent mathematical checks remain different kinds of evidence.
 
+An optional compiled core in C++ covers the dealer distribution and the stand,
+hit and double values, not splits, and is tested against the Python route within
+`1e-12`. In one saved run on one desktop, Python took 32 to 80 times as long as
+the core on six cold requests, and the core took longer than Python on all six
+once Python's memo tables were filled.
+[Compiled core and its timings](https://github.com/T92T1914/exact-blackjack-solver/blob/8e19d3c0bde451acf3b5d83e07e660c21fd449a5/docs/compiled-core.md)
+
 [Explore the models](https://t92t1914.github.io/exact-blackjack-solver/#model-route) ·
 [Calculate and replay the H17 request](https://github.com/T92T1914/exact-blackjack-solver/blob/7cd97b5d686089a429b7c31dd610b3f7a034ede5/README.md#a-complete-h17-ace-calculation) ·
 [Read the completion evidence](https://github.com/T92T1914/exact-blackjack-solver/blob/259aa8aedf84510887d8dbf3e5bf928c1447458a/docs/ace-terminal-reuse.md)
