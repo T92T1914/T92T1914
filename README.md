@@ -257,10 +257,11 @@ and independent mathematical checks remain different kinds of evidence.
 
 An optional compiled core in C++ covers the dealer distribution and the stand,
 hit and double values, not splits, and is tested against the Python route within
-`1e-12`. In one saved run on one desktop, Python took 32 to 80 times as long as
-the core on six cold requests, and the core took longer than Python on all six
-once Python's memo tables were filled.
-[Compiled core and its timings](https://github.com/T92T1914/exact-blackjack-solver/blob/8e19d3c0bde451acf3b5d83e07e660c21fd449a5/docs/compiled-core.md)
+`1e-12`. In one saved run on one desktop, Python took 28 to 66 times as long as
+the core on six cold requests. On the same requests repeated, the core took longer
+on all six, by less than 5 percent on the dealer and about 7 times as long on the
+hands, where only the core's route checks its arguments.
+[Compiled core and its timings](https://github.com/T92T1914/exact-blackjack-solver/blob/9a3b5ee47efffaf20297444fcca519b3c522ed8f/docs/compiled-core.md)
 
 [Explore the models](https://t92t1914.github.io/exact-blackjack-solver/#model-route) ·
 [Calculate and replay the H17 request](https://github.com/T92T1914/exact-blackjack-solver/blob/7cd97b5d686089a429b7c31dd610b3f7a034ede5/README.md#a-complete-h17-ace-calculation) ·
