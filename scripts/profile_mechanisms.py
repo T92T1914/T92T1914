@@ -215,35 +215,37 @@ def adaptive(d):
 
 
 def atlas(d):
+    data=d.project['data']
     y=d.top
+    steps=data['steps']
+    gap=70
     if d.narrow:
-        d.text(60,y,'Source record -> observation',48,'SemiBold',width=840);y+=95
-        px,pw=60,840
+        w=840
+        for i,st in enumerate(steps):
+            top=y
+            ty=d.text(90,top+25,st['title'],46,'SemiBold',width=w-60)+15
+            ty=d.text(90,ty,st['big'],66,'Bold',width=w-60)+10
+            ty=d.text(90,ty,st['body'],42,role='muted',width=w-60)
+            d.panel(60,top,w,ty+30-top)
+            y=ty+30
+            if i<2:
+                d.arrow((480,y+5),(480,y+gap-10));y+=gap
     else:
-        d.box(60,y,590,'A credited source record','Locator, creator and inspection coverage.',h=280)
-        d.arrow((650,y+140),(810,y+140))
-        px,pw=850,890
-    d.panel(px,y,pw,750)
-    d.text(px+28,y+28,'Evidence passport',48,'Bold',width=pw-56)
-    d.text(px+28,y+108,'Independent fields, not one verified badge',32,role='muted',width=pw-56)
-    for i,label in enumerate(['Intake','Assertion','Time registration','Spatial registration','Availability','Rights']):
-        yy=y+250+i*77
-        d.text(px+28,yy,label,42,width=pw-290)
-        d.line((px+pw-230,yy+25),(px+pw-35,yy+25),dashed=True)
-    if not d.narrow:
-        d.text(60,y+330,'Clock roles',46,'SemiBold')
-        d.text(60,y+410,'Capture time\nPublication time\nPlayer relative time',40,width=600)
-        d.text(60,d.bottom+40,'A clock alone does not register a viewpoint.',38,role='muted',width=650)
-    y=max(y+810,d.bottom+60)
-    d.text(60,y,'Time and viewpoint may remain unknown.',44 if d.narrow else 46,
-           'SemiBold',width=d.w-120);y=d.bottom+45
-    if d.narrow:
-        d.text(60,y,'Capture / publication / player clocks have different roles.',42,width=840);y=d.bottom+50
-        d.box(60,y,840,'Documentary evidence','Inspect the source dossier and its limits.',h=330)
-        d.box(60,y+380,840,'Procedural illustration','Labeled separately. Not a source observation.',h=330,dashed=True)
-    else:
-        d.box(60,y,800,'Documentary evidence','Inspect the dossier and unresolved context.',h=330)
-        d.box(940,y,800,'Procedural illustration','Separate, explicitly labeled layer.',h=330,dashed=True)
+        w=(d.w-120-2*gap)//3
+        bottoms=[]
+        for i,st in enumerate(steps):
+            x=60+i*(w+gap)
+            ty=d.text(x+30,y+25,st['title'],46,'SemiBold',width=w-60)+15
+            ty=d.text(x+30,ty,st['big'],66,'Bold',width=w-60)+10
+            ty=d.text(x+30,ty,st['body'],42,role='muted',width=w-60)
+            bottoms.append(ty)
+        h=max(bottoms)+30-y
+        for i in range(3):
+            x=60+i*(w+gap)
+            d.panel(x,y,w,h)
+            if i<2:
+                d.arrow((x+w+8,y+h/2),(x+w+gap-8,y+h/2))
+        y=y+h
 
 
 def shipment(d):
