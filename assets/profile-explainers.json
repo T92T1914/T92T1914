@@ -394,10 +394,11 @@
         "source_revision": "25d367cd50f3413ad4e97132710dce5873e88f6b",
         "source_paths": [
           "README.md",
+          "docs/acceptance.md",
           "tokens-monochrome.json"
         ],
         "subtitle": "Two black and white appearances for applications, phone icons and a watch face.",
-        "footer": "All downloads are previews. Native acceptance depends on the application and its exact version.",
+        "footer": "All downloads are previews. Native acceptance is still open.",
         "essential_text": "Clair is a white background with black lettering and Obscur reverses it, with neutral gray for secondary text. Packages and previews cover Chrome, Edge, Brave, Firefox, Vivaldi, Opera GX, Equibop, Vencord and BetterDiscord, with phone icons and a Garmin watch face candidate. All downloads are previews.",
         "page": "https://t92t1914.github.io/clair-obscur-themes/",
         "composition": "Clair and Obscur palettes and the platforms they ship to",
@@ -458,7 +459,7 @@
             },
             {
               "head": "Also",
-              "body": "Phone icons and a Garmin watch face candidate."
+              "body": "Phone icons and a Garmin watch face candidate. All downloads are previews."
             }
           ]
         },
@@ -2546,7 +2547,7 @@
     "themes": {
       "wide": {
         "width": 1800,
-        "height": 1829,
+        "height": 1763,
         "composition": "Clair and Obscur palettes and the platforms they ship to",
         "labels": [
           {
@@ -2860,23 +2861,23 @@
             ]
           },
           {
-            "text": "Phone icons and a Garmin watch face candidate.",
+            "text": "Phone icons and a Garmin watch face candidate. All downloads are previews.",
             "size": 42,
             "bounds": [
               60.0,
               1540.1978515624996,
-              1035.59375,
+              1602.25,
               1606.2617187499995
             ]
           },
           {
-            "text": "All downloads are previews. Native acceptance depends on the application and its\nexact version.",
+            "text": "All downloads are previews. Native acceptance is still open.",
             "size": 42,
             "bounds": [
               60.0,
               1656.2617187499995,
-              1696.046875,
-              1788.3894531249996
+              1245.046875,
+              1722.3255859374995
             ]
           }
         ],
@@ -2960,7 +2961,7 @@
       },
       "narrow": {
         "width": 960,
-        "height": 2977,
+        "height": 2911,
         "composition": "Clair and Obscur palettes and the platforms they ship to",
         "labels": [
           {
@@ -3274,23 +3275,23 @@
             ]
           },
           {
-            "text": "Phone icons and a Garmin watch face\ncandidate.",
+            "text": "Phone icons and a Garmin watch face\ncandidate. All downloads are previews.",
             "size": 42,
             "bounds": [
               60.0,
               2556.5353515625,
-              814.59375,
+              835.65625,
               2688.6630859375
             ]
           },
           {
-            "text": "All downloads are previews. Native\nacceptance depends on the application\nand its exact version.",
+            "text": "All downloads are previews. Native\nacceptance is still open.",
             "size": 42,
             "bounds": [
               60.0,
               2738.6630859375,
-              845.609375,
-              2936.8546875
+              753.84375,
+              2870.7908203125
             ]
           }
         ],
@@ -3772,10 +3773,10 @@
     "fonttools": "4.63.0"
   },
   "inputs_sha256_lf": {
-    "assets/profile-explainers-input.json": "52b362f555646e94b345b4c086e65dbc258bd0a245b6fea1afa51e28b7bb95c7",
+    "assets/profile-explainers-input.json": "61d746be8811a0aed3e08669ad65d7330f310f9c2f1031e723243d129d969cd1",
     "assets/profile-figure-tokens.json": "65e87d918e76744e0c222c3db1452e149091affabad37764531a79bcbf6fe81f",
     "scripts/render_project_explainers.py": "fc251bb957f83a0a4ad778375734b824d28720b1569a7450c56dd6326e108b10",
-    "scripts/profile_mechanisms.py": "ab2b7f0fde0051d4404b13b1c839c9da9c69a342dbe7e496d69dc4a4785601e1",
+    "scripts/profile_mechanisms.py": "809057cb564f08144fa57157ecffeb6eef9fe8e92c74047a88ae86a7a8de2a73",
     "requirements-figures.txt": "3bc78c01a3305d85d889b7ae16b9022a5dc38e5fd705ab1aec26b7cd00988024"
   },
   "outputs_sha256": {
@@ -3811,10 +3812,10 @@
     "assets/explainers/adaptive-obscur-wide.svg": "58ed18e3ec40963a5189516324dc6cf7fcd596064642c6c9161ab70361ddc15e",
     "assets/explainers/adaptive-obscur-narrow.png": "375859208a361150eccf869388c6c6da9556b2e2fc0119f5b942bf2358728828",
     "assets/explainers/adaptive-obscur-narrow.svg": "fff63f615bcf3c625996cbd7e061ff33ab34ed6ef23c443f81af7321f603190c",
-    "assets/explainers/themes-obscur-wide.png": "fe339d7e1c89ebdbb31a1f1478d68cb03c17a9de2e27eb8ed179f09f1f229d80",
-    "assets/explainers/themes-obscur-wide.svg": "a3da9cae4f8b4ea4133144cd622171a17c5b7d189a3075b11aac7e46e607c475",
-    "assets/explainers/themes-obscur-narrow.png": "419e233a0e141edb23b9b6d82e29bbf958d5e3a0b307ba904f4abe49024c8174",
-    "assets/explainers/themes-obscur-narrow.svg": "de701bf64a2ff64368faae77b94a09e56739f9a01334a1b75a3ddf6da4b2609d",
+    "assets/explainers/themes-obscur-wide.png": "5952b79eb27b83ea3d12be6b91cb25288b82482216a99c956e53a09b972a13e8",
+    "assets/explainers/themes-obscur-wide.svg": "2d683c9a5fb851c1da2a35dc50fb579ba220e2b6d7a4bb68fedae7a7ad0b73df",
+    "assets/explainers/themes-obscur-narrow.png": "f13f9ed2c225b40415d75f5b2b2393f969c6306f65865a47b164978c2cca06a4",
+    "assets/explainers/themes-obscur-narrow.svg": "c5473f65e01966dbf1d0a13c85fc97e898e72abd26f445a15e837615d3dcfb5a",
     "assets/explainers/calendar-obscur-wide.png": "49f0c1851ad77b84c4ebe1589691191769f075186d79745bb9705d2009e0cca2",
     "assets/explainers/calendar-obscur-wide.svg": "8bb7d9ac985417c09cb188449deef73e17122965530231ca91c9e1522e29859a",
     "assets/explainers/calendar-obscur-narrow.png": "619b22830b1ce63493f33f89c39a1af48a5f85d764e4c7c410ba78f2b1c3553c",

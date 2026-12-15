@@ -306,7 +306,7 @@ def themes(d):
     for i,name in enumerate(('Clair','Obscur')):
         pal=data['palettes'][name]
         px=60 if d.narrow else 60+i*(w+gap)
-        py=y if (not d.narrow or i==0) else y
+        py=y
         fg=pal['text']
         d.ax.add_patch(FancyBboxPatch((px,py),w,ph,boxstyle='round,pad=0,rounding_size=18',
             facecolor=pal['canvas'],edgecolor=d.roles['border'],linewidth=2,zorder=1))
@@ -317,7 +317,7 @@ def themes(d):
         for r,(label,key) in enumerate(rows):
             ry=py+130+r*pitch
             d.ax.add_patch(FancyBboxPatch((px+30,ry),swatch,swatch-10,boxstyle='round,pad=0,rounding_size=10',
-                facecolor=pal[key],edgecolor=d.roles['border'] if pal[key] in (pal['canvas'],) else pal['muted'],linewidth=2,zorder=3))
+                facecolor=pal[key],edgecolor=d.roles['border'] if pal[key]==pal['canvas'] else pal['muted'],linewidth=2,zorder=3))
             d.shapes.append([px+30,ry,px+30+swatch,ry+swatch-10])
             d.text(px+30+swatch+30,ry+12,label,42,'SemiBold','pt')
             d.text(px+30+swatch+30+(250 if d.narrow else 270),ry+12,pal[key],42,'Regular','pm')

@@ -391,10 +391,11 @@
       "source_revision": "25d367cd50f3413ad4e97132710dce5873e88f6b",
       "source_paths": [
         "README.md",
+        "docs/acceptance.md",
         "tokens-monochrome.json"
       ],
       "subtitle": "Two black and white appearances for applications, phone icons and a watch face.",
-      "footer": "All downloads are previews. Native acceptance depends on the application and its exact version.",
+      "footer": "All downloads are previews. Native acceptance is still open.",
       "essential_text": "Clair is a white background with black lettering and Obscur reverses it, with neutral gray for secondary text. Packages and previews cover Chrome, Edge, Brave, Firefox, Vivaldi, Opera GX, Equibop, Vencord and BetterDiscord, with phone icons and a Garmin watch face candidate. All downloads are previews.",
       "page": "https://t92t1914.github.io/clair-obscur-themes/",
       "composition": "Clair and Obscur palettes and the platforms they ship to",
@@ -455,7 +456,7 @@
           },
           {
             "head": "Also",
-            "body": "Phone icons and a Garmin watch face candidate."
+            "body": "Phone icons and a Garmin watch face candidate. All downloads are previews."
           }
         ]
       },
