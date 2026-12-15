@@ -15,7 +15,7 @@ Each project section also supplies ordinary text and full size/source links.
 | [Shipment](https://t92t1914.github.io/shipment-exception-workspace/) | Atomic commit, lost response and authorized same intent retry | The complete versioned scenario, genuine installed capture, authorization and historical receipt limits |
 | [Freight](https://t92t1914.github.io/freight-forecast/) | Retained held out curves and error comparison | Synthetic/BTS evaluations, intervals, chronology and the separate simpler baseline win |
 | [Adaptive](https://t92t1914.github.io/adaptive-timing-engine/) | Requests, physical work and current answer adoption | Saved trace exploration, revised input contracts and installed consumer routes |
-| [Themes](https://t92t1914.github.io/clair-obscur-themes/) | Chrome role mappings and separate acceptance boundaries | Specimen, independent package selection, artwork, restoration guidance and host limits |
+| [Themes](https://t92t1914.github.io/clair-obscur-themes/) | The Clair and Obscur palettes as swatches, and the hosts that have packages or previews | Specimen, independent package selection, artwork, restoration guidance and host limits |
 | [Calendar](https://t92t1914.github.io/calendar-tracker-ai/) | An event represented as JSON and CSV | Complete file examples, validation, atomic replacement, export escaping and local setup |
 
 The [input model](assets/profile-explainers-input.json) identifies the source

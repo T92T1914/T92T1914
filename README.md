@@ -566,12 +566,12 @@ checked yet.
 
 <picture>
   <source media="(max-width: 680px)" srcset="assets/explainers/themes-obscur-narrow.png">
-  <img src="assets/explainers/themes-obscur-wide.png" alt="Chrome adapter mapping shows canvas to frame, panel to toolbar and text to tab_text, followed by distinct package, browser preview and native acceptance boundaries." width="900">
+  <img src="assets/explainers/themes-obscur-wide.png" alt="Two palettes drawn as swatches with their hex values. Clair is light, with a white canvas and black text. Obscur is dark, with a black canvas and white text. Below, the hosts the family has packages and previews for: Chrome, Edge, Brave, Firefox, Vivaldi, Opera GX, Equibop, Vencord, BetterDiscord, phone icons and a Garmin watch face candidate." width="900">
 </picture>
 
-Named surface, text and focus roles map to each platform's package. A working
-preview does not establish native installation, restart persistence or complete
-host compatibility.
+The swatches are the canvas, text, secondary text, control and border values of
+version 1.0.0 of the project's black and white tokens. A working preview does not
+establish native installation, restart persistence or complete host compatibility.
 [Explore the project](https://t92t1914.github.io/clair-obscur-themes/) ·
 [Source and limits](PROFILE_EXPLAINERS.md) ·
 [Full size infographic](assets/explainers/themes-obscur-wide.png)

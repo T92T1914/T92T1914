@@ -293,38 +293,41 @@ def shipment(d):
 
 
 def themes(d):
+    from matplotlib.patches import FancyBboxPatch
+    data=d.project['data']
+    d.roles=dict(d.roles)
     y=d.top
-    d.text(60,y,'Chrome adapter: role names become host fields',44,'SemiBold',width=d.w-120);y=d.bottom+60
-    pairs=[('canvas','frame'),('panel','toolbar'),('text','tab_text')]
-    for i,(role,field) in enumerate(pairs):
-        yy=y+i*155
+    gap=60
+    w=840 if d.narrow else (d.w-120-gap)//2
+    rows=data['rows']
+    swatch=100
+    pitch=125
+    ph=120+len(rows)*pitch+10
+    for i,name in enumerate(('Clair','Obscur')):
+        pal=data['palettes'][name]
+        px=60 if d.narrow else 60+i*(w+gap)
+        py=y if (not d.narrow or i==0) else y
+        fg=pal['text']
+        d.ax.add_patch(FancyBboxPatch((px,py),w,ph,boxstyle='round,pad=0,rounding_size=18',
+            facecolor=pal['canvas'],edgecolor=d.roles['border'],linewidth=2,zorder=1))
+        d.shapes.append([px,py,px+w,py+ph])
+        d.roles['pt']=fg;d.roles['pm']=pal['muted']
+        d.text(px+30,py+25,name,56,'Bold','pt')
+        d.text(px+30+(260 if name=='Clair' else 290),py+40,data['captions'][name],42,'Regular','pm')
+        for r,(label,key) in enumerate(rows):
+            ry=py+130+r*pitch
+            d.ax.add_patch(FancyBboxPatch((px+30,ry),swatch,swatch-10,boxstyle='round,pad=0,rounding_size=10',
+                facecolor=pal[key],edgecolor=d.roles['border'] if pal[key] in (pal['canvas'],) else pal['muted'],linewidth=2,zorder=3))
+            d.shapes.append([px+30,ry,px+30+swatch,ry+swatch-10])
+            d.text(px+30+swatch+30,ry+12,label,42,'SemiBold','pt')
+            d.text(px+30+swatch+30+(250 if d.narrow else 270),ry+12,pal[key],42,'Regular','pm')
         if d.narrow:
-            d.panel(60,yy,330,110);d.text(85,yy+30,role,48,'SemiBold')
-            d.arrow((410,yy+55),(540,yy+55))
-            d.panel(560,yy,340,110);d.text(585,yy+30,field,48,'SemiBold')
-        else:
-            xx=60+i*580
-            d.panel(xx,yy-i*155,480,120);d.text(xx+30,y+32,role,48,'SemiBold')
-            d.arrow((xx+240,y+135),(xx+240,y+230))
-            d.panel(xx,y+245,480,120);d.text(xx+30,y+278,field,48,'SemiBold')
-    y+=520 if d.narrow else 440
-    if d.narrow:
-        d.text(60,y,'One source vocabulary. Host specific adapters.',44,width=840);y=d.bottom+50
-        d.text(60,y,'Package: inspect the generated manifest',44,'SemiBold',width=840)
-        y=d.bottom+40
-        d.text(60,y,'Browser: select a package independently of page appearance',44,width=840)
-        y=d.bottom+50
-        d.line((60,y),(900,y),dashed=True)
-        d.text(60,y+35,'Native: separate installation and restart checks',44,'SemiBold',width=840)
-
-    else:
-        d.text(60,y,'One source vocabulary. Host specific adapters.',44);y+=100
-        d.box(60,y,500,'Package + manifest','Inspectable output',h=270,size=40)
-        d.box(650,y,500,'Browser preview','Independent package choice',h=270,size=40)
-        d.box(1240,y,500,'Native acceptance','Separate host checks',h=270,size=40,dashed=True)
-    d.text(60,max(d.bottom,max(s[3] for s in d.shapes))+45,
-           'Mapping illustration. Current preview and retained downloads keep separate palette histories.',
-           36,role='muted',width=d.w-120)
+            y=py+ph+gap
+    if not d.narrow:
+        y=y+ph+gap
+    for line in data['platforms']:
+        y=d.text(60,y,line['head'],46,'SemiBold',width=d.w-120)+10
+        y=d.text(60,y,line['body'],42,role='muted',width=d.w-120)+35
 
 
 def calendar(d):
