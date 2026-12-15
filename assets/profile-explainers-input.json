@@ -278,7 +278,7 @@
       ],
       "subtitle": "An interactive museum of historical tornadoes.",
       "footer": "Illustrations are labeled as illustrations.",
-      "essential_text": "The atlas holds 80,318 NOAA source records for US years 1950 through 2025 and seven storm accounts. Its evidence dossiers link each photograph or video to its source, and a media item with an unknown camera position is not shown as registered imagery.",
+      "essential_text": "The atlas holds 80,318 NOAA source records for US years 1950 through 2025 and seven storm accounts, with a path replay for El Reno. Its evidence dossiers link each photograph or video to its source, and a media item with an unknown camera position is not shown as registered imagery.",
       "page": "https://t92t1914.github.io/tornado-atlas/",
       "composition": "record search, storm accounts and evidence dossiers",
       "renderer": "project-specific",

@@ -26,7 +26,7 @@ attached. Rendering this collection again performs no underlying project executi
 
 The six other compositions use [project specific drawers](scripts/profile_mechanisms.py)
 and the pinned [profile palette](assets/profile-figure-tokens.json). Lifecycle
-spacing shows order, not elapsed time. Atlas gives its counts as the project states them. Theme mapping names do not regenerate retained
+spacing shows order, not elapsed time. Theme mapping names do not regenerate retained
 packages or equate browser preview with native installation.
 
 The six drawn compositions use the monochrome Obscur palette, which is black with

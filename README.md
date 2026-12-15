@@ -330,8 +330,8 @@ historical damage remain unfinished research goals.
   <img src="assets/explainers/atlas-obscur-wide.png" alt="Three steps in the Tornado Atlas museum. Search 80,318 NOAA tornado records from 1950 through 2025. Follow one of seven storm accounts, with a path replay for El Reno. Check the evidence dossiers, where each photograph or video links to its source and unknown camera positions are not shown as registered imagery." width="900">
 </picture>
 
-The figure follows what a visitor finds. Joplin has no reviewed replay yet, so
-El Reno is the one storm with a path replay. A clock claim alone does not register
+The figure follows what a visitor finds. Joplin has no reviewed replay, and the
+figure claims a path replay for El Reno only. A clock claim alone does not register
 changing appearance, and an illustrative model is labeled as one.
 [Explore the project](https://t92t1914.github.io/tornado-atlas/) ·
 [Source and limits](PROFILE_EXPLAINERS.md) ·
