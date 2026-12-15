@@ -11,8 +11,8 @@
         "README.md",
         "docs/sycl-cuda-results.md"
       ],
-      "subtitle": "A C++ runtime that compares three numerical workloads on a CPU and on a GPU.",
-      "footer": "One RTX 4090 under WSL on a working desktop at 14 to 36 percent GPU load while idle. Complete synchronous calls, so this is not an idle card and not a second GPU vendor.",
+      "subtitle": "A C++ runtime that runs three numerical workloads on a CPU or a GPU.",
+      "footer": "One RTX 4090 under WSL. The working desktop kept the card at 14 to 36 percent load between calls. Each timing is a complete synchronous call, and both backends ran on the same NVIDIA GPU.",
       "essential_text": "On one RTX 4090, the median complete SYCL call was 0.7 to 11.3 percent below the CUDA call in all nine conditions of two runs. In each condition SYCL was slower in 34 to 60 of the 120 back to back pairs.",
       "page": "https://t92t1914.github.io/heterogeneous-batch-runtime/",
       "composition": "SYCL and CUDA call time on one GPU",
@@ -21,7 +21,10 @@
       "data": {
         "heading": "SYCL against CUDA on one RTX 4090",
         "source": "docs/sycl-cuda-results.md, tables of medians for the first and second run, in milliseconds on the host clock. Each median is over 120 warm samples.",
-        "conditions": [
+        "pairs_with_sycl_slower_of_120": "34 to 60 in each condition, both runs, first paragraph of docs/sycl-cuda-results.md",
+      "desktop_gpu_load_percent": "14 to 36 in the idle readings of both runs, first paragraph of docs/sycl-cuda-results.md",
+      "percent_below_cuda": "0.7 to 11.3 over all eighteen condition medians, first paragraph of docs/sycl-cuda-results.md",
+      "conditions": [
           {
             "image": "32 by 32",
             "workload": "masked_reduce",

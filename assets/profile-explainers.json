@@ -14,8 +14,8 @@
           "README.md",
           "docs/sycl-cuda-results.md"
         ],
-        "subtitle": "A C++ runtime that compares three numerical workloads on a CPU and on a GPU.",
-        "footer": "One RTX 4090 under WSL on a working desktop at 14 to 36 percent GPU load while idle. Complete synchronous calls, so this is not an idle card and not a second GPU vendor.",
+        "subtitle": "A C++ runtime that runs three numerical workloads on a CPU or a GPU.",
+        "footer": "One RTX 4090 under WSL. The working desktop kept the card at 14 to 36 percent load between calls. Each timing is a complete synchronous call, and both backends ran on the same NVIDIA GPU.",
         "essential_text": "On one RTX 4090, the median complete SYCL call was 0.7 to 11.3 percent below the CUDA call in all nine conditions of two runs. In each condition SYCL was slower in 34 to 60 of the 120 back to back pairs.",
         "page": "https://t92t1914.github.io/heterogeneous-batch-runtime/",
         "composition": "SYCL and CUDA call time on one GPU",
@@ -24,6 +24,9 @@
         "data": {
           "heading": "SYCL against CUDA on one RTX 4090",
           "source": "docs/sycl-cuda-results.md, tables of medians for the first and second run, in milliseconds on the host clock. Each median is over 120 warm samples.",
+          "pairs_with_sycl_slower_of_120": "34 to 60 in each condition, both runs, first paragraph of docs/sycl-cuda-results.md",
+          "desktop_gpu_load_percent": "14 to 36 in the idle readings of both runs, first paragraph of docs/sycl-cuda-results.md",
+          "percent_below_cuda": "0.7 to 11.3 over all eighteen condition medians, first paragraph of docs/sycl-cuda-results.md",
           "conditions": [
             {
               "image": "32 by 32",
@@ -439,12 +442,12 @@
             ]
           },
           {
-            "text": "A C++ runtime that compares three numerical workloads on a CPU and on a GPU.",
+            "text": "A C++ runtime that runs three numerical workloads on a CPU or a GPU.",
             "size": 42,
             "bounds": [
               60.0,
               149.93925781250005,
-              1684.6875,
+              1478.984375,
               216.00312499999995
             ]
           },
@@ -719,12 +722,12 @@
             ]
           },
           {
-            "text": "One RTX 4090 under WSL on a working desktop at 14 to 36 percent GPU load while\nidle. Complete synchronous calls, so this is not an idle card and not a second GPU\nvendor.",
+            "text": "One RTX 4090 under WSL. The working desktop kept the card at 14 to 36 percent\nload between calls. Each timing is a complete synchronous call, and both backends\nran on the same NVIDIA GPU.",
             "size": 42,
             "bounds": [
               60.0,
               1568.5503906249996,
-              1725.78125,
+              1718.421875,
               1766.7419921874998
             ]
           }
@@ -863,7 +866,7 @@
       },
       "narrow": {
         "width": 960,
-        "height": 2975,
+        "height": 2909,
         "composition": "SYCL and CUDA call time on one GPU",
         "labels": [
           {
@@ -877,13 +880,13 @@
             ]
           },
           {
-            "text": "A C++ runtime that compares three\nnumerical workloads on a CPU and on a\nGPU.",
+            "text": "A C++ runtime that runs three numerical\nworkloads on a CPU or a GPU.",
             "size": 42,
             "bounds": [
               60.0,
               153.08515625000018,
-              857.109375,
-              351.27675781250014
+              862.109375,
+              285.2128906250002
             ]
           },
           {
@@ -891,9 +894,9 @@
             "size": 46,
             "bounds": [
               60.0,
-              411.27675781250014,
+              345.2128906250002,
               899.34375,
-              483.6324218750001
+              417.5685546875002
             ]
           },
           {
@@ -901,9 +904,9 @@
             "size": 42,
             "bounds": [
               110.0,
-              513.6324218750001,
+              447.5685546875002,
               275.0,
-              579.6962890625
+              513.6324218750001
             ]
           },
           {
@@ -911,9 +914,9 @@
             "size": 42,
             "bounds": [
               380.0,
-              513.6324218750001,
+              447.5685546875002,
               609.0,
-              579.6962890625
+              513.6324218750001
             ]
           },
           {
@@ -921,9 +924,9 @@
             "size": 42,
             "bounds": [
               60.0,
-              619.6962890625,
+              553.6324218750001,
               373.21875,
-              685.7601562499999
+              619.6962890625
             ]
           },
           {
@@ -931,9 +934,9 @@
             "size": 42,
             "bounds": [
               90.0,
-              685.6962890625,
+              619.6324218750001,
               342.0625,
-              751.7601562499999
+              685.6962890625
             ]
           },
           {
@@ -941,9 +944,9 @@
             "size": 42,
             "bounds": [
               90.0,
-              751.6962890625,
+              685.6324218750001,
               294.59375,
-              817.7601562499999
+              751.6962890625
             ]
           },
           {
@@ -951,9 +954,9 @@
             "size": 42,
             "bounds": [
               90.0,
-              817.6962890625,
+              751.6324218750001,
               223.59375,
-              883.7601562499999
+              817.6962890625
             ]
           },
           {
@@ -961,9 +964,9 @@
             "size": 42,
             "bounds": [
               60.0,
-              883.6962890625,
+              817.6324218750001,
               425.21875,
-              949.7601562499999
+              883.6962890625
             ]
           },
           {
@@ -971,9 +974,9 @@
             "size": 42,
             "bounds": [
               90.0,
-              949.6962890625,
+              883.6324218750001,
               342.0625,
-              1015.7601562499999
+              949.6962890625
             ]
           },
           {
@@ -981,9 +984,9 @@
             "size": 42,
             "bounds": [
               90.0,
-              1015.6962890625,
+              949.6324218750001,
               294.59375,
-              1081.76015625
+              1015.6962890625
             ]
           },
           {
@@ -991,9 +994,9 @@
             "size": 42,
             "bounds": [
               90.0,
-              1081.6962890625,
+              1015.6324218750001,
               223.59375,
-              1147.76015625
+              1081.6962890625
             ]
           },
           {
@@ -1001,9 +1004,9 @@
             "size": 42,
             "bounds": [
               60.0,
-              1147.6962890625,
+              1081.632421875,
               465.90625,
-              1213.76015625
+              1147.6962890625
             ]
           },
           {
@@ -1011,9 +1014,9 @@
             "size": 42,
             "bounds": [
               90.0,
-              1213.6962890625,
+              1147.632421875,
               342.0625,
-              1279.76015625
+              1213.6962890625
             ]
           },
           {
@@ -1021,9 +1024,9 @@
             "size": 42,
             "bounds": [
               90.0,
-              1279.6962890625,
+              1213.632421875,
               294.59375,
-              1345.76015625
+              1279.6962890625
             ]
           },
           {
@@ -1031,9 +1034,9 @@
             "size": 42,
             "bounds": [
               90.0,
-              1345.6962890625,
+              1279.632421875,
               223.59375,
-              1411.76015625
+              1345.6962890625
             ]
           },
           {
@@ -1041,9 +1044,9 @@
             "size": 42,
             "bounds": [
               447.5000000000001,
-              1423.6962890625,
+              1357.632421875,
               538.1562500000001,
-              1489.76015625
+              1423.6962890625
             ]
           },
           {
@@ -1051,9 +1054,9 @@
             "size": 42,
             "bounds": [
               606.8749999999998,
-              1423.6962890625,
+              1357.632421875,
               695.5312499999998,
-              1489.76015625
+              1423.6962890625
             ]
           },
           {
@@ -1061,9 +1064,9 @@
             "size": 42,
             "bounds": [
               766.25,
-              1423.6962890625,
+              1357.632421875,
               848.1875,
-              1489.76015625
+              1423.6962890625
             ]
           },
           {
@@ -1071,9 +1074,9 @@
             "size": 42,
             "bounds": [
               310.0,
-              1491.6962890625,
+              1425.632421875,
               546.515625,
-              1557.76015625
+              1491.6962890625
             ]
           },
           {
@@ -1081,9 +1084,9 @@
             "size": 42,
             "bounds": [
               686.25,
-              1491.6962890625,
+              1425.632421875,
               889.0,
-              1557.76015625
+              1491.6962890625
             ]
           },
           {
@@ -1091,9 +1094,9 @@
             "size": 42,
             "bounds": [
               60.0,
-              1587.76015625,
+              1521.6962890625,
               894.171875,
-              1719.887890625
+              1653.8240234375
             ]
           },
           {
@@ -1101,9 +1104,9 @@
             "size": 42,
             "bounds": [
               90.0,
-              1809.887890625,
+              1743.8240234375,
               627.015625,
-              1875.9517578125
+              1809.8878906250002
             ]
           },
           {
@@ -1111,9 +1114,9 @@
             "size": 66,
             "bounds": [
               90.0,
-              1895.9517578125,
+              1829.8878906250002,
               406.234375,
-              1999.76640625
+              1933.7025390625001
             ]
           },
           {
@@ -1121,9 +1124,9 @@
             "size": 42,
             "bounds": [
               90.0,
-              2009.76640625,
+              1943.7025390625001,
               814.296875,
-              2141.894140625
+              2075.8302734375
             ]
           },
           {
@@ -1131,9 +1134,9 @@
             "size": 42,
             "bounds": [
               90.0,
-              2191.894140625,
+              2125.8302734375,
               395.03125,
-              2257.9580078125
+              2191.894140625
             ]
           },
           {
@@ -1141,9 +1144,9 @@
             "size": 66,
             "bounds": [
               90.0,
-              2277.9580078125,
+              2211.894140625,
               361.359375,
-              2381.77265625
+              2315.7087890625003
             ]
           },
           {
@@ -1151,148 +1154,148 @@
             "size": 42,
             "bounds": [
               90.0,
-              2391.77265625,
+              2325.7087890625003,
               749.21875,
-              2523.900390625
+              2457.8365234375005
             ]
           },
           {
-            "text": "One RTX 4090 under WSL on a working\ndesktop at 14 to 36 percent GPU load\nwhile idle. Complete synchronous calls,\nso this is not an idle card and not a\nsecond GPU vendor.",
+            "text": "One RTX 4090 under WSL. The working\ndesktop kept the card at 14 to 36 percent\nload between calls. Each timing is a\ncomplete synchronous call, and both\nbackends ran on the same NVIDIA GPU.",
             "size": 42,
             "bounds": [
               60.0,
-              2603.900390625,
-              855.890625,
-              2934.2197265625
+              2537.8365234375005,
+              879.25,
+              2868.1558593750005
             ]
           }
         ],
         "shapes": [
           [
             60,
-            523.6324218750001,
+            457.5685546875002,
             90,
-            553.6324218750001
+            487.5685546875002
           ],
           [
             330,
-            523.6324218750001,
+            457.5685546875002,
             360,
-            553.6324218750001
+            487.5685546875002
           ],
           [
             546.6943593116449,
-            695.6962890625,
+            629.6324218750001,
             576.6943593116449,
-            725.6962890625
+            659.6324218750001
           ],
           [
             474.85238588518354,
-            695.6962890625,
+            629.6324218750001,
             504.85238588518354,
-            725.6962890625
+            659.6324218750001
           ],
           [
             439.92561880156654,
-            761.6962890625,
+            695.6324218750001,
             469.92561880156654,
-            791.6962890625
+            725.6324218750001
           ],
           [
             453.55002018299274,
-            761.6962890625,
+            695.6324218750001,
             483.55002018299274,
-            791.6962890625
+            725.6324218750001
           ],
           [
             568.9736477115123,
-            827.6962890625,
+            761.6324218750001,
             598.9736477115123,
-            857.6962890625
+            791.6324218750001
           ],
           [
             574.6288545660741,
-            827.6962890625,
+            761.6324218750001,
             604.6288545660741,
-            857.6962890625
+            791.6324218750001
           ],
           [
             503.5759215915739,
-            959.6962890625,
+            893.6324218750001,
             533.5759215915739,
-            989.6962890625
+            923.6324218750001
           ],
           [
             679.6902724184557,
-            959.6962890625,
+            893.6324218750001,
             709.6902724184557,
-            989.6962890625
+            923.6324218750001
           ],
           [
             519.0538226219735,
-            1025.6962890625,
+            959.6324218750001,
             549.0538226219735,
-            1055.6962890625
+            989.6324218750001
           ],
           [
             603.2958633093526,
-            1025.6962890625,
+            959.6324218750001,
             633.2958633093526,
-            1055.6962890625
+            989.6324218750001
           ],
           [
             502.29376004823166,
-            1091.6962890625,
+            1025.632421875,
             532.2937600482317,
-            1121.6962890625
+            1055.632421875
           ],
           [
             547.66073308397,
-            1091.6962890625,
+            1025.632421875,
             577.66073308397,
-            1121.6962890625
+            1055.632421875
           ],
           [
             780.3818692563641,
-            1223.6962890625,
+            1157.632421875,
             810.3818692563641,
-            1253.6962890625
+            1187.632421875
           ],
           [
             720.7721711397608,
-            1223.6962890625,
+            1157.632421875,
             750.7721711397608,
-            1253.6962890625
+            1187.632421875
           ],
           [
             632.8234322102205,
-            1289.6962890625,
+            1223.632421875,
             662.8234322102205,
-            1319.6962890625
+            1253.632421875
           ],
           [
             614.5034764358328,
-            1289.6962890625,
+            1223.632421875,
             644.5034764358328,
-            1319.6962890625
+            1253.632421875
           ],
           [
             719.2235597920458,
-            1355.6962890625,
+            1289.632421875,
             749.2235597920458,
-            1385.6962890625
+            1319.632421875
           ],
           [
             695.131366410083,
-            1355.6962890625,
+            1289.632421875,
             725.131366410083,
-            1385.6962890625
+            1319.632421875
           ],
           [
             60,
-            1779.887890625,
+            1713.8240234375,
             900,
-            2553.900390625
+            2487.8365234375005
           ]
         ],
         "main_label_pixels": 48,
@@ -3463,17 +3466,17 @@
     "fonttools": "4.63.0"
   },
   "inputs_sha256_lf": {
-    "assets/profile-explainers-input.json": "1ce7d5d14733a858447b03a54321a04e1e0130f6b3bce7d4d0bb99e172abc19f",
+    "assets/profile-explainers-input.json": "2b271828adc31c83bb86a2040a4150bf7febbcb8f3958b3fa72a14f79464b793",
     "assets/profile-figure-tokens.json": "65e87d918e76744e0c222c3db1452e149091affabad37764531a79bcbf6fe81f",
     "scripts/render_project_explainers.py": "fc251bb957f83a0a4ad778375734b824d28720b1569a7450c56dd6326e108b10",
     "scripts/profile_mechanisms.py": "97e457c83f892bd29efcbe038436542c3253cab61b91e583e3c98d2f97b93b1b",
     "requirements-figures.txt": "3bc78c01a3305d85d889b7ae16b9022a5dc38e5fd705ab1aec26b7cd00988024"
   },
   "outputs_sha256": {
-    "assets/explainers/runtime-obscur-wide.png": "088db9604386dd06f7ee4293f11c0d6ed200281dea74e8856f2503f39f1529c3",
-    "assets/explainers/runtime-obscur-wide.svg": "66b6b80446d66740bd5dab844493a653173ef60fffc67c76ac01bb87c37862b7",
-    "assets/explainers/runtime-obscur-narrow.png": "cb5c3591bb446c5b6a2daa5adc464b46ec59bfee77f6b3561581fbf4d8c1fbb1",
-    "assets/explainers/runtime-obscur-narrow.svg": "a959208c3ec0b913a09e900407d7f52d1e3101a1a0eaa30fc617857833db0eeb",
+    "assets/explainers/runtime-obscur-wide.png": "2e0a475ec5bef4f36dfe5c08d60d64d57de0c1ae7cbc695379b04ba6d65e1d5a",
+    "assets/explainers/runtime-obscur-wide.svg": "076ea37a7828c17f1de2404454919993fd3dde09ed8bb98cbb78775965d18a78",
+    "assets/explainers/runtime-obscur-narrow.png": "b33740802c9a8ec1325e0ec973f3761dca5f616a35b101ff97b52172f7592e74",
+    "assets/explainers/runtime-obscur-narrow.svg": "dd0051db302ac9079cf58f530d204cae75a965fd559763a1777195e56ae38feb",
     "assets/explainers/ragged-obscur-wide.png": "326819856e97d9489970a70eb7625b270e0dd6847088945c51c4b2650dc183eb",
     "assets/explainers/ragged-obscur-wide.svg": "9b6189fb2b1717181fa68ffaa35925c0164d2fd4f13b9fecb9f42848428d1e95",
     "assets/explainers/ragged-obscur-narrow.png": "60265dca1630e7821cdee39f380a857e81f18cf91c7ebd1fa827c38edc4d8d8a",
