@@ -9,19 +9,133 @@
         "id": "runtime",
         "title": "Heterogeneous Batch Runtime",
         "repository": "heterogeneous-batch-runtime",
-        "source_revision": "e84f4acdca294309f3e36c586a3872e85558f8de",
+        "source_revision": "cd42a3f0039c5a66f489430baeeaf8888ee4f6ef",
         "source_paths": [
           "README.md",
-          "docs/contracts.md",
-          "src/runtime.cpp"
+          "docs/sycl-cuda-results.md"
         ],
-        "footer": "Cancellation intent does not establish physical completion.",
-        "essential_text": "For values [2, -3, 5] and mask [1, 0, 1], the ordinary uncancelled sum is 7.0. Running storage stays owned until physical return.",
+        "subtitle": "A C++ runtime that compares three numerical workloads on a CPU and on a GPU.",
+        "footer": "One RTX 4090 under WSL on a working desktop at 14 to 36 percent GPU load while idle. Complete synchronous calls, so this is not an idle card and not a second GPU vendor.",
+        "essential_text": "On one RTX 4090, the median complete SYCL call was 0.7 to 11.3 percent below the CUDA call in all nine conditions of two runs. In each condition SYCL was slower in 34 to 60 of the 120 back to back pairs.",
         "page": "https://t92t1914.github.io/heterogeneous-batch-runtime/",
-        "composition": "mask cells and storage lifetime",
+        "composition": "SYCL and CUDA call time on one GPU",
         "renderer": "project-specific",
-        "figure_class": "conceptual mechanism",
-        "alt": "Masked cells omit -3 and sum 2 plus 5 to 7.0. A separate ownership rail extends through cancellation intent until physical return."
+        "figure_class": "retained numerical figure",
+        "data": {
+          "heading": "SYCL against CUDA on one RTX 4090",
+          "source": "docs/sycl-cuda-results.md, tables of medians for the first and second run, in milliseconds on the host clock. Each median is over 120 warm samples.",
+          "conditions": [
+            {
+              "image": "32 by 32",
+              "workload": "masked_reduce",
+              "first_run": {
+                "cuda_ms": 0.73741,
+                "sycl_ms": 0.67852
+              },
+              "second_run": {
+                "cuda_ms": 0.74815,
+                "sycl_ms": 0.67154
+              }
+            },
+            {
+              "image": "32 by 32",
+              "workload": "tile_histogram",
+              "first_run": {
+                "cuda_ms": 0.71994,
+                "sycl_ms": 0.63833
+              },
+              "second_run": {
+                "cuda_ms": 0.7432,
+                "sycl_ms": 0.66213
+              }
+            },
+            {
+              "image": "32 by 32",
+              "workload": "stencil3x3",
+              "first_run": {
+                "cuda_ms": 0.721,
+                "sycl_ms": 0.66846
+              },
+              "second_run": {
+                "cuda_ms": 0.74068,
+                "sycl_ms": 0.68802
+              }
+            },
+            {
+              "image": "256 by 256",
+              "workload": "masked_reduce",
+              "first_run": {
+                "cuda_ms": 1.0254,
+                "sycl_ms": 0.92964
+              },
+              "second_run": {
+                "cuda_ms": 0.90963,
+                "sycl_ms": 0.87494
+              }
+            },
+            {
+              "image": "256 by 256",
+              "workload": "tile_histogram",
+              "first_run": {
+                "cuda_ms": 0.76492,
+                "sycl_ms": 0.6972
+              },
+              "second_run": {
+                "cuda_ms": 0.66164,
+                "sycl_ms": 0.62055
+              }
+            },
+            {
+              "image": "256 by 256",
+              "workload": "stencil3x3",
+              "first_run": {
+                "cuda_ms": 0.9952,
+                "sycl_ms": 0.90186
+              },
+              "second_run": {
+                "cuda_ms": 0.89294,
+                "sycl_ms": 0.8219
+              }
+            },
+            {
+              "image": "1024 by 1024",
+              "workload": "masked_reduce",
+              "first_run": {
+                "cuda_ms": 4.54416,
+                "sycl_ms": 4.51441
+              },
+              "second_run": {
+                "cuda_ms": 4.35679,
+                "sycl_ms": 4.24679
+              }
+            },
+            {
+              "image": "1024 by 1024",
+              "workload": "tile_histogram",
+              "first_run": {
+                "cuda_ms": 1.05451,
+                "sycl_ms": 0.99879
+              },
+              "second_run": {
+                "cuda_ms": 1.00534,
+                "sycl_ms": 0.94644
+              }
+            },
+            {
+              "image": "1024 by 1024",
+              "workload": "stencil3x3",
+              "first_run": {
+                "cuda_ms": 3.80084,
+                "sycl_ms": 3.70303
+              },
+              "second_run": {
+                "cuda_ms": 3.76095,
+                "sycl_ms": 3.63574
+              }
+            }
+          ]
+        },
+        "alt": "Dot chart of nine conditions on one RTX 4090: three workloads at three image sizes. In each, the median complete SYCL call was 0.7 to 11.3 percent below the CUDA call in both runs, and SYCL was slower in 34 to 60 of 120 back to back pairs."
       },
       {
         "id": "ragged",
@@ -311,8 +425,8 @@
     "runtime": {
       "wide": {
         "width": 1800,
-        "height": 1362,
-        "composition": "mask cells and storage lifetime",
+        "height": 1807,
+        "composition": "SYCL and CUDA call time on one GPU",
         "labels": [
           {
             "text": "Heterogeneous Batch Runtime",
@@ -325,238 +439,432 @@
             ]
           },
           {
-            "text": "MASK CELLS AND STORAGE LIFETIME",
+            "text": "A C++ runtime that compares three numerical workloads on a CPU and on a GPU.",
             "size": 42,
             "bounds": [
               60.0,
               149.93925781250005,
-              842.3125,
+              1684.6875,
               216.00312499999995
             ]
           },
           {
-            "text": "Ordinary uncancelled sum",
-            "size": 42,
+            "text": "SYCL against CUDA on one RTX 4090",
+            "size": 46,
             "bounds": [
               60.0,
               276.00312499999995,
-              595.140625,
-              342.06699218749986
+              899.34375,
+              348.3587890624999
             ]
           },
           {
-            "text": "values",
+            "text": "First run",
+            "size": 42,
+            "bounds": [
+              110.0,
+              378.3587890624999,
+              275.0,
+              444.4226562499998
+            ]
+          },
+          {
+            "text": "Second run",
+            "size": 42,
+            "bounds": [
+              440.0,
+              378.3587890624999,
+              669.0,
+              444.4226562499998
+            ]
+          },
+          {
+            "text": "32 by 32 image",
             "size": 42,
             "bounds": [
               60.0,
-              381.00312499999995,
-              188.796875,
-              447.06699218749986
+              484.4226562499998,
+              373.21875,
+              550.4865234374998
             ]
           },
           {
-            "text": "mask",
+            "text": "Masked sum",
+            "size": 42,
+            "bounds": [
+              90.0,
+              550.4226562499998,
+              342.0625,
+              616.4865234374998
+            ]
+          },
+          {
+            "text": "Histogram",
+            "size": 42,
+            "bounds": [
+              90.0,
+              616.4226562499998,
+              294.59375,
+              682.4865234374998
+            ]
+          },
+          {
+            "text": "Stencil",
+            "size": 42,
+            "bounds": [
+              90.0,
+              682.4226562499998,
+              223.59375,
+              748.4865234374998
+            ]
+          },
+          {
+            "text": "256 by 256 image",
             "size": 42,
             "bounds": [
               60.0,
-              496.00312499999995,
-              166.0,
-              562.0669921875
+              748.4226562499998,
+              425.21875,
+              814.4865234374998
             ]
           },
           {
-            "text": "2",
-            "size": 50,
+            "text": "Masked sum",
+            "size": 42,
             "bounds": [
-              365.0,
-              383.00312499999995,
-              396.0,
-              461.65058593749995
+              90.0,
+              814.4226562499998,
+              342.0625,
+              880.4865234374998
             ]
           },
           {
-            "text": "1",
-            "size": 50,
+            "text": "Histogram",
+            "size": 42,
             "bounds": [
-              370.0,
-              498.00312499999995,
-              391.0,
-              576.6505859375
+              90.0,
+              880.4226562499998,
+              294.59375,
+              946.4865234374998
             ]
           },
           {
-            "text": "-3",
-            "size": 50,
+            "text": "Stencil",
+            "size": 42,
             "bounds": [
-              535.0,
-              383.00312499999995,
-              589.640625,
-              461.65058593749995
+              90.0,
+              946.4226562499998,
+              223.59375,
+              1012.4865234374998
             ]
           },
           {
-            "text": "0",
-            "size": 50,
+            "text": "1024 by 1024 image",
+            "size": 42,
             "bounds": [
-              540.0,
-              498.00312499999995,
-              573.0,
-              576.6505859375
+              60.0,
+              1012.4226562499998,
+              465.90625,
+              1078.4865234374997
             ]
           },
           {
-            "text": "5",
-            "size": 50,
+            "text": "Masked sum",
+            "size": 42,
             "bounds": [
-              705.0,
-              383.00312499999995,
-              736.0,
-              461.65058593749995
+              90.0,
+              1078.4226562499998,
+              342.0625,
+              1144.4865234374997
             ]
           },
           {
-            "text": "1",
-            "size": 50,
+            "text": "Histogram",
+            "size": 42,
             "bounds": [
-              710.0,
-              498.00312499999995,
-              731.0,
-              576.6505859375
+              90.0,
+              1144.4226562499998,
+              294.59375,
+              1210.4865234374997
             ]
           },
           {
-            "text": "2 + 5 = 7.0",
+            "text": "Stencil",
+            "size": 42,
+            "bounds": [
+              90.0,
+              1210.4226562499998,
+              223.59375,
+              1276.4865234374997
+            ]
+          },
+          {
+            "text": "0.90",
+            "size": 42,
+            "bounds": [
+              560.0000000000001,
+              1288.4226562499998,
+              650.6562500000001,
+              1354.4865234374997
+            ]
+          },
+          {
+            "text": "0.95",
+            "size": 42,
+            "bounds": [
+              759.9999999999998,
+              1288.4226562499998,
+              848.6562499999998,
+              1354.4865234374997
+            ]
+          },
+          {
+            "text": "1.00",
+            "size": 42,
+            "bounds": [
+              959.9999999999999,
+              1288.4226562499998,
+              1041.9375,
+              1354.4865234374997
+            ]
+          },
+          {
+            "text": "SYCL faster",
+            "size": 42,
+            "bounds": [
+              390.0,
+              1356.4226562499998,
+              626.515625,
+              1422.4865234374997
+            ]
+          },
+          {
+            "text": "CUDA call",
+            "size": 42,
+            "bounds": [
+              879.9999999999999,
+              1356.4226562499998,
+              1082.75,
+              1422.4865234374997
+            ]
+          },
+          {
+            "text": "Median of 120 calls, SYCL time divided by CUDA time",
+            "size": 42,
+            "bounds": [
+              60.0,
+              1452.4865234374997,
+              1122.734375,
+              1518.5503906249996
+            ]
+          },
+          {
+            "text": "SYCL median below\nCUDA",
+            "size": 42,
+            "bounds": [
+              1210.0,
+              504.4226562499998,
+              1614.671875,
+              636.5503906249999
+            ]
+          },
+          {
+            "text": "0.7 to 11.3",
             "size": 66,
             "bounds": [
-              1120.0,
-              436.00312499999995,
-              1451.8125,
-              539.8177734374999
+              1210.0,
+              656.5503906249999,
+              1526.234375,
+              760.3650390624998
             ]
           },
           {
-            "text": "A separate ownership rule",
+            "text": "percent in all nine\nconditions of both runs",
+            "size": 42,
+            "bounds": [
+              1210.0,
+              770.3650390624998,
+              1671.0,
+              902.4927734374999
+            ]
+          },
+          {
+            "text": "SYCL slower in",
+            "size": 42,
+            "bounds": [
+              1210.0,
+              952.4927734374999,
+              1515.03125,
+              1018.5566406249999
+            ]
+          },
+          {
+            "text": "34 to 60",
+            "size": 66,
+            "bounds": [
+              1210.0,
+              1038.556640625,
+              1481.359375,
+              1142.3712890625
+            ]
+          },
+          {
+            "text": "of 120 back to back\npairs in each condition",
+            "size": 42,
+            "bounds": [
+              1210.0,
+              1152.3712890625,
+              1660.8125,
+              1284.4990234375
+            ]
+          },
+          {
+            "text": "One RTX 4090 under WSL on a working desktop at 14 to 36 percent GPU load while\nidle. Complete synchronous calls, so this is not an idle card and not a second GPU\nvendor.",
             "size": 42,
             "bounds": [
               60.0,
-              686.003125,
-              595.96875,
-              752.0669921875
-            ]
-          },
-          {
-            "text": "Input and output storage stay owned",
-            "size": 44,
-            "bounds": [
-              125.0,
-              861.003125,
-              885.359375,
-              930.212890625
-            ]
-          },
-          {
-            "text": "Admit",
-            "size": 42,
-            "bounds": [
-              60.0,
-              1031.003125,
-              176.0,
-              1097.0669921875
-            ]
-          },
-          {
-            "text": "Cancel intent",
-            "size": 42,
-            "bounds": [
-              845.0,
-              1031.003125,
-              1106.59375,
-              1097.0669921875
-            ]
-          },
-          {
-            "text": "Physical return",
-            "size": 42,
-            "bounds": [
-              1470.0,
-              1031.003125,
-              1767.75,
-              1097.0669921875
-            ]
-          },
-          {
-            "text": "Cancel intent does not end the storage lifetime.",
-            "size": 44,
-            "bounds": [
-              60.0,
-              1136.003125,
-              1041.875,
-              1205.212890625
-            ]
-          },
-          {
-            "text": "Cancellation intent does not establish physical completion.",
-            "size": 42,
-            "bounds": [
-              60.0,
-              1255.212890625,
-              1224.59375,
-              1321.2767578125
+              1568.5503906249996,
+              1725.78125,
+              1766.7419921874998
             ]
           }
         ],
         "shapes": [
           [
-            330,
-            361.00312499999995,
-            470,
-            456.00312499999995
+            60,
+            388.3587890624999,
+            90,
+            418.3587890624999
           ],
           [
-            330,
-            476.00312499999995,
-            470,
-            571.003125
+            390,
+            388.3587890624999,
+            420,
+            418.3587890624999
           ],
           [
-            500,
-            361.00312499999995,
-            640,
-            456.00312499999995
+            675.557627371476,
+            560.4226562499998,
+            705.557627371476,
+            590.4226562499998
           ],
           [
-            500,
-            476.00312499999995,
-            640,
-            571.003125
+            585.402994051995,
+            560.4226562499998,
+            615.402994051995,
+            590.4226562499998
           ],
           [
-            670,
-            361.00312499999995,
-            810,
-            456.00312499999995
+            541.573325554907,
+            626.4226562499998,
+            571.573325554907,
+            656.4226562499998
           ],
           [
-            670,
-            476.00312499999995,
-            810,
-            571.003125
+            558.6706135629713,
+            626.4226562499998,
+            588.6706135629713,
+            656.4226562499998
           ],
           [
-            100,
-            841.003125,
-            1700,
-            936.003125
+            703.5159500693487,
+            692.4226562499998,
+            733.5159500693487,
+            722.4226562499998
+          ],
+          [
+            710.6126802397794,
+            692.4226562499998,
+            740.6126802397794,
+            722.4226562499998
+          ],
+          [
+            621.4482153306026,
+            824.4226562499998,
+            651.4482153306026,
+            854.4226562499998
+          ],
+          [
+            842.4544595055131,
+            824.4226562499998,
+            872.4544595055131,
+            854.4226562499998
+          ],
+          [
+            640.8714636824766,
+            890.4226562499998,
+            670.8714636824766,
+            920.4226562499998
+          ],
+          [
+            746.5869657215405,
+            890.4226562499998,
+            776.5869657215405,
+            920.4226562499998
+          ],
+          [
+            619.8392282958201,
+            956.4226562499998,
+            649.8392282958201,
+            986.4226562499998
+          ],
+          [
+            676.770331713217,
+            956.4226562499998,
+            706.770331713217,
+            986.4226562499998
+          ],
+          [
+            968.8125418119079,
+            1088.4226562499998,
+            998.8125418119079,
+            1118.4226562499998
+          ],
+          [
+            894.0082147636213,
+            1088.4226562499998,
+            924.0082147636213,
+            1118.4226562499998
+          ],
+          [
+            783.6411698324335,
+            1154.4226562499998,
+            813.6411698324335,
+            1184.4226562499998
+          ],
+          [
+            760.6514214096726,
+            1154.4226562499998,
+            790.6514214096726,
+            1184.4226562499998
+          ],
+          [
+            892.064859346881,
+            1220.4226562499998,
+            922.064859346881,
+            1250.4226562499998
+          ],
+          [
+            861.831518632261,
+            1220.4226562499998,
+            891.831518632261,
+            1250.4226562499998
+          ],
+          [
+            1180,
+            474.4226562499998,
+            1740,
+            1314.4990234375
           ]
         ],
         "main_label_pixels": 40,
-        "kind": "conceptual mechanism",
+        "kind": "retained numerical figure",
         "new_project_execution": false
       },
       "narrow": {
         "width": 960,
-        "height": 1764,
-        "composition": "mask cells and storage lifetime",
+        "height": 2975,
+        "composition": "SYCL and CUDA call time on one GPU",
         "labels": [
           {
             "text": "Heterogeneous Batch Runtime",
@@ -569,232 +877,426 @@
             ]
           },
           {
-            "text": "MASK CELLS AND STORAGE LIFETIME",
+            "text": "A C++ runtime that compares three\nnumerical workloads on a CPU and on a\nGPU.",
             "size": 42,
             "bounds": [
               60.0,
               153.08515625000018,
-              842.3125,
-              219.1490234375001
+              857.109375,
+              351.27675781250014
             ]
           },
           {
-            "text": "Ordinary uncancelled sum",
-            "size": 48,
+            "text": "SYCL against CUDA on one RTX 4090",
+            "size": 46,
             "bounds": [
               60.0,
-              279.1490234375001,
-              668.171875,
-              354.6505859375002
+              411.27675781250014,
+              899.34375,
+              483.6324218750001
             ]
           },
           {
-            "text": "values",
+            "text": "First run",
+            "size": 42,
+            "bounds": [
+              110.0,
+              513.6324218750001,
+              275.0,
+              579.6962890625
+            ]
+          },
+          {
+            "text": "Second run",
+            "size": 42,
+            "bounds": [
+              380.0,
+              513.6324218750001,
+              609.0,
+              579.6962890625
+            ]
+          },
+          {
+            "text": "32 by 32 image",
             "size": 42,
             "bounds": [
               60.0,
-              384.1490234375001,
-              188.796875,
-              450.212890625
+              619.6962890625,
+              373.21875,
+              685.7601562499999
             ]
           },
           {
-            "text": "mask",
+            "text": "Masked sum",
+            "size": 42,
+            "bounds": [
+              90.0,
+              685.6962890625,
+              342.0625,
+              751.7601562499999
+            ]
+          },
+          {
+            "text": "Histogram",
+            "size": 42,
+            "bounds": [
+              90.0,
+              751.6962890625,
+              294.59375,
+              817.7601562499999
+            ]
+          },
+          {
+            "text": "Stencil",
+            "size": 42,
+            "bounds": [
+              90.0,
+              817.6962890625,
+              223.59375,
+              883.7601562499999
+            ]
+          },
+          {
+            "text": "256 by 256 image",
             "size": 42,
             "bounds": [
               60.0,
-              499.1490234375001,
-              166.0,
-              565.212890625
+              883.6962890625,
+              425.21875,
+              949.7601562499999
             ]
           },
           {
-            "text": "2",
-            "size": 50,
+            "text": "Masked sum",
+            "size": 42,
             "bounds": [
-              265.0,
-              386.1490234375001,
-              296.0,
-              464.7964843750001
+              90.0,
+              949.6962890625,
+              342.0625,
+              1015.7601562499999
             ]
           },
           {
-            "text": "1",
-            "size": 50,
+            "text": "Histogram",
+            "size": 42,
             "bounds": [
-              270.0,
-              501.1490234375001,
-              291.0,
-              579.7964843750001
+              90.0,
+              1015.6962890625,
+              294.59375,
+              1081.76015625
             ]
           },
           {
-            "text": "-3",
-            "size": 50,
+            "text": "Stencil",
+            "size": 42,
             "bounds": [
-              435.0,
-              386.1490234375001,
-              489.640625,
-              464.7964843750001
+              90.0,
+              1081.6962890625,
+              223.59375,
+              1147.76015625
             ]
           },
           {
-            "text": "0",
-            "size": 50,
+            "text": "1024 by 1024 image",
+            "size": 42,
             "bounds": [
-              440.0,
-              501.1490234375001,
-              473.0,
-              579.7964843750001
+              60.0,
+              1147.6962890625,
+              465.90625,
+              1213.76015625
             ]
           },
           {
-            "text": "5",
-            "size": 50,
+            "text": "Masked sum",
+            "size": 42,
             "bounds": [
-              605.0,
-              386.1490234375001,
-              636.0,
-              464.7964843750001
+              90.0,
+              1213.6962890625,
+              342.0625,
+              1279.76015625
             ]
           },
           {
-            "text": "1",
-            "size": 50,
+            "text": "Histogram",
+            "size": 42,
             "bounds": [
-              610.0,
-              501.1490234375001,
-              631.0,
-              579.7964843750001
+              90.0,
+              1279.6962890625,
+              294.59375,
+              1345.76015625
             ]
           },
           {
-            "text": "2 + 5 = 7.0",
+            "text": "Stencil",
+            "size": 42,
+            "bounds": [
+              90.0,
+              1345.6962890625,
+              223.59375,
+              1411.76015625
+            ]
+          },
+          {
+            "text": "0.90",
+            "size": 42,
+            "bounds": [
+              447.5000000000001,
+              1423.6962890625,
+              538.1562500000001,
+              1489.76015625
+            ]
+          },
+          {
+            "text": "0.95",
+            "size": 42,
+            "bounds": [
+              606.8749999999998,
+              1423.6962890625,
+              695.5312499999998,
+              1489.76015625
+            ]
+          },
+          {
+            "text": "1.00",
+            "size": 42,
+            "bounds": [
+              766.25,
+              1423.6962890625,
+              848.1875,
+              1489.76015625
+            ]
+          },
+          {
+            "text": "SYCL faster",
+            "size": 42,
+            "bounds": [
+              310.0,
+              1491.6962890625,
+              546.515625,
+              1557.76015625
+            ]
+          },
+          {
+            "text": "CUDA call",
+            "size": 42,
+            "bounds": [
+              686.25,
+              1491.6962890625,
+              889.0,
+              1557.76015625
+            ]
+          },
+          {
+            "text": "Median of 120 calls, SYCL time divided by\nCUDA time",
+            "size": 42,
+            "bounds": [
+              60.0,
+              1587.76015625,
+              894.171875,
+              1719.887890625
+            ]
+          },
+          {
+            "text": "SYCL median below CUDA",
+            "size": 42,
+            "bounds": [
+              90.0,
+              1809.887890625,
+              627.015625,
+              1875.9517578125
+            ]
+          },
+          {
+            "text": "0.7 to 11.3",
             "size": 66,
             "bounds": [
-              170.0,
-              674.1490234375001,
-              501.8125,
-              777.963671875
+              90.0,
+              1895.9517578125,
+              406.234375,
+              1999.76640625
             ]
           },
           {
-            "text": "A separate ownership rule",
-            "size": 48,
-            "bounds": [
-              60.0,
-              829.1490234375001,
-              665.84375,
-              904.6505859375002
-            ]
-          },
-          {
-            "text": "Input + output storage\nstay owned",
+            "text": "percent in all nine conditions of both\nruns",
             "size": 42,
             "bounds": [
-              125.0,
-              1004.1490234375001,
-              569.59375,
-              1136.2767578125001
+              90.0,
+              2009.76640625,
+              814.296875,
+              2141.894140625
             ]
           },
           {
-            "text": "Admit",
+            "text": "SYCL slower in",
             "size": 42,
             "bounds": [
-              60.0,
-              1259.1490234375,
-              176.0,
-              1325.212890625
+              90.0,
+              2191.894140625,
+              395.03125,
+              2257.9580078125
             ]
           },
           {
-            "text": "Cancel\nintent",
+            "text": "34 to 60",
+            "size": 66,
+            "bounds": [
+              90.0,
+              2277.9580078125,
+              361.359375,
+              2381.77265625
+            ]
+          },
+          {
+            "text": "of 120 back to back pairs in each\ncondition",
             "size": 42,
             "bounds": [
-              350.0,
-              1259.1490234375,
-              488.0,
-              1391.2767578125001
+              90.0,
+              2391.77265625,
+              749.21875,
+              2523.900390625
             ]
           },
           {
-            "text": "Physical\nreturn",
-            "size": 42,
-            "bounds": [
-              650.0,
-              1259.1490234375,
-              815.796875,
-              1391.2767578125001
-            ]
-          },
-          {
-            "text": "Cancel intent does not end the storage\nlifetime.",
+            "text": "One RTX 4090 under WSL on a working\ndesktop at 14 to 36 percent GPU load\nwhile idle. Complete synchronous calls,\nso this is not an idle card and not a\nsecond GPU vendor.",
             "size": 42,
             "bounds": [
               60.0,
-              1409.1490234375,
-              831.1875,
-              1541.2767578125001
-            ]
-          },
-          {
-            "text": "Cancellation intent does not establish\nphysical completion.",
-            "size": 42,
-            "bounds": [
-              60.0,
-              1591.2767578125001,
-              803.796875,
-              1723.4044921875002
+              2603.900390625,
+              855.890625,
+              2934.2197265625
             ]
           }
         ],
         "shapes": [
           [
-            230,
-            364.1490234375001,
-            370,
-            459.1490234375001
+            60,
+            523.6324218750001,
+            90,
+            553.6324218750001
           ],
           [
-            230,
-            479.1490234375001,
-            370,
-            574.1490234375001
+            330,
+            523.6324218750001,
+            360,
+            553.6324218750001
           ],
           [
-            400,
-            364.1490234375001,
-            540,
-            459.1490234375001
+            546.6943593116449,
+            695.6962890625,
+            576.6943593116449,
+            725.6962890625
           ],
           [
-            400,
-            479.1490234375001,
-            540,
-            574.1490234375001
+            474.85238588518354,
+            695.6962890625,
+            504.85238588518354,
+            725.6962890625
           ],
           [
-            570,
-            364.1490234375001,
-            710,
-            459.1490234375001
+            439.92561880156654,
+            761.6962890625,
+            469.92561880156654,
+            791.6962890625
           ],
           [
-            570,
-            479.1490234375001,
-            710,
-            574.1490234375001
+            453.55002018299274,
+            761.6962890625,
+            483.55002018299274,
+            791.6962890625
           ],
           [
-            100,
-            984.1490234375001,
-            860,
-            1149.1490234375
+            568.9736477115123,
+            827.6962890625,
+            598.9736477115123,
+            857.6962890625
+          ],
+          [
+            574.6288545660741,
+            827.6962890625,
+            604.6288545660741,
+            857.6962890625
+          ],
+          [
+            503.5759215915739,
+            959.6962890625,
+            533.5759215915739,
+            989.6962890625
+          ],
+          [
+            679.6902724184557,
+            959.6962890625,
+            709.6902724184557,
+            989.6962890625
+          ],
+          [
+            519.0538226219735,
+            1025.6962890625,
+            549.0538226219735,
+            1055.6962890625
+          ],
+          [
+            603.2958633093526,
+            1025.6962890625,
+            633.2958633093526,
+            1055.6962890625
+          ],
+          [
+            502.29376004823166,
+            1091.6962890625,
+            532.2937600482317,
+            1121.6962890625
+          ],
+          [
+            547.66073308397,
+            1091.6962890625,
+            577.66073308397,
+            1121.6962890625
+          ],
+          [
+            780.3818692563641,
+            1223.6962890625,
+            810.3818692563641,
+            1253.6962890625
+          ],
+          [
+            720.7721711397608,
+            1223.6962890625,
+            750.7721711397608,
+            1253.6962890625
+          ],
+          [
+            632.8234322102205,
+            1289.6962890625,
+            662.8234322102205,
+            1319.6962890625
+          ],
+          [
+            614.5034764358328,
+            1289.6962890625,
+            644.5034764358328,
+            1319.6962890625
+          ],
+          [
+            719.2235597920458,
+            1355.6962890625,
+            749.2235597920458,
+            1385.6962890625
+          ],
+          [
+            695.131366410083,
+            1355.6962890625,
+            725.131366410083,
+            1385.6962890625
+          ],
+          [
+            60,
+            1779.887890625,
+            900,
+            2553.900390625
           ]
         ],
         "main_label_pixels": 48,
-        "kind": "conceptual mechanism",
+        "kind": "retained numerical figure",
         "new_project_execution": false
       }
     },
@@ -2961,17 +3463,17 @@
     "fonttools": "4.63.0"
   },
   "inputs_sha256_lf": {
-    "assets/profile-explainers-input.json": "1e3c5cb8f0721cb28a100352879bae6f93688d391e25e10ed02437e6e772c4d7",
+    "assets/profile-explainers-input.json": "1ce7d5d14733a858447b03a54321a04e1e0130f6b3bce7d4d0bb99e172abc19f",
     "assets/profile-figure-tokens.json": "65e87d918e76744e0c222c3db1452e149091affabad37764531a79bcbf6fe81f",
     "scripts/render_project_explainers.py": "fc251bb957f83a0a4ad778375734b824d28720b1569a7450c56dd6326e108b10",
-    "scripts/profile_mechanisms.py": "36489ab1ce3df44f0a8b278d8c616f65b04b5aad1609417a758b08ecbfcaeb0d",
+    "scripts/profile_mechanisms.py": "97e457c83f892bd29efcbe038436542c3253cab61b91e583e3c98d2f97b93b1b",
     "requirements-figures.txt": "3bc78c01a3305d85d889b7ae16b9022a5dc38e5fd705ab1aec26b7cd00988024"
   },
   "outputs_sha256": {
-    "assets/explainers/runtime-obscur-wide.png": "94ab974e5f7370fa7e620087b2191cd46c9baa86b8062c9b90a5e73c0b66eaa2",
-    "assets/explainers/runtime-obscur-wide.svg": "8c2ae709254dfa2c1f3bff9d16f17bc778c5720fa583b94abe6e6e048c93a42e",
-    "assets/explainers/runtime-obscur-narrow.png": "7a29f244851954ff444851a93f4cc2554e0ee380501f1270299c94de7e6eb9eb",
-    "assets/explainers/runtime-obscur-narrow.svg": "bbb9fec06cbe6736e654715879eaedf92a865f9de267e1e7fd0861126718d0f5",
+    "assets/explainers/runtime-obscur-wide.png": "088db9604386dd06f7ee4293f11c0d6ed200281dea74e8856f2503f39f1529c3",
+    "assets/explainers/runtime-obscur-wide.svg": "66b6b80446d66740bd5dab844493a653173ef60fffc67c76ac01bb87c37862b7",
+    "assets/explainers/runtime-obscur-narrow.png": "cb5c3591bb446c5b6a2daa5adc464b46ec59bfee77f6b3561581fbf4d8c1fbb1",
+    "assets/explainers/runtime-obscur-narrow.svg": "a959208c3ec0b913a09e900407d7f52d1e3101a1a0eaa30fc617857833db0eeb",
     "assets/explainers/ragged-obscur-wide.png": "326819856e97d9489970a70eb7625b270e0dd6847088945c51c4b2650dc183eb",
     "assets/explainers/ragged-obscur-wide.svg": "9b6189fb2b1717181fa68ffaa35925c0164d2fd4f13b9fecb9f42848428d1e95",
     "assets/explainers/ragged-obscur-narrow.png": "60265dca1630e7821cdee39f380a857e81f18cf91c7ebd1fa827c38edc4d8d8a",
