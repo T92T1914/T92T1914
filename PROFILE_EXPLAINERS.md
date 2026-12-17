@@ -56,6 +56,15 @@ repositories using the linked source record, then review any changed provenance
 and consumers explicitly. `--check` validates all forty committed PNG/SVG files
 without plotting dependencies or executing any project.
 
+`python scripts/check_profile_sources.py --check` compares the head I last reviewed
+for each section and each explainer, listed in `assets/profile-sources.json`, with
+the default branch of that project. It says a section is stale when its README or
+a path it cites changed after that head. Exit code 1 means stale or a pin the
+manifest does not list, and 2 means GitHub refused or limited a read. It only reads.
+`python scripts/check_profile_sources.py --generate` writes the manifest from the
+README and the explainer inputs. A figure the README does not show is not checked.
+The tests run with `python -m unittest discover -s tests` and read no network.
+
 The phone editions have their own layout or reuse the accepted narrow source.
 Full size routes remain available for fine numerical labels. The detailed MCTS
 study remains collapsed. Ragged's first order illustration is narrower than the

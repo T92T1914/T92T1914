@@ -1,0 +1,748 @@
+{
+  "schema_version": 1,
+  "owner": "T92T1914",
+  "readme": "README.md",
+  "inputs": "assets/profile-explainers-input.json",
+  "sections": [
+    {
+      "section": "Heterogeneous Batch Runtime",
+      "repository": "heterogeneous-batch-runtime",
+      "reviewed_head": "bd29ccd4e08adb55ff06f0d042f38a074b8d2185",
+      "paths": [
+        "README.md",
+        "docs/backend-discovery.md",
+        "docs/batching-results.md",
+        "docs/cost-model.md",
+        "docs/cuda-gen4-results.md",
+        "docs/inference-cuda-results.md",
+        "docs/inference-results.md",
+        "docs/model-batching.md",
+        "docs/sycl-cuda-results.md",
+        "docs/sycl.md"
+      ],
+      "pins": [
+        {
+          "url": "https://github.com/T92T1914/heterogeneous-batch-runtime/blob/5d51afd321fc56e1e316ec3ce202d03cd6279146/docs/batching-results.md",
+          "kind": "blob",
+          "ref": "5d51afd321fc56e1e316ec3ce202d03cd6279146",
+          "path": "docs/batching-results.md"
+        },
+        {
+          "url": "https://github.com/T92T1914/heterogeneous-batch-runtime/blob/fb1b5e4b130253cd7c7f6eebf4dc798ec0682bdc/README.md",
+          "kind": "blob",
+          "ref": "fb1b5e4b130253cd7c7f6eebf4dc798ec0682bdc",
+          "path": "README.md"
+        },
+        {
+          "url": "https://github.com/T92T1914/heterogeneous-batch-runtime/blob/5d51afd321fc56e1e316ec3ce202d03cd6279146/docs/model-batching.md",
+          "kind": "blob",
+          "ref": "5d51afd321fc56e1e316ec3ce202d03cd6279146",
+          "path": "docs/model-batching.md"
+        },
+        {
+          "url": "https://github.com/T92T1914/heterogeneous-batch-runtime/blob/aa7fcafe5dde9f33707e0c1029a8bd67bc9ec240/docs/cost-model.md",
+          "kind": "blob",
+          "ref": "aa7fcafe5dde9f33707e0c1029a8bd67bc9ec240",
+          "path": "docs/cost-model.md"
+        },
+        {
+          "url": "https://github.com/T92T1914/heterogeneous-batch-runtime/blob/bd29ccd4e08adb55ff06f0d042f38a074b8d2185/docs/cuda-gen4-results.md",
+          "kind": "blob",
+          "ref": "bd29ccd4e08adb55ff06f0d042f38a074b8d2185",
+          "path": "docs/cuda-gen4-results.md"
+        },
+        {
+          "url": "https://github.com/T92T1914/heterogeneous-batch-runtime/blob/23de9b31fa89956fe2e8c278dcd601d656772424/docs/sycl.md",
+          "kind": "blob",
+          "ref": "23de9b31fa89956fe2e8c278dcd601d656772424",
+          "path": "docs/sycl.md"
+        },
+        {
+          "url": "https://github.com/T92T1914/heterogeneous-batch-runtime/blob/cd42a3f0039c5a66f489430baeeaf8888ee4f6ef/docs/sycl-cuda-results.md",
+          "kind": "blob",
+          "ref": "cd42a3f0039c5a66f489430baeeaf8888ee4f6ef",
+          "path": "docs/sycl-cuda-results.md"
+        },
+        {
+          "url": "https://github.com/T92T1914/heterogeneous-batch-runtime/blob/e9346dac005e8dc4558b029cd813e260dce0236a/docs/inference-results.md",
+          "kind": "blob",
+          "ref": "e9346dac005e8dc4558b029cd813e260dce0236a",
+          "path": "docs/inference-results.md"
+        },
+        {
+          "url": "https://github.com/T92T1914/heterogeneous-batch-runtime/blob/e9346dac005e8dc4558b029cd813e260dce0236a/docs/inference-cuda-results.md",
+          "kind": "blob",
+          "ref": "e9346dac005e8dc4558b029cd813e260dce0236a",
+          "path": "docs/inference-cuda-results.md"
+        },
+        {
+          "url": "https://github.com/T92T1914/heterogeneous-batch-runtime/blob/e9346dac005e8dc4558b029cd813e260dce0236a/docs/backend-discovery.md",
+          "kind": "blob",
+          "ref": "e9346dac005e8dc4558b029cd813e260dce0236a",
+          "path": "docs/backend-discovery.md"
+        }
+      ]
+    },
+    {
+      "section": "Ragged Pooling for PyTorch",
+      "repository": "ragged-pool",
+      "reviewed_head": "4637c19e074d16073e35b100690d3582fa8c43df",
+      "paths": [
+        "README.md",
+        "cuda/README.md",
+        "cuda/evidence/compiled-windows-sm89-20261021.json",
+        "cuda/evidence/windows-sm89-20261021.json",
+        "docs/contract.md",
+        "docs/distributed-admission.md",
+        "docs/distributed-cpu.md",
+        "docs/install.md",
+        "docs/padded-export.md",
+        "docs/padded-second-order.md",
+        "docs/ragged-pool-clair.png",
+        "docs/ragged-pool-obscur.png",
+        "docs/releases/v0.2.0.md",
+        "docs/second-order.md"
+      ],
+      "pins": [
+        {
+          "url": "https://github.com/T92T1914/ragged-pool/blob/4637c19e074d16073e35b100690d3582fa8c43df/README.md",
+          "kind": "blob",
+          "ref": "4637c19e074d16073e35b100690d3582fa8c43df",
+          "path": "README.md"
+        },
+        {
+          "url": "https://github.com/T92T1914/ragged-pool/releases/tag/v0.2.0",
+          "kind": "releases/tag",
+          "ref": "v0.2.0",
+          "path": ""
+        },
+        {
+          "url": "https://github.com/T92T1914/ragged-pool/blob/84302af085b83f6bda8e76ffa676569b26e46cb4/docs/install.md",
+          "kind": "blob",
+          "ref": "84302af085b83f6bda8e76ffa676569b26e46cb4",
+          "path": "docs/install.md"
+        },
+        {
+          "url": "https://github.com/T92T1914/ragged-pool/blob/84302af085b83f6bda8e76ffa676569b26e46cb4/docs/releases/v0.2.0.md",
+          "kind": "blob",
+          "ref": "84302af085b83f6bda8e76ffa676569b26e46cb4",
+          "path": "docs/releases/v0.2.0.md"
+        },
+        {
+          "url": "https://github.com/T92T1914/ragged-pool/blob/f2031fe8297df24c407413ac76856fc5feabe53b/docs/contract.md",
+          "kind": "blob",
+          "ref": "f2031fe8297df24c407413ac76856fc5feabe53b",
+          "path": "docs/contract.md"
+        },
+        {
+          "url": "https://github.com/T92T1914/ragged-pool/blob/f2031fe8297df24c407413ac76856fc5feabe53b/docs/second-order.md",
+          "kind": "blob",
+          "ref": "f2031fe8297df24c407413ac76856fc5feabe53b",
+          "path": "docs/second-order.md"
+        },
+        {
+          "url": "https://github.com/T92T1914/ragged-pool/blob/f2031fe8297df24c407413ac76856fc5feabe53b/docs/padded-second-order.md",
+          "kind": "blob",
+          "ref": "f2031fe8297df24c407413ac76856fc5feabe53b",
+          "path": "docs/padded-second-order.md"
+        },
+        {
+          "url": "https://github.com/T92T1914/ragged-pool/blob/f2031fe8297df24c407413ac76856fc5feabe53b/docs/padded-export.md",
+          "kind": "blob",
+          "ref": "f2031fe8297df24c407413ac76856fc5feabe53b",
+          "path": "docs/padded-export.md"
+        },
+        {
+          "url": "https://github.com/T92T1914/ragged-pool/blob/1cfc678d33bb34c036d8f0336ecfd986a6e97ea2/cuda/README.md",
+          "kind": "blob",
+          "ref": "1cfc678d33bb34c036d8f0336ecfd986a6e97ea2",
+          "path": "cuda/README.md"
+        },
+        {
+          "url": "https://github.com/T92T1914/ragged-pool/blob/98a2748e8eca8fd03442c86e8504d9a03bd5c3bc/cuda/evidence/windows-sm89-20261021.json",
+          "kind": "blob",
+          "ref": "98a2748e8eca8fd03442c86e8504d9a03bd5c3bc",
+          "path": "cuda/evidence/windows-sm89-20261021.json"
+        },
+        {
+          "url": "https://github.com/T92T1914/ragged-pool/blob/fcbdb698cab1fc0549e9b27c7ec69b8e2cce69a4/cuda/evidence/compiled-windows-sm89-20261021.json",
+          "kind": "blob",
+          "ref": "fcbdb698cab1fc0549e9b27c7ec69b8e2cce69a4",
+          "path": "cuda/evidence/compiled-windows-sm89-20261021.json"
+        },
+        {
+          "url": "https://github.com/T92T1914/ragged-pool/blob/1cfc678d33bb34c036d8f0336ecfd986a6e97ea2/docs/distributed-cpu.md",
+          "kind": "blob",
+          "ref": "1cfc678d33bb34c036d8f0336ecfd986a6e97ea2",
+          "path": "docs/distributed-cpu.md"
+        },
+        {
+          "url": "https://github.com/T92T1914/ragged-pool/blob/1cfc678d33bb34c036d8f0336ecfd986a6e97ea2/docs/distributed-admission.md",
+          "kind": "blob",
+          "ref": "1cfc678d33bb34c036d8f0336ecfd986a6e97ea2",
+          "path": "docs/distributed-admission.md"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/T92T1914/ragged-pool/aef163e504f80107f7aa46ac21bbe32a719ead3b/docs/ragged-pool-obscur.png",
+          "kind": "raw",
+          "ref": "aef163e504f80107f7aa46ac21bbe32a719ead3b",
+          "path": "docs/ragged-pool-obscur.png"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/T92T1914/ragged-pool/91470d74a0559a5f6f0168deb27f27f87152d66a/docs/ragged-pool-clair.png",
+          "kind": "raw",
+          "ref": "91470d74a0559a5f6f0168deb27f27f87152d66a",
+          "path": "docs/ragged-pool-clair.png"
+        }
+      ]
+    },
+    {
+      "section": "MCTS Combat Engine",
+      "repository": "mcts-combat-engine",
+      "reviewed_head": "36c1685adcfcd7644e838a577b85623dfe9c326c",
+      "paths": [
+        "README.md",
+        "docs/encounter-outcomes.md",
+        "docs/linux-managed-episode.md",
+        "docs/managed-encounters.md",
+        "docs/mcts-decision-clair-wide.png",
+        "docs/mcts-decision-clair.png",
+        "docs/mcts-decision-obscur-wide.png",
+        "docs/mcts-decision-obscur.png",
+        "docs/root-allocation.md",
+        "docs/root-allocation/results.json",
+        "docs/visual-example.md"
+      ],
+      "pins": [
+        {
+          "url": "https://github.com/T92T1914/mcts-combat-engine/blob/36c1685adcfcd7644e838a577b85623dfe9c326c/README.md",
+          "kind": "blob",
+          "ref": "36c1685adcfcd7644e838a577b85623dfe9c326c",
+          "path": "README.md"
+        },
+        {
+          "url": "https://github.com/T92T1914/mcts-combat-engine/blob/d075b7ea94d32de178d8e6e766ab7c66bf8b101e/docs/linux-managed-episode.md",
+          "kind": "blob",
+          "ref": "d075b7ea94d32de178d8e6e766ab7c66bf8b101e",
+          "path": "docs/linux-managed-episode.md"
+        },
+        {
+          "url": "https://github.com/T92T1914/mcts-combat-engine/blob/2a8d2ac354415d765542d61b195dd01baf9c475c/docs/encounter-outcomes.md",
+          "kind": "blob",
+          "ref": "2a8d2ac354415d765542d61b195dd01baf9c475c",
+          "path": "docs/encounter-outcomes.md"
+        },
+        {
+          "url": "https://github.com/T92T1914/mcts-combat-engine/blob/2a8d2ac354415d765542d61b195dd01baf9c475c/docs/managed-encounters.md",
+          "kind": "blob",
+          "ref": "2a8d2ac354415d765542d61b195dd01baf9c475c",
+          "path": "docs/managed-encounters.md"
+        },
+        {
+          "url": "https://github.com/T92T1914/mcts-combat-engine/blob/0d516b9f8e779708f9139d67116198a87f9ced7f/docs/root-allocation.md",
+          "kind": "blob",
+          "ref": "0d516b9f8e779708f9139d67116198a87f9ced7f",
+          "path": "docs/root-allocation.md"
+        },
+        {
+          "url": "https://github.com/T92T1914/mcts-combat-engine/blob/0d516b9f8e779708f9139d67116198a87f9ced7f/docs/root-allocation/results.json",
+          "kind": "blob",
+          "ref": "0d516b9f8e779708f9139d67116198a87f9ced7f",
+          "path": "docs/root-allocation/results.json"
+        },
+        {
+          "url": "https://github.com/T92T1914/mcts-combat-engine/blob/1f2ba0672a5438cd8c6436cb84f1d243fb149527/docs/visual-example.md",
+          "kind": "blob",
+          "ref": "1f2ba0672a5438cd8c6436cb84f1d243fb149527",
+          "path": "docs/visual-example.md"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/T92T1914/mcts-combat-engine/1f2ba0672a5438cd8c6436cb84f1d243fb149527/docs/mcts-decision-obscur-wide.png",
+          "kind": "raw",
+          "ref": "1f2ba0672a5438cd8c6436cb84f1d243fb149527",
+          "path": "docs/mcts-decision-obscur-wide.png"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/T92T1914/mcts-combat-engine/1f2ba0672a5438cd8c6436cb84f1d243fb149527/docs/mcts-decision-clair-wide.png",
+          "kind": "raw",
+          "ref": "1f2ba0672a5438cd8c6436cb84f1d243fb149527",
+          "path": "docs/mcts-decision-clair-wide.png"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/T92T1914/mcts-combat-engine/1f2ba0672a5438cd8c6436cb84f1d243fb149527/docs/mcts-decision-obscur.png",
+          "kind": "raw",
+          "ref": "1f2ba0672a5438cd8c6436cb84f1d243fb149527",
+          "path": "docs/mcts-decision-obscur.png"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/T92T1914/mcts-combat-engine/1f2ba0672a5438cd8c6436cb84f1d243fb149527/docs/mcts-decision-clair.png",
+          "kind": "raw",
+          "ref": "1f2ba0672a5438cd8c6436cb84f1d243fb149527",
+          "path": "docs/mcts-decision-clair.png"
+        }
+      ]
+    },
+    {
+      "section": "Exact Blackjack Solver",
+      "repository": "exact-blackjack-solver",
+      "reviewed_head": "f9ddc653be15124f27b39f8f2c8e9d4460d24409",
+      "paths": [
+        "README.md",
+        "docs/ace-terminal-reuse.md",
+        "docs/blackjack-composition-clair-wide.png",
+        "docs/blackjack-composition-clair.png",
+        "docs/blackjack-composition-obscur-wide.png",
+        "docs/blackjack-composition-obscur.png",
+        "docs/bounded-resplit-calculation.md",
+        "docs/compiled-core.md",
+        "docs/visual-example.md"
+      ],
+      "pins": [
+        {
+          "url": "https://github.com/T92T1914/exact-blackjack-solver/blob/7cd97b5d686089a429b7c31dd610b3f7a034ede5/README.md",
+          "kind": "blob",
+          "ref": "7cd97b5d686089a429b7c31dd610b3f7a034ede5",
+          "path": "README.md"
+        },
+        {
+          "url": "https://github.com/T92T1914/exact-blackjack-solver/blob/689a6ee94b8be3948ab384c869f3476a0e396773/docs/bounded-resplit-calculation.md",
+          "kind": "blob",
+          "ref": "689a6ee94b8be3948ab384c869f3476a0e396773",
+          "path": "docs/bounded-resplit-calculation.md"
+        },
+        {
+          "url": "https://github.com/T92T1914/exact-blackjack-solver/blob/f9ddc653be15124f27b39f8f2c8e9d4460d24409/docs/compiled-core.md",
+          "kind": "blob",
+          "ref": "f9ddc653be15124f27b39f8f2c8e9d4460d24409",
+          "path": "docs/compiled-core.md"
+        },
+        {
+          "url": "https://github.com/T92T1914/exact-blackjack-solver/blob/259aa8aedf84510887d8dbf3e5bf928c1447458a/docs/ace-terminal-reuse.md",
+          "kind": "blob",
+          "ref": "259aa8aedf84510887d8dbf3e5bf928c1447458a",
+          "path": "docs/ace-terminal-reuse.md"
+        },
+        {
+          "url": "https://github.com/T92T1914/exact-blackjack-solver/blob/c5fa104375fca65404cfdf2ddda015d9eb6a54a2/docs/ace-terminal-reuse.md",
+          "kind": "blob",
+          "ref": "c5fa104375fca65404cfdf2ddda015d9eb6a54a2",
+          "path": "docs/ace-terminal-reuse.md"
+        },
+        {
+          "url": "https://github.com/T92T1914/exact-blackjack-solver/blob/7cd97b5d686089a429b7c31dd610b3f7a034ede5/docs/visual-example.md",
+          "kind": "blob",
+          "ref": "7cd97b5d686089a429b7c31dd610b3f7a034ede5",
+          "path": "docs/visual-example.md"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/T92T1914/exact-blackjack-solver/7cd97b5d686089a429b7c31dd610b3f7a034ede5/docs/blackjack-composition-obscur-wide.png",
+          "kind": "raw",
+          "ref": "7cd97b5d686089a429b7c31dd610b3f7a034ede5",
+          "path": "docs/blackjack-composition-obscur-wide.png"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/T92T1914/exact-blackjack-solver/7cd97b5d686089a429b7c31dd610b3f7a034ede5/docs/blackjack-composition-clair-wide.png",
+          "kind": "raw",
+          "ref": "7cd97b5d686089a429b7c31dd610b3f7a034ede5",
+          "path": "docs/blackjack-composition-clair-wide.png"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/T92T1914/exact-blackjack-solver/7cd97b5d686089a429b7c31dd610b3f7a034ede5/docs/blackjack-composition-obscur.png",
+          "kind": "raw",
+          "ref": "7cd97b5d686089a429b7c31dd610b3f7a034ede5",
+          "path": "docs/blackjack-composition-obscur.png"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/T92T1914/exact-blackjack-solver/7cd97b5d686089a429b7c31dd610b3f7a034ede5/docs/blackjack-composition-clair.png",
+          "kind": "raw",
+          "ref": "7cd97b5d686089a429b7c31dd610b3f7a034ede5",
+          "path": "docs/blackjack-composition-clair.png"
+        }
+      ]
+    },
+    {
+      "section": "Tornado Atlas",
+      "repository": "tornado-atlas",
+      "reviewed_head": "648b6bf70bdd25dc7f6a6c06a632aeffea7f775a",
+      "paths": [
+        "README.md",
+        "docs/el-reno-funnel-estimate.md"
+      ],
+      "pins": [
+        {
+          "url": "https://github.com/T92T1914/tornado-atlas/blob/13ad173ff99fea6c13f2f3205792edfca18bbe60/README.md",
+          "kind": "blob",
+          "ref": "13ad173ff99fea6c13f2f3205792edfca18bbe60",
+          "path": "README.md"
+        },
+        {
+          "url": "https://github.com/T92T1914/tornado-atlas/blob/648b6bf/docs/el-reno-funnel-estimate.md",
+          "kind": "blob",
+          "ref": "648b6bf",
+          "path": "docs/el-reno-funnel-estimate.md"
+        }
+      ]
+    },
+    {
+      "section": "Shipment Exception Workspace",
+      "repository": "shipment-exception-workspace",
+      "reviewed_head": "750823a2592ff658190ea96eb0c9dae5c8de8120",
+      "paths": [
+        "README.md",
+        "docs/DESIGN.md",
+        "docs/backup-and-restore.md",
+        "docs/capacity-study.md",
+        "docs/dependency-outages.md",
+        "docs/hosted-demo.md",
+        "docs/install.md",
+        "docs/operator-walkthrough.md"
+      ],
+      "pins": [
+        {
+          "url": "https://github.com/T92T1914/shipment-exception-workspace/blob/750823a2592ff658190ea96eb0c9dae5c8de8120/README.md",
+          "kind": "blob",
+          "ref": "750823a2592ff658190ea96eb0c9dae5c8de8120",
+          "path": "README.md"
+        },
+        {
+          "url": "https://github.com/T92T1914/shipment-exception-workspace/blob/e631e638a4e73f7a8104fababc753f5761fd930c/docs/dependency-outages.md",
+          "kind": "blob",
+          "ref": "e631e638a4e73f7a8104fababc753f5761fd930c",
+          "path": "docs/dependency-outages.md"
+        },
+        {
+          "url": "https://github.com/T92T1914/shipment-exception-workspace/releases/tag/v0.9.1",
+          "kind": "releases/tag",
+          "ref": "v0.9.1",
+          "path": ""
+        },
+        {
+          "url": "https://github.com/T92T1914/shipment-exception-workspace/blob/d896ee50cac361a2e59a9d8abc09e0bd116c8ddb/docs/install.md",
+          "kind": "blob",
+          "ref": "d896ee50cac361a2e59a9d8abc09e0bd116c8ddb",
+          "path": "docs/install.md"
+        },
+        {
+          "url": "https://github.com/T92T1914/shipment-exception-workspace/blob/618aa4f18394064004318ea3619ae2412d609c8c/docs/operator-walkthrough.md",
+          "kind": "blob",
+          "ref": "618aa4f18394064004318ea3619ae2412d609c8c",
+          "path": "docs/operator-walkthrough.md"
+        },
+        {
+          "url": "https://github.com/T92T1914/shipment-exception-workspace/blob/d896ee50cac361a2e59a9d8abc09e0bd116c8ddb/docs/hosted-demo.md",
+          "kind": "blob",
+          "ref": "d896ee50cac361a2e59a9d8abc09e0bd116c8ddb",
+          "path": "docs/hosted-demo.md"
+        },
+        {
+          "url": "https://github.com/T92T1914/shipment-exception-workspace/blob/8cb3de10985287187aa743271bb7e43a28d13eff/docs/capacity-study.md",
+          "kind": "blob",
+          "ref": "8cb3de10985287187aa743271bb7e43a28d13eff",
+          "path": "docs/capacity-study.md"
+        },
+        {
+          "url": "https://github.com/T92T1914/shipment-exception-workspace/blob/b2ff568e49ef037a7a585f0ee39be79a11d81f6f/docs/backup-and-restore.md",
+          "kind": "blob",
+          "ref": "b2ff568e49ef037a7a585f0ee39be79a11d81f6f",
+          "path": "docs/backup-and-restore.md"
+        },
+        {
+          "url": "https://github.com/T92T1914/shipment-exception-workspace/blob/f74410728d700f93e689256a1b96a1bf5885fea4/docs/DESIGN.md",
+          "kind": "blob",
+          "ref": "f74410728d700f93e689256a1b96a1bf5885fea4",
+          "path": "docs/DESIGN.md"
+        },
+        {
+          "url": "https://github.com/T92T1914/shipment-exception-workspace/blob/e631e638a4e73f7a8104fababc753f5761fd930c/README.md",
+          "kind": "blob",
+          "ref": "e631e638a4e73f7a8104fababc753f5761fd930c",
+          "path": "README.md"
+        }
+      ]
+    },
+    {
+      "section": "Freight Forecast",
+      "repository": "freight-forecast",
+      "reviewed_head": "9bc8e84dad7b1a8d9f6b910f2fa81c001e98742e",
+      "paths": [
+        "README.md",
+        "docs/forecast-comparison.md",
+        "docs/freight-forecast-clair-wide.png",
+        "docs/freight-forecast-clair.png",
+        "docs/freight-forecast-obscur-wide.png",
+        "docs/freight-forecast-obscur.png",
+        "docs/real-time-evaluation.md",
+        "docs/visual-example.md"
+      ],
+      "pins": [
+        {
+          "url": "https://github.com/T92T1914/freight-forecast/blob/9bc8e84dad7b1a8d9f6b910f2fa81c001e98742e/README.md",
+          "kind": "blob",
+          "ref": "9bc8e84dad7b1a8d9f6b910f2fa81c001e98742e",
+          "path": "README.md"
+        },
+        {
+          "url": "https://github.com/T92T1914/freight-forecast/blob/9bc8e84dad7b1a8d9f6b910f2fa81c001e98742e/docs/forecast-comparison.md",
+          "kind": "blob",
+          "ref": "9bc8e84dad7b1a8d9f6b910f2fa81c001e98742e",
+          "path": "docs/forecast-comparison.md"
+        },
+        {
+          "url": "https://github.com/T92T1914/freight-forecast/blob/9bc8e84dad7b1a8d9f6b910f2fa81c001e98742e/docs/real-time-evaluation.md",
+          "kind": "blob",
+          "ref": "9bc8e84dad7b1a8d9f6b910f2fa81c001e98742e",
+          "path": "docs/real-time-evaluation.md"
+        },
+        {
+          "url": "https://github.com/T92T1914/freight-forecast/blob/c0fec6035e8b93609b422d692b6a4a975d0d6707/docs/visual-example.md",
+          "kind": "blob",
+          "ref": "c0fec6035e8b93609b422d692b6a4a975d0d6707",
+          "path": "docs/visual-example.md"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/T92T1914/freight-forecast/c0fec6035e8b93609b422d692b6a4a975d0d6707/docs/freight-forecast-obscur-wide.png",
+          "kind": "raw",
+          "ref": "c0fec6035e8b93609b422d692b6a4a975d0d6707",
+          "path": "docs/freight-forecast-obscur-wide.png"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/T92T1914/freight-forecast/c0fec6035e8b93609b422d692b6a4a975d0d6707/docs/freight-forecast-clair-wide.png",
+          "kind": "raw",
+          "ref": "c0fec6035e8b93609b422d692b6a4a975d0d6707",
+          "path": "docs/freight-forecast-clair-wide.png"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/T92T1914/freight-forecast/c0fec6035e8b93609b422d692b6a4a975d0d6707/docs/freight-forecast-obscur.png",
+          "kind": "raw",
+          "ref": "c0fec6035e8b93609b422d692b6a4a975d0d6707",
+          "path": "docs/freight-forecast-obscur.png"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/T92T1914/freight-forecast/c0fec6035e8b93609b422d692b6a4a975d0d6707/docs/freight-forecast-clair.png",
+          "kind": "raw",
+          "ref": "c0fec6035e8b93609b422d692b6a4a975d0d6707",
+          "path": "docs/freight-forecast-clair.png"
+        }
+      ]
+    },
+    {
+      "section": "Adaptive Timing Engine",
+      "repository": "adaptive-timing-engine",
+      "reviewed_head": "6a66138ab4ef3e0cf27b53df8e120937b2b44fd4",
+      "paths": [
+        "README.md",
+        "docs/adaptive-timing-clair-wide.png",
+        "docs/adaptive-timing-clair.png",
+        "docs/adaptive-timing-obscur-wide.png",
+        "docs/adaptive-timing-obscur.png",
+        "docs/gpu-queue-depth.md",
+        "docs/gpu-queue-study.md",
+        "docs/queue-model.md",
+        "docs/revision-file.md",
+        "docs/visual-example.md"
+      ],
+      "pins": [
+        {
+          "url": "https://github.com/T92T1914/adaptive-timing-engine/blob/689fe2166e0e6f7fd0ced16f752341aed72c2db4/README.md",
+          "kind": "blob",
+          "ref": "689fe2166e0e6f7fd0ced16f752341aed72c2db4",
+          "path": "README.md"
+        },
+        {
+          "url": "https://github.com/T92T1914/adaptive-timing-engine/blob/9cadd27c8c72f07c371c54525671c0254a160f20/docs/revision-file.md",
+          "kind": "blob",
+          "ref": "9cadd27c8c72f07c371c54525671c0254a160f20",
+          "path": "docs/revision-file.md"
+        },
+        {
+          "url": "https://github.com/T92T1914/adaptive-timing-engine/blob/84ef33951baace37653fb6cd8f88ea7d27fe0f03/docs/queue-model.md",
+          "kind": "blob",
+          "ref": "84ef33951baace37653fb6cd8f88ea7d27fe0f03",
+          "path": "docs/queue-model.md"
+        },
+        {
+          "url": "https://github.com/T92T1914/adaptive-timing-engine/blob/942518f/docs/gpu-queue-study.md",
+          "kind": "blob",
+          "ref": "942518f",
+          "path": "docs/gpu-queue-study.md"
+        },
+        {
+          "url": "https://github.com/T92T1914/adaptive-timing-engine/blob/4a94bf6c2522608d434af41869162188a3be2d72/docs/gpu-queue-study.md",
+          "kind": "blob",
+          "ref": "4a94bf6c2522608d434af41869162188a3be2d72",
+          "path": "docs/gpu-queue-study.md"
+        },
+        {
+          "url": "https://github.com/T92T1914/adaptive-timing-engine/blob/6a66138ab4ef3e0cf27b53df8e120937b2b44fd4/docs/gpu-queue-depth.md",
+          "kind": "blob",
+          "ref": "6a66138ab4ef3e0cf27b53df8e120937b2b44fd4",
+          "path": "docs/gpu-queue-depth.md"
+        },
+        {
+          "url": "https://github.com/T92T1914/adaptive-timing-engine/blob/f7aa539372120217e5739dfb0d2dcbd5120888d5/docs/visual-example.md",
+          "kind": "blob",
+          "ref": "f7aa539372120217e5739dfb0d2dcbd5120888d5",
+          "path": "docs/visual-example.md"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/T92T1914/adaptive-timing-engine/f7aa539372120217e5739dfb0d2dcbd5120888d5/docs/adaptive-timing-obscur-wide.png",
+          "kind": "raw",
+          "ref": "f7aa539372120217e5739dfb0d2dcbd5120888d5",
+          "path": "docs/adaptive-timing-obscur-wide.png"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/T92T1914/adaptive-timing-engine/f7aa539372120217e5739dfb0d2dcbd5120888d5/docs/adaptive-timing-clair-wide.png",
+          "kind": "raw",
+          "ref": "f7aa539372120217e5739dfb0d2dcbd5120888d5",
+          "path": "docs/adaptive-timing-clair-wide.png"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/T92T1914/adaptive-timing-engine/f7aa539372120217e5739dfb0d2dcbd5120888d5/docs/adaptive-timing-obscur.png",
+          "kind": "raw",
+          "ref": "f7aa539372120217e5739dfb0d2dcbd5120888d5",
+          "path": "docs/adaptive-timing-obscur.png"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/T92T1914/adaptive-timing-engine/f7aa539372120217e5739dfb0d2dcbd5120888d5/docs/adaptive-timing-clair.png",
+          "kind": "raw",
+          "ref": "f7aa539372120217e5739dfb0d2dcbd5120888d5",
+          "path": "docs/adaptive-timing-clair.png"
+        }
+      ]
+    },
+    {
+      "section": "Clair and Obscur",
+      "repository": "clair-obscur-themes",
+      "reviewed_head": "926ff3dab09f0a68377d00d0dbb76992d420f2a6",
+      "paths": [
+        "README.md",
+        "docs/clone-hero.md",
+        "docs/garmin-watchface.md",
+        "docs/samsung-icons.md"
+      ],
+      "pins": [
+        {
+          "url": "https://github.com/T92T1914/clair-obscur-themes/blob/926ff3dab09f0a68377d00d0dbb76992d420f2a6/README.md",
+          "kind": "blob",
+          "ref": "926ff3dab09f0a68377d00d0dbb76992d420f2a6",
+          "path": "README.md"
+        },
+        {
+          "url": "https://github.com/T92T1914/clair-obscur-themes/blob/6d9647ed350076019143b75bdfa6d72a9b72ce15/docs/garmin-watchface.md",
+          "kind": "blob",
+          "ref": "6d9647ed350076019143b75bdfa6d72a9b72ce15",
+          "path": "docs/garmin-watchface.md"
+        },
+        {
+          "url": "https://github.com/T92T1914/clair-obscur-themes/blob/6d9647ed350076019143b75bdfa6d72a9b72ce15/docs/samsung-icons.md",
+          "kind": "blob",
+          "ref": "6d9647ed350076019143b75bdfa6d72a9b72ce15",
+          "path": "docs/samsung-icons.md"
+        },
+        {
+          "url": "https://github.com/T92T1914/clair-obscur-themes/blob/d96a4a084d0441faa4cf4647aaa37a187dc6f33d/docs/clone-hero.md",
+          "kind": "blob",
+          "ref": "d96a4a084d0441faa4cf4647aaa37a187dc6f33d",
+          "path": "docs/clone-hero.md"
+        }
+      ]
+    }
+  ],
+  "explainers": [
+    {
+      "id": "runtime",
+      "repository": "heterogeneous-batch-runtime",
+      "reviewed_head": "cd42a3f0039c5a66f489430baeeaf8888ee4f6ef",
+      "paths": [
+        "README.md",
+        "docs/sycl-cuda-results.md"
+      ]
+    },
+    {
+      "id": "ragged",
+      "repository": "ragged-pool",
+      "reviewed_head": "ddf8002cfd351723ff7a9e6c7471a966b8fe33db",
+      "paths": [
+        "README.md",
+        "docs/contract.md"
+      ]
+    },
+    {
+      "id": "mcts",
+      "repository": "mcts-combat-engine",
+      "reviewed_head": "bb9a56fcdd9ce95d55bf9fbed8bfc11f17bcd8e3",
+      "paths": [
+        "docs/visual-example.md",
+        "docs/visual-example-data.json"
+      ]
+    },
+    {
+      "id": "solver",
+      "repository": "exact-blackjack-solver",
+      "reviewed_head": "4f2128eb9692bade742e6684ddc27919b2c63633",
+      "paths": [
+        "docs/visual-example.md",
+        "docs/visual-example-data.json"
+      ]
+    },
+    {
+      "id": "atlas",
+      "repository": "tornado-atlas",
+      "reviewed_head": "648b6bf70bdd25dc7f6a6c06a632aeffea7f775a",
+      "paths": [
+        "README.md",
+        "docs/event-replay-packages.md",
+        "docs/archive-dossiers.md"
+      ]
+    },
+    {
+      "id": "shipment",
+      "repository": "shipment-exception-workspace",
+      "reviewed_head": "67d10a531371b1f37b8dfbb7d4ed4fa5bdd3093c",
+      "paths": [
+        "README.md",
+        "docs/operator-walkthrough.md",
+        "docs/DESIGN.md"
+      ]
+    },
+    {
+      "id": "freight",
+      "repository": "freight-forecast",
+      "reviewed_head": "146ecc8efafe172deb41fb067b51329c1c4e8b8d",
+      "paths": [
+        "README.md",
+        "docs/visual-example.md"
+      ]
+    },
+    {
+      "id": "adaptive",
+      "repository": "adaptive-timing-engine",
+      "reviewed_head": "0e63441b6ce772244c507054bf9d10539ba4475a",
+      "paths": [
+        "docs/visual-example.md",
+        "docs/visual-example-data.json",
+        "docs/revision-file.md"
+      ]
+    },
+    {
+      "id": "themes",
+      "repository": "clair-obscur-themes",
+      "reviewed_head": "25d367cd50f3413ad4e97132710dce5873e88f6b",
+      "paths": [
+        "README.md",
+        "docs/acceptance.md",
+        "tokens-monochrome.json"
+      ]
+    },
+    {
+      "id": "calendar",
+      "repository": "calendar-tracker-ai",
+      "reviewed_head": "8a42a32aa73dcdc9582773c960da5b43297dd3ea",
+      "paths": [
+        "README.md",
+        "calendar_tracker.py",
+        "test_calendar_tracker.py"
+      ]
+    }
+  ]
+}
