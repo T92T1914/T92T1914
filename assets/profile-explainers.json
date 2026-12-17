@@ -15,7 +15,7 @@
           "docs/sycl-cuda-results.md"
         ],
         "subtitle": "A C++ runtime that runs three numerical workloads on a CPU or a GPU.",
-        "footer": "One RTX 4090 under WSL. The working desktop kept the card at 14 to 36 percent load between calls. Each timing is a complete synchronous call, and both backends ran on the same NVIDIA GPU.",
+        "footer": "In idle readings the working desktop alone used 14 to 36 percent of the card.",
         "essential_text": "On one RTX 4090, the median complete SYCL call was 0.7 to 11.3 percent below the CUDA call in all nine conditions of two runs. In each condition SYCL was slower in 34 to 60 of the 120 back to back pairs.",
         "page": "https://t92t1914.github.io/heterogeneous-batch-runtime/",
         "composition": "SYCL and CUDA call time on one GPU",
@@ -281,7 +281,7 @@
         ],
         "subtitle": "An interactive museum of historical tornadoes.",
         "footer": "Illustrations are labeled as illustrations.",
-        "essential_text": "The atlas holds 80,318 NOAA source records for US years 1950 through 2025 and seven storm accounts, with a path replay for El Reno. Its evidence dossiers link each photograph or video to its source, and a media item with an unknown camera position is not shown as registered imagery.",
+        "essential_text": "The atlas holds 80,318 NOAA source records for US years 1950 through 2025 and seven storm accounts, with a path replay for El Reno. Its evidence dossiers link each photograph or video to its source, and an unknown camera position stays marked as unknown.",
         "page": "https://t92t1914.github.io/tornado-atlas/",
         "composition": "record search, storm accounts and evidence dossiers",
         "renderer": "project-specific",
@@ -292,7 +292,7 @@
             {
               "title": "1 Search the records",
               "big": "80,318",
-              "body": "NOAA tornado records for US years 1950 through 2025."
+              "body": "NOAA source records for US years 1950 through 2025."
             },
             {
               "title": "2 Follow a storm",
@@ -302,11 +302,11 @@
             {
               "title": "3 Check sources",
               "big": "Dossiers",
-              "body": "Each photograph or video links to its source. A media item with an unknown camera position is not shown as registered imagery."
+              "body": "Each photograph or video links to its source, and an unknown camera position stays marked as unknown."
             }
           ]
         },
-        "alt": "Three steps in the Tornado Atlas museum. Search 80,318 NOAA tornado records from 1950 through 2025. Follow one of seven storm accounts, with a path replay for El Reno. Check the evidence dossiers, where each photograph or video links to its source and unknown camera positions are not shown as registered imagery."
+        "alt": "Three steps in the Tornado Atlas museum. Search 80,318 NOAA source records from 1950 through 2025. Follow one of seven storm accounts, with a path replay for El Reno. Check the evidence dossiers, where each photograph or video links to its source, and an unknown camera position stays marked as unknown."
       },
       {
         "id": "shipment",
@@ -441,6 +441,7 @@
       "panel": "#151515",
       "text": "#ffffff",
       "muted": "#cccccc",
+      "divider": "#505050",
       "border": "#999999",
       "accent": "#ffffff"
     }
@@ -449,7 +450,7 @@
     "runtime": {
       "wide": {
         "width": 1800,
-        "height": 1807,
+        "height": 1675,
         "composition": "SYCL and CUDA call time on one GPU",
         "labels": [
           {
@@ -743,13 +744,13 @@
             ]
           },
           {
-            "text": "One RTX 4090 under WSL. The working desktop kept the card at 14 to 36 percent\nload between calls. Each timing is a complete synchronous call, and both backends\nran on the same NVIDIA GPU.",
+            "text": "In idle readings the working desktop alone used 14 to 36 percent of the card.",
             "size": 42,
             "bounds": [
               60.0,
               1568.5503906249996,
-              1718.421875,
-              1766.7419921874998
+              1585.78125,
+              1634.6142578124995
             ]
           }
         ],
@@ -887,7 +888,7 @@
       },
       "narrow": {
         "width": 960,
-        "height": 2909,
+        "height": 2710,
         "composition": "SYCL and CUDA call time on one GPU",
         "labels": [
           {
@@ -1181,13 +1182,13 @@
             ]
           },
           {
-            "text": "One RTX 4090 under WSL. The working\ndesktop kept the card at 14 to 36 percent\nload between calls. Each timing is a\ncomplete synchronous call, and both\nbackends ran on the same NVIDIA GPU.",
+            "text": "In idle readings the working desktop\nalone used 14 to 36 percent of the card.",
             "size": 42,
             "bounds": [
               60.0,
               2537.8365234375005,
-              879.25,
-              2868.1558593750005
+              853.59375,
+              2669.9642578125004
             ]
           }
         ],
@@ -1503,12 +1504,12 @@
             ]
           },
           {
-            "text": "NOAA tornado records\nfor US years 1950\nthrough 2025.",
+            "text": "NOAA source records\nfor US years 1950\nthrough 2025.",
             "size": 42,
             "bounds": [
               90.0,
               502.17343749999986,
-              542.015625,
+              522.0625,
               700.3650390624999
             ]
           },
@@ -1563,13 +1564,13 @@
             ]
           },
           {
-            "text": "Each photograph or\nvideo links to its\nsource. A media item\nwith an unknown\ncamera position is not\nshown as registered\nimagery.",
+            "text": "Each photograph or\nvideo links to its\nsource, and an\nunknown camera\nposition stays marked\nas unknown.",
             "size": 42,
             "bounds": [
               1256.0,
               502.17343749999986,
-              1694.40625,
-              964.6205078124999
+              1692.3125,
+              898.556640625
             ]
           },
           {
@@ -1609,7 +1610,7 @@
       },
       "narrow": {
         "width": 960,
-        "height": 2071,
+        "height": 2005,
         "composition": "record search, storm accounts and evidence dossiers",
         "labels": [
           {
@@ -1653,12 +1654,12 @@
             ]
           },
           {
-            "text": "NOAA tornado records for US years\n1950 through 2025.",
+            "text": "NOAA source records for US years\n1950 through 2025.",
             "size": 42,
             "bounds": [
               90.0,
               571.3832031250001,
-              801.375,
+              781.421875,
               703.5109375000002
             ]
           },
@@ -1713,13 +1714,13 @@
             ]
           },
           {
-            "text": "Each photograph or video links to its\nsource. A media item with an unknown\ncamera position is not shown as\nregistered imagery.",
+            "text": "Each photograph or video links to its\nsource, and an unknown camera\nposition stays marked as unknown.",
             "size": 42,
             "bounds": [
               90.0,
               1620.10703125,
-              857.125,
-              1884.3625000000002
+              815.78125,
+              1818.2986328125003
             ]
           },
           {
@@ -1727,9 +1728,9 @@
             "size": 42,
             "bounds": [
               60.0,
-              1964.3625000000002,
+              1898.2986328125003,
               828.296875,
-              2030.4263671875
+              1964.3625000000002
             ]
           }
         ],
@@ -1750,7 +1751,7 @@
             60,
             1393.9367187500002,
             900,
-            1914.3625000000002
+            1848.2986328125003
           ]
         ],
         "main_label_pixels": 48,
@@ -3331,17 +3332,17 @@
     "fonttools": "4.63.0"
   },
   "inputs_sha256_lf": {
-    "assets/profile-explainers-input.json": "10dab20ecb59c3c7812aa9f6727435a6cd20dbcbd8ae474e20a27a4e637f1be7",
-    "assets/profile-figure-tokens.json": "65e87d918e76744e0c222c3db1452e149091affabad37764531a79bcbf6fe81f",
+    "assets/profile-explainers-input.json": "d2c8143e71252916ae2ba890c20792b35825370990a6d01221ab6867e6dc9eb2",
+    "assets/profile-figure-tokens.json": "771f4e631191c42775c6a458a56f996ac0a947b70feb523e1f7a0a62076fc047",
     "scripts/render_project_explainers.py": "fc251bb957f83a0a4ad778375734b824d28720b1569a7450c56dd6326e108b10",
-    "scripts/profile_mechanisms.py": "698999c393eb51a06cfd10c643669bd7206a956122efbb42574d16610bba09f4",
+    "scripts/profile_mechanisms.py": "abc65b022b907abe1cdd1d6b26e26d8d1408339329a4c71d2e942bee7a5dce2a",
     "requirements-figures.txt": "3bc78c01a3305d85d889b7ae16b9022a5dc38e5fd705ab1aec26b7cd00988024"
   },
   "outputs_sha256": {
-    "assets/explainers/runtime-obscur-wide.png": "2e0a475ec5bef4f36dfe5c08d60d64d57de0c1ae7cbc695379b04ba6d65e1d5a",
-    "assets/explainers/runtime-obscur-wide.svg": "076ea37a7828c17f1de2404454919993fd3dde09ed8bb98cbb78775965d18a78",
-    "assets/explainers/runtime-obscur-narrow.png": "b33740802c9a8ec1325e0ec973f3761dca5f616a35b101ff97b52172f7592e74",
-    "assets/explainers/runtime-obscur-narrow.svg": "dd0051db302ac9079cf58f530d204cae75a965fd559763a1777195e56ae38feb",
+    "assets/explainers/runtime-obscur-wide.png": "1cb7765e68bb6d4b7f89be382ce74b41fe87cce03943838ae9c1f59c326ccd99",
+    "assets/explainers/runtime-obscur-wide.svg": "51367778de27afc0b2a7fe5f4c71613e427c7a10961416e01dc40f54f72c580b",
+    "assets/explainers/runtime-obscur-narrow.png": "28ba64aae4a411fdd894fe6318be20a56ea0c71b862c9b583a3cf41a0ef5e663",
+    "assets/explainers/runtime-obscur-narrow.svg": "ce9a50630ac07029ef6363d8c5e4bd2dc4fa2ab65217dd50e96314d9a8d52767",
     "assets/explainers/ragged-obscur-wide.png": "326819856e97d9489970a70eb7625b270e0dd6847088945c51c4b2650dc183eb",
     "assets/explainers/ragged-obscur-wide.svg": "9b6189fb2b1717181fa68ffaa35925c0164d2fd4f13b9fecb9f42848428d1e95",
     "assets/explainers/ragged-obscur-narrow.png": "60265dca1630e7821cdee39f380a857e81f18cf91c7ebd1fa827c38edc4d8d8a",
@@ -3354,10 +3355,10 @@
     "assets/explainers/solver-obscur-wide.svg": "05dbb6d16793cd19ad5897e86c93088a92c1f26cb2bc286bea697a155721951b",
     "assets/explainers/solver-obscur-narrow.png": "74995f455490f7a3242c4a8fb9f792519b1c76442f42b0818998b5096066a4d2",
     "assets/explainers/solver-obscur-narrow.svg": "e2840848023d58bc71f811cc40be99e1c770cbe6b9431c05b921e26f54035696",
-    "assets/explainers/atlas-obscur-wide.png": "2c00e06d7f9b5f0503edca475e78a4b38b8c6572cd491825f6b9636e2cc94db1",
-    "assets/explainers/atlas-obscur-wide.svg": "db561951a37f8fdbbcfdeab18d8738561e16126a4d55931165374aeef278612a",
-    "assets/explainers/atlas-obscur-narrow.png": "8874ad7c34a91a865deb0173bd9fa6ef71e1e12843b4689ae23457a6e2cf2ce8",
-    "assets/explainers/atlas-obscur-narrow.svg": "e67edb5c45c7aef5366c19df6ab4a17327f258046de60ba47031fa0882c469df",
+    "assets/explainers/atlas-obscur-wide.png": "41075e63d1ea64e7fc382c6055a3619528492f160838ab2780856a6097a8dabc",
+    "assets/explainers/atlas-obscur-wide.svg": "cb6211632ed2ded12e31a2b340a01c02f287352825f7fef5bf0365953f29ff1d",
+    "assets/explainers/atlas-obscur-narrow.png": "1c681d0936eca5a2ebd04ccfd8051027ad9946a1e38d843db87b3518343d1242",
+    "assets/explainers/atlas-obscur-narrow.svg": "4bd77672c9ece11aa574ceb153cdce1410a3afee0a2abd29a4e25476d7aa5ba5",
     "assets/explainers/shipment-obscur-wide.png": "2a7a31219109078ebbee3867cb0c1820f0aeaefcd8c2de791093dad6bebf3aac",
     "assets/explainers/shipment-obscur-wide.svg": "8d04031d389de1e21c334cbefca24fa09e65ee171c4807d9f7461ecd7360c2fc",
     "assets/explainers/shipment-obscur-narrow.png": "6c24ba3e5a165226954be9275ea4728e36b93f765db4e7277a92407745808c4d",

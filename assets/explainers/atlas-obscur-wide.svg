@@ -6,7 +6,7 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:description>{"kind": "conceptual mechanism", "new_project_execution": false, "project": {"alt": "Three steps in the Tornado Atlas museum. Search 80,318 NOAA tornado records from 1950 through 2025. Follow one of seven storm accounts, with a path replay for El Reno. Check the evidence dossiers, where each photograph or video links to its source and unknown camera positions are not shown as registered imagery.", "composition": "record search, storm accounts and evidence dossiers", "data": {"source": "README.md of tornado-atlas at 648b6bf, paragraphs on the atlas record count, the evidence dossiers and the seven accounts. docs/event-replay-packages.md and the README say Joplin has no reviewed replay, so the path replay is claimed for El Reno only.", "steps": [{"big": "80,318", "body": "NOAA tornado records for US years 1950 through 2025.", "title": "1 Search the records"}, {"big": "7 accounts", "body": "El Reno, Joplin, Blackwell, Tuscaloosa and Birmingham, Newcastle and Moore, Udall, and Greensburg. El Reno also has a replay of its path.", "title": "2 Follow a storm"}, {"big": "Dossiers", "body": "Each photograph or video links to its source. A media item with an unknown camera position is not shown as registered imagery.", "title": "3 Check sources"}]}, "essential_text": "The atlas holds 80,318 NOAA source records for US years 1950 through 2025 and seven storm accounts, with a path replay for El Reno. Its evidence dossiers link each photograph or video to its source, and a media item with an unknown camera position is not shown as registered imagery.", "figure_class": "conceptual mechanism", "footer": "Illustrations are labeled as illustrations.", "id": "atlas", "page": "https://t92t1914.github.io/tornado-atlas/", "renderer": "project-specific", "repository": "tornado-atlas", "source_paths": ["README.md", "docs/event-replay-packages.md", "docs/archive-dossiers.md"], "source_revision": "648b6bf70bdd25dc7f6a6c06a632aeffea7f775a", "subtitle": "An interactive museum of historical tornadoes.", "title": "Tornado Atlas"}}</dc:description>
+    <dc:description>{"kind": "conceptual mechanism", "new_project_execution": false, "project": {"alt": "Three steps in the Tornado Atlas museum. Search 80,318 NOAA source records from 1950 through 2025. Follow one of seven storm accounts, with a path replay for El Reno. Check the evidence dossiers, where each photograph or video links to its source, and an unknown camera position stays marked as unknown.", "composition": "record search, storm accounts and evidence dossiers", "data": {"source": "README.md of tornado-atlas at 648b6bf, paragraphs on the atlas record count, the evidence dossiers and the seven accounts. docs/event-replay-packages.md and the README say Joplin has no reviewed replay, so the path replay is claimed for El Reno only.", "steps": [{"big": "80,318", "body": "NOAA source records for US years 1950 through 2025.", "title": "1 Search the records"}, {"big": "7 accounts", "body": "El Reno, Joplin, Blackwell, Tuscaloosa and Birmingham, Newcastle and Moore, Udall, and Greensburg. El Reno also has a replay of its path.", "title": "2 Follow a storm"}, {"big": "Dossiers", "body": "Each photograph or video links to its source, and an unknown camera position stays marked as unknown.", "title": "3 Check sources"}]}, "essential_text": "The atlas holds 80,318 NOAA source records for US years 1950 through 2025 and seven storm accounts, with a path replay for El Reno. Its evidence dossiers link each photograph or video to its source, and an unknown camera position stays marked as unknown.", "figure_class": "conceptual mechanism", "footer": "Illustrations are labeled as illustrations.", "id": "atlas", "page": "https://t92t1914.github.io/tornado-atlas/", "renderer": "project-specific", "repository": "tornado-atlas", "source_paths": ["README.md", "docs/event-replay-packages.md", "docs/archive-dossiers.md"], "source_revision": "648b6bf70bdd25dc7f6a6c06a632aeffea7f775a", "subtitle": "An interactive museum of historical tornadoes.", "title": "Tornado Atlas"}}</dc:description>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -331,7 +331,7 @@ z
    </g>
    <g id="text_2">
     <!-- An interactive museum of historical tornadoes. -->
-    <g style="fill: #ffffff" transform="translate(43.2 143.065083) scale(0.3024 -0.3024)">
+    <g style="fill: #cccccc" transform="translate(43.2 143.065083) scale(0.3024 -0.3024)">
      <defs>
       <path id="Inter-Regular-2" d="M 163 0 
 L 1853 4656 
@@ -1255,8 +1255,8 @@ z
     </g>
    </g>
    <g id="text_5">
-    <!-- NOAA tornado records -->
-    <g style="fill: #cccccc" transform="translate(64.8 396.305142) scale(0.3024 -0.3024)">
+    <!-- NOAA source records -->
+    <g style="fill: #cccccc" transform="translate(64.8 396.319317) scale(0.3024 -0.3024)">
      <defs>
       <path id="Inter-Regular-12c" d="M 563 0 
 L 563 4656 
@@ -1315,21 +1315,20 @@ z
      <use xlink:href="#Inter-Regular-2" transform="translate(148.390625 0)"/>
      <use xlink:href="#Inter-Regular-2" transform="translate(218.859375 0)"/>
      <use xlink:href="#Inter-Regular-6f1" transform="translate(287.859375 0)"/>
-     <use xlink:href="#Inter-Regular-379" transform="translate(315.984375 0)"/>
-     <use xlink:href="#Inter-Regular-316" transform="translate(347.734375 0)"/>
-     <use xlink:href="#Inter-Regular-354" transform="translate(407.703125 0)"/>
-     <use xlink:href="#Inter-Regular-305" transform="translate(446.90625 0)"/>
-     <use xlink:href="#Inter-Regular-1fb" transform="translate(505.984375 0)"/>
-     <use xlink:href="#Inter-Regular-255" transform="translate(562.140625 0)"/>
-     <use xlink:href="#Inter-Regular-316" transform="translate(623.375 0)"/>
-     <use xlink:href="#Inter-Regular-6f1" transform="translate(683.34375 0)"/>
-     <use xlink:href="#Inter-Regular-354" transform="translate(711.46875 0)"/>
-     <use xlink:href="#Inter-Regular-266" transform="translate(747.453125 0)"/>
-     <use xlink:href="#Inter-Regular-24a" transform="translate(805.75 0)"/>
-     <use xlink:href="#Inter-Regular-316" transform="translate(862.875 0)"/>
-     <use xlink:href="#Inter-Regular-354" transform="translate(922.84375 0)"/>
-     <use xlink:href="#Inter-Regular-255" transform="translate(958.828125 0)"/>
-     <use xlink:href="#Inter-Regular-367" transform="translate(1020.0625 0)"/>
+     <use xlink:href="#Inter-Regular-367" transform="translate(315.984375 0)"/>
+     <use xlink:href="#Inter-Regular-316" transform="translate(368.765625 0)"/>
+     <use xlink:href="#Inter-Regular-393" transform="translate(428.734375 0)"/>
+     <use xlink:href="#Inter-Regular-354" transform="translate(487.859375 0)"/>
+     <use xlink:href="#Inter-Regular-24a" transform="translate(523.84375 0)"/>
+     <use xlink:href="#Inter-Regular-266" transform="translate(580.96875 0)"/>
+     <use xlink:href="#Inter-Regular-6f1" transform="translate(639.265625 0)"/>
+     <use xlink:href="#Inter-Regular-354" transform="translate(667.390625 0)"/>
+     <use xlink:href="#Inter-Regular-266" transform="translate(703.375 0)"/>
+     <use xlink:href="#Inter-Regular-24a" transform="translate(761.671875 0)"/>
+     <use xlink:href="#Inter-Regular-316" transform="translate(818.796875 0)"/>
+     <use xlink:href="#Inter-Regular-354" transform="translate(878.765625 0)"/>
+     <use xlink:href="#Inter-Regular-255" transform="translate(914.75 0)"/>
+     <use xlink:href="#Inter-Regular-367" transform="translate(975.984375 0)"/>
     </g>
     <!-- for US years 1950 -->
     <g style="fill: #cccccc" transform="translate(64.8 441.286552) scale(0.3024 -0.3024)">
@@ -2516,104 +2515,77 @@ z
      <use xlink:href="#Inter-Regular-379" transform="translate(675.421875 0)"/>
      <use xlink:href="#Inter-Regular-367" transform="translate(707.171875 0)"/>
     </g>
-    <!-- source. A media item -->
-    <g style="fill: #cccccc" transform="translate(904.32 491.649736) scale(0.3024 -0.3024)">
+    <!-- source, and an -->
+    <g style="fill: #cccccc" transform="translate(904.32 488.828911) scale(0.3024 -0.3024)">
      <use xlink:href="#Inter-Regular-367"/>
      <use xlink:href="#Inter-Regular-316" transform="translate(52.78125 0)"/>
      <use xlink:href="#Inter-Regular-393" transform="translate(112.75 0)"/>
      <use xlink:href="#Inter-Regular-354" transform="translate(171.875 0)"/>
      <use xlink:href="#Inter-Regular-24a" transform="translate(207.859375 0)"/>
      <use xlink:href="#Inter-Regular-266" transform="translate(264.984375 0)"/>
-     <use xlink:href="#Inter-Regular-5de" transform="translate(323.28125 0)"/>
+     <use xlink:href="#Inter-Regular-5dd" transform="translate(323.28125 0)"/>
      <use xlink:href="#Inter-Regular-6f1" transform="translate(352.09375 0)"/>
-     <use xlink:href="#Inter-Regular-2" transform="translate(380.21875 0)"/>
-     <use xlink:href="#Inter-Regular-6f1" transform="translate(449.21875 0)"/>
-     <use xlink:href="#Inter-Regular-2fe" transform="translate(477.34375 0)"/>
-     <use xlink:href="#Inter-Regular-266" transform="translate(564.9375 0)"/>
-     <use xlink:href="#Inter-Regular-255" transform="translate(623.234375 0)"/>
-     <use xlink:href="#Inter-Regular-2b1" transform="translate(684.46875 0)"/>
-     <use xlink:href="#Inter-Regular-1fb" transform="translate(708.6875 0)"/>
-     <use xlink:href="#Inter-Regular-6f1" transform="translate(764.84375 0)"/>
-     <use xlink:href="#Inter-Regular-2b1" transform="translate(792.96875 0)"/>
-     <use xlink:href="#Inter-Regular-379" transform="translate(817.1875 0)"/>
-     <use xlink:href="#Inter-Regular-266" transform="translate(848.9375 0)"/>
-     <use xlink:href="#Inter-Regular-2fe" transform="translate(907.234375 0)"/>
+     <use xlink:href="#Inter-Regular-1fb" transform="translate(380.21875 0)"/>
+     <use xlink:href="#Inter-Regular-305" transform="translate(436.375 0)"/>
+     <use xlink:href="#Inter-Regular-255" transform="translate(495.453125 0)"/>
+     <use xlink:href="#Inter-Regular-6f1" transform="translate(556.6875 0)"/>
+     <use xlink:href="#Inter-Regular-1fb" transform="translate(584.8125 0)"/>
+     <use xlink:href="#Inter-Regular-305" transform="translate(640.96875 0)"/>
     </g>
-    <!-- with an unknown -->
-    <g style="fill: #cccccc" transform="translate(904.32 539.21572) scale(0.3024 -0.3024)">
-     <use xlink:href="#Inter-Regular-3d8"/>
-     <use xlink:href="#Inter-Regular-2b1" transform="translate(81.84375 0)"/>
-     <use xlink:href="#Inter-Regular-379" transform="translate(106.0625 0)"/>
-     <use xlink:href="#Inter-Regular-29e" transform="translate(138.78125 0)"/>
-     <use xlink:href="#Inter-Regular-6f1" transform="translate(197.90625 0)"/>
-     <use xlink:href="#Inter-Regular-1fb" transform="translate(226.03125 0)"/>
-     <use xlink:href="#Inter-Regular-305" transform="translate(282.1875 0)"/>
-     <use xlink:href="#Inter-Regular-6f1" transform="translate(341.265625 0)"/>
-     <use xlink:href="#Inter-Regular-393" transform="translate(369.390625 0)"/>
-     <use xlink:href="#Inter-Regular-305" transform="translate(428.515625 0)"/>
-     <use xlink:href="#Inter-Regular-2d7" transform="translate(487.59375 0)"/>
-     <use xlink:href="#Inter-Regular-305" transform="translate(542.484375 0)"/>
-     <use xlink:href="#Inter-Regular-316" transform="translate(601.5625 0)"/>
-     <use xlink:href="#Inter-Regular-3d8" transform="translate(659.71875 0)"/>
-     <use xlink:href="#Inter-Regular-305" transform="translate(741.5625 0)"/>
+    <!-- unknown camera -->
+    <g style="fill: #cccccc" transform="translate(904.32 538.854258) scale(0.3024 -0.3024)">
+     <use xlink:href="#Inter-Regular-393"/>
+     <use xlink:href="#Inter-Regular-305" transform="translate(59.125 0)"/>
+     <use xlink:href="#Inter-Regular-2d7" transform="translate(118.203125 0)"/>
+     <use xlink:href="#Inter-Regular-305" transform="translate(173.09375 0)"/>
+     <use xlink:href="#Inter-Regular-316" transform="translate(232.171875 0)"/>
+     <use xlink:href="#Inter-Regular-3d8" transform="translate(290.328125 0)"/>
+     <use xlink:href="#Inter-Regular-305" transform="translate(372.171875 0)"/>
+     <use xlink:href="#Inter-Regular-6f1" transform="translate(431.25 0)"/>
+     <use xlink:href="#Inter-Regular-24a" transform="translate(459.375 0)"/>
+     <use xlink:href="#Inter-Regular-1fb" transform="translate(517.484375 0)"/>
+     <use xlink:href="#Inter-Regular-2fe" transform="translate(573.640625 0)"/>
+     <use xlink:href="#Inter-Regular-266" transform="translate(661.234375 0)"/>
+     <use xlink:href="#Inter-Regular-354" transform="translate(719.53125 0)"/>
+     <use xlink:href="#Inter-Regular-1fb" transform="translate(757.171875 0)"/>
     </g>
-    <!-- camera position is not -->
-    <g style="fill: #cccccc" transform="translate(904.32 583.887642) scale(0.3024 -0.3024)">
-     <use xlink:href="#Inter-Regular-24a"/>
-     <use xlink:href="#Inter-Regular-1fb" transform="translate(58.109375 0)"/>
-     <use xlink:href="#Inter-Regular-2fe" transform="translate(114.265625 0)"/>
-     <use xlink:href="#Inter-Regular-266" transform="translate(201.859375 0)"/>
-     <use xlink:href="#Inter-Regular-354" transform="translate(260.15625 0)"/>
-     <use xlink:href="#Inter-Regular-1fb" transform="translate(297.796875 0)"/>
-     <use xlink:href="#Inter-Regular-6f1" transform="translate(353.953125 0)"/>
-     <use xlink:href="#Inter-Regular-34b" transform="translate(382.078125 0)"/>
-     <use xlink:href="#Inter-Regular-316" transform="translate(443.3125 0)"/>
-     <use xlink:href="#Inter-Regular-367" transform="translate(503.28125 0)"/>
-     <use xlink:href="#Inter-Regular-2b1" transform="translate(556.0625 0)"/>
-     <use xlink:href="#Inter-Regular-379" transform="translate(580.28125 0)"/>
-     <use xlink:href="#Inter-Regular-2b1" transform="translate(613 0)"/>
-     <use xlink:href="#Inter-Regular-316" transform="translate(637.21875 0)"/>
-     <use xlink:href="#Inter-Regular-305" transform="translate(697.1875 0)"/>
-     <use xlink:href="#Inter-Regular-6f1" transform="translate(756.265625 0)"/>
-     <use xlink:href="#Inter-Regular-2b1" transform="translate(784.390625 0)"/>
-     <use xlink:href="#Inter-Regular-367" transform="translate(808.609375 0)"/>
-     <use xlink:href="#Inter-Regular-6f1" transform="translate(861.390625 0)"/>
-     <use xlink:href="#Inter-Regular-305" transform="translate(889.515625 0)"/>
-     <use xlink:href="#Inter-Regular-316" transform="translate(948.59375 0)"/>
-     <use xlink:href="#Inter-Regular-379" transform="translate(1008.5625 0)"/>
+    <!-- position stays marked -->
+    <g style="fill: #cccccc" transform="translate(904.32 583.82858) scale(0.3024 -0.3024)">
+     <use xlink:href="#Inter-Regular-34b"/>
+     <use xlink:href="#Inter-Regular-316" transform="translate(61.234375 0)"/>
+     <use xlink:href="#Inter-Regular-367" transform="translate(121.203125 0)"/>
+     <use xlink:href="#Inter-Regular-2b1" transform="translate(173.984375 0)"/>
+     <use xlink:href="#Inter-Regular-379" transform="translate(198.203125 0)"/>
+     <use xlink:href="#Inter-Regular-2b1" transform="translate(230.921875 0)"/>
+     <use xlink:href="#Inter-Regular-316" transform="translate(255.140625 0)"/>
+     <use xlink:href="#Inter-Regular-305" transform="translate(315.109375 0)"/>
+     <use xlink:href="#Inter-Regular-6f1" transform="translate(374.1875 0)"/>
+     <use xlink:href="#Inter-Regular-367" transform="translate(402.3125 0)"/>
+     <use xlink:href="#Inter-Regular-379" transform="translate(455.09375 0)"/>
+     <use xlink:href="#Inter-Regular-1fb" transform="translate(488.296875 0)"/>
+     <use xlink:href="#Inter-Regular-3e6" transform="translate(542.984375 0)"/>
+     <use xlink:href="#Inter-Regular-367" transform="translate(599.1875 0)"/>
+     <use xlink:href="#Inter-Regular-6f1" transform="translate(651.96875 0)"/>
+     <use xlink:href="#Inter-Regular-2fe" transform="translate(680.09375 0)"/>
+     <use xlink:href="#Inter-Regular-1fb" transform="translate(767.6875 0)"/>
+     <use xlink:href="#Inter-Regular-354" transform="translate(823.84375 0)"/>
+     <use xlink:href="#Inter-Regular-2d7" transform="translate(863.046875 0)"/>
+     <use xlink:href="#Inter-Regular-266" transform="translate(915.6875 0)"/>
+     <use xlink:href="#Inter-Regular-255" transform="translate(973.984375 0)"/>
     </g>
-    <!-- shown as registered -->
-    <g style="fill: #cccccc" transform="translate(904.32 631.276439) scale(0.3024 -0.3024)">
-     <use xlink:href="#Inter-Regular-367"/>
-     <use xlink:href="#Inter-Regular-29e" transform="translate(52.78125 0)"/>
-     <use xlink:href="#Inter-Regular-316" transform="translate(111.90625 0)"/>
-     <use xlink:href="#Inter-Regular-3d8" transform="translate(170.0625 0)"/>
-     <use xlink:href="#Inter-Regular-305" transform="translate(251.90625 0)"/>
-     <use xlink:href="#Inter-Regular-6f1" transform="translate(310.984375 0)"/>
-     <use xlink:href="#Inter-Regular-1fb" transform="translate(339.109375 0)"/>
-     <use xlink:href="#Inter-Regular-367" transform="translate(395.265625 0)"/>
-     <use xlink:href="#Inter-Regular-6f1" transform="translate(448.046875 0)"/>
-     <use xlink:href="#Inter-Regular-354" transform="translate(476.171875 0)"/>
-     <use xlink:href="#Inter-Regular-266" transform="translate(512.15625 0)"/>
-     <use xlink:href="#Inter-Regular-292" transform="translate(570.453125 0)"/>
-     <use xlink:href="#Inter-Regular-2b1" transform="translate(631.78125 0)"/>
-     <use xlink:href="#Inter-Regular-367" transform="translate(656 0)"/>
-     <use xlink:href="#Inter-Regular-379" transform="translate(708.78125 0)"/>
-     <use xlink:href="#Inter-Regular-266" transform="translate(740.53125 0)"/>
-     <use xlink:href="#Inter-Regular-354" transform="translate(798.828125 0)"/>
-     <use xlink:href="#Inter-Regular-266" transform="translate(834.8125 0)"/>
-     <use xlink:href="#Inter-Regular-255" transform="translate(893.109375 0)"/>
-    </g>
-    <!-- imagery. -->
-    <g style="fill: #cccccc" transform="translate(904.32 678.842423) scale(0.3024 -0.3024)">
-     <use xlink:href="#Inter-Regular-2b1"/>
-     <use xlink:href="#Inter-Regular-2fe" transform="translate(24.21875 0)"/>
-     <use xlink:href="#Inter-Regular-1fb" transform="translate(111.8125 0)"/>
-     <use xlink:href="#Inter-Regular-292" transform="translate(167.96875 0)"/>
-     <use xlink:href="#Inter-Regular-266" transform="translate(229.296875 0)"/>
-     <use xlink:href="#Inter-Regular-354" transform="translate(287.59375 0)"/>
-     <use xlink:href="#Inter-Regular-3e6" transform="translate(326.796875 0)"/>
-     <use xlink:href="#Inter-Regular-5de" transform="translate(378.609375 0)"/>
+    <!-- as unknown. -->
+    <g style="fill: #cccccc" transform="translate(904.32 633.986227) scale(0.3024 -0.3024)">
+     <use xlink:href="#Inter-Regular-1fb"/>
+     <use xlink:href="#Inter-Regular-367" transform="translate(56.15625 0)"/>
+     <use xlink:href="#Inter-Regular-6f1" transform="translate(108.9375 0)"/>
+     <use xlink:href="#Inter-Regular-393" transform="translate(137.0625 0)"/>
+     <use xlink:href="#Inter-Regular-305" transform="translate(196.1875 0)"/>
+     <use xlink:href="#Inter-Regular-2d7" transform="translate(255.265625 0)"/>
+     <use xlink:href="#Inter-Regular-305" transform="translate(310.15625 0)"/>
+     <use xlink:href="#Inter-Regular-316" transform="translate(369.234375 0)"/>
+     <use xlink:href="#Inter-Regular-3d8" transform="translate(427.390625 0)"/>
+     <use xlink:href="#Inter-Regular-305" transform="translate(509.234375 0)"/>
+     <use xlink:href="#Inter-Regular-5de" transform="translate(568.3125 0)"/>
     </g>
    </g>
    <g id="text_12">

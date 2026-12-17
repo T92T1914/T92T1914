@@ -24,7 +24,7 @@ class Diagram:
         self.top = self.bottom + 35
         subtitle = project.get('subtitle')
         if subtitle:
-            self.text(60, self.top, subtitle, 42, 'Regular', width=self.w-120)
+            self.text(60, self.top, subtitle, 42, 'Regular', 'muted', width=self.w-120)
         else:
             self.text(60, self.top, project['composition'].upper(), 30, 'SemiBold',
                       'accent', width=self.w-120)
@@ -156,8 +156,8 @@ def runtime(d):
             d.text(label_x+30,y+row*pitch,names[k],42);row+=1
     bottom=y+row*pitch
     for v in ticks:
-        d.line((xs(v),top),(xs(v),bottom),role='accent' if v==1.0 else 'border',
-               lw=3 if v==1.0 else 1.5,z=1)
+        d.line((xs(v),top),(xs(v),bottom),role='accent' if v==1.0 else 'divider',
+               lw=3 if v==1.0 else 0.72,z=1)
     for i,cond in enumerate(data['conditions']):
         yy=rows_y[i]+25
         r1=cond['first_run']['sycl_ms']/cond['first_run']['cuda_ms']
