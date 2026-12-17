@@ -391,21 +391,79 @@
         "id": "themes",
         "title": "Clair and Obscur",
         "repository": "clair-obscur-themes",
-        "source_revision": "bfe50ba72860da600cd3923a9a454c79c158ba37",
+        "source_revision": "25d367cd50f3413ad4e97132710dce5873e88f6b",
         "source_paths": [
           "README.md",
           "docs/acceptance.md",
-          "tokens.json",
-          "tokens-monochrome.json",
-          "themeforge/chrome.py"
+          "tokens-monochrome.json"
         ],
-        "footer": "Preview checks and native acceptance remain separate.",
-        "essential_text": "Named surface, text and focus roles map to each platform's package. Preview behavior does not establish native installation, restart persistence or complete host compatibility.",
+        "subtitle": "Two black and white appearances for applications, phone icons and a watch face.",
+        "footer": "Each application still needs its own check.",
+        "essential_text": "Clair is a white background with black lettering and Obscur reverses it, with neutral gray for secondary text. Packages and previews cover Chrome, Edge, Brave, Firefox, Vivaldi, Opera GX, Equibop, Vencord and BetterDiscord, with phone icons and a Garmin watch face candidate. All downloads are previews.",
         "page": "https://t92t1914.github.io/clair-obscur-themes/",
-        "composition": "semantic role to host field mappings",
+        "composition": "Clair and Obscur palettes and the platforms they ship to",
         "renderer": "project-specific",
         "figure_class": "conceptual mechanism",
-        "alt": "Chrome adapter mapping shows canvas to frame, panel to toolbar and text to tab_text, followed by distinct package, browser preview and native acceptance boundaries."
+        "data": {
+          "source": "tokens-monochrome.json version 1.0.0 and the README of clair-obscur-themes at 25d367c, application table and opening paragraph.",
+          "rows": [
+            [
+              "Background",
+              "canvas"
+            ],
+            [
+              "Lettering",
+              "text"
+            ],
+            [
+              "Secondary",
+              "muted"
+            ],
+            [
+              "Panel",
+              "control"
+            ],
+            [
+              "Outline",
+              "border"
+            ]
+          ],
+          "captions": {
+            "Clair": "light",
+            "Obscur": "dark"
+          },
+          "palettes": {
+            "Clair": {
+              "canvas": "#ffffff",
+              "text": "#000000",
+              "muted": "#444444",
+              "control": "#f0f0f0",
+              "border": "#666666"
+            },
+            "Obscur": {
+              "canvas": "#000000",
+              "text": "#ffffff",
+              "muted": "#cccccc",
+              "control": "#151515",
+              "border": "#999999"
+            }
+          },
+          "platforms": [
+            {
+              "head": "Browsers",
+              "body": "Chrome, Edge, Brave, Firefox, Vivaldi and Opera GX."
+            },
+            {
+              "head": "Discord",
+              "body": "Equibop, Vencord and BetterDiscord."
+            },
+            {
+              "head": "Also",
+              "body": "Phone icons and a Garmin watch face candidate."
+            }
+          ]
+        },
+        "alt": "Two palettes drawn as swatches with their hex values. Clair is light, with a white canvas and black text. Obscur is dark, with a black canvas and white text. Below, the hosts the family has packages and previews for: Chrome, Edge, Brave, Firefox, Vivaldi, Opera GX, Equibop, Vencord, BetterDiscord, phone icons and a Garmin watch face candidate."
       },
       {
         "id": "calendar",
@@ -2490,8 +2548,8 @@
     "themes": {
       "wide": {
         "width": 1800,
-        "height": 1549,
-        "composition": "semantic role to host field mappings",
+        "height": 1763,
+        "composition": "Clair and Obscur palettes and the platforms they ship to",
         "labels": [
           {
             "text": "Clair and Obscur",
@@ -2504,230 +2562,398 @@
             ]
           },
           {
-            "text": "SEMANTIC ROLE TO HOST FIELD MAPPINGS",
+            "text": "Two black and white appearances for applications, phone icons and a watch face.",
             "size": 42,
             "bounds": [
               60.0,
               149.93925781250005,
-              966.40625,
+              1692.71875,
               216.00312499999995
             ]
           },
           {
-            "text": "Chrome adapter: role names become host fields",
-            "size": 44,
-            "bounds": [
-              60.0,
-              276.00312499999995,
-              1077.890625,
-              345.212890625
-            ]
-          },
-          {
-            "text": "canvas",
-            "size": 48,
+            "text": "Clair",
+            "size": 56,
             "bounds": [
               90.0,
-              437.212890625,
-              256.28125,
-              512.714453125
+              301.00312499999995,
+              217.0,
+              389.0882812499999
             ]
           },
           {
-            "text": "frame",
-            "size": 48,
+            "text": "light",
+            "size": 42,
             "bounds": [
-              90.0,
-              683.212890625,
-              226.5625,
-              758.714453125
+              350.0,
+              316.00312499999995,
+              435.0,
+              382.06699218749986
             ]
           },
           {
-            "text": "panel",
-            "size": 48,
+            "text": "Background",
+            "size": 42,
             "bounds": [
-              670.0,
-              437.212890625,
-              798.46875,
-              512.714453125
+              220.0,
+              418.00312499999995,
+              465.140625,
+              484.0669921875
             ]
           },
           {
-            "text": "toolbar",
-            "size": 48,
+            "text": "#ffffff",
+            "size": 42,
             "bounds": [
-              670.0,
-              683.212890625,
-              835.0,
-              758.714453125
+              490.0,
+              418.00312499999995,
+              604.796875,
+              484.0669921875
             ]
           },
           {
-            "text": "text",
-            "size": 48,
+            "text": "Lettering",
+            "size": 42,
+            "bounds": [
+              220.0,
+              543.003125,
+              403.578125,
+              609.0669921875
+            ]
+          },
+          {
+            "text": "#000000",
+            "size": 42,
+            "bounds": [
+              490.0,
+              543.003125,
+              679.0,
+              609.0669921875
+            ]
+          },
+          {
+            "text": "Secondary",
+            "size": 42,
+            "bounds": [
+              220.0,
+              668.003125,
+              440.65625,
+              734.0669921875
+            ]
+          },
+          {
+            "text": "#444444",
+            "size": 42,
+            "bounds": [
+              490.0,
+              668.003125,
+              679.0,
+              734.0669921875
+            ]
+          },
+          {
+            "text": "Panel",
+            "size": 42,
+            "bounds": [
+              220.0,
+              793.003125,
+              332.625,
+              859.0669921875
+            ]
+          },
+          {
+            "text": "#f0f0f0",
+            "size": 42,
+            "bounds": [
+              490.0,
+              793.003125,
+              646.0,
+              859.0669921875
+            ]
+          },
+          {
+            "text": "Outline",
+            "size": 42,
+            "bounds": [
+              220.0,
+              918.003125,
+              366.078125,
+              984.0669921875
+            ]
+          },
+          {
+            "text": "#666666",
+            "size": 42,
+            "bounds": [
+              490.0,
+              918.003125,
+              673.0,
+              984.0669921875
+            ]
+          },
+          {
+            "text": "Obscur",
+            "size": 56,
+            "bounds": [
+              960.0,
+              301.00312499999995,
+              1160.0,
+              389.0882812499999
+            ]
+          },
+          {
+            "text": "dark",
+            "size": 42,
             "bounds": [
               1250.0,
-              437.212890625,
-              1338.296875,
-              512.714453125
+              316.00312499999995,
+              1339.65625,
+              382.06699218749986
             ]
           },
           {
-            "text": "tab_text",
-            "size": 48,
+            "text": "Background",
+            "size": 42,
             "bounds": [
-              1250.0,
-              683.212890625,
-              1436.53125,
-              758.714453125
+              1090.0,
+              418.00312499999995,
+              1335.140625,
+              484.0669921875
             ]
           },
           {
-            "text": "One source vocabulary. Host specific adapters.",
-            "size": 44,
+            "text": "#000000",
+            "size": 42,
+            "bounds": [
+              1360.0,
+              418.00312499999995,
+              1549.0,
+              484.0669921875
+            ]
+          },
+          {
+            "text": "Lettering",
+            "size": 42,
+            "bounds": [
+              1090.0,
+              543.003125,
+              1273.578125,
+              609.0669921875
+            ]
+          },
+          {
+            "text": "#ffffff",
+            "size": 42,
+            "bounds": [
+              1360.0,
+              543.003125,
+              1474.796875,
+              609.0669921875
+            ]
+          },
+          {
+            "text": "Secondary",
+            "size": 42,
+            "bounds": [
+              1090.0,
+              668.003125,
+              1310.65625,
+              734.0669921875
+            ]
+          },
+          {
+            "text": "#cccccc",
+            "size": 42,
+            "bounds": [
+              1360.0,
+              668.003125,
+              1531.0,
+              734.0669921875
+            ]
+          },
+          {
+            "text": "Panel",
+            "size": 42,
+            "bounds": [
+              1090.0,
+              793.003125,
+              1202.625,
+              859.0669921875
+            ]
+          },
+          {
+            "text": "#151515",
+            "size": 42,
+            "bounds": [
+              1360.0,
+              793.003125,
+              1513.0,
+              859.0669921875
+            ]
+          },
+          {
+            "text": "Outline",
+            "size": 42,
+            "bounds": [
+              1090.0,
+              918.003125,
+              1236.078125,
+              984.0669921875
+            ]
+          },
+          {
+            "text": "#999999",
+            "size": 42,
+            "bounds": [
+              1360.0,
+              918.003125,
+              1543.0,
+              984.0669921875
+            ]
+          },
+          {
+            "text": "Browsers",
+            "size": 46,
             "bounds": [
               60.0,
-              845.212890625,
-              1048.15625,
-              914.42265625
+              1091.003125,
+              268.28125,
+              1163.3587890625
             ]
           },
           {
-            "text": "Package + manifest",
-            "size": 42,
-            "bounds": [
-              84.0,
-              967.212890625,
-              484.625,
-              1033.2767578125
-            ]
-          },
-          {
-            "text": "Inspectable output",
-            "size": 42,
-            "bounds": [
-              84.0,
-              1048.2767578125,
-              455.203125,
-              1114.3406249999998
-            ]
-          },
-          {
-            "text": "Browser preview",
-            "size": 42,
-            "bounds": [
-              674.0,
-              967.212890625,
-              1016.09375,
-              1033.2767578125
-            ]
-          },
-          {
-            "text": "Independent package\nchoice",
-            "size": 42,
-            "bounds": [
-              674.0,
-              1048.2767578125,
-              1107.40625,
-              1180.4044921875
-            ]
-          },
-          {
-            "text": "Native acceptance",
-            "size": 42,
-            "bounds": [
-              1264.0,
-              967.212890625,
-              1643.421875,
-              1033.2767578125
-            ]
-          },
-          {
-            "text": "Separate host checks",
-            "size": 42,
-            "bounds": [
-              1264.0,
-              1048.2767578125,
-              1695.0,
-              1114.3406249999998
-            ]
-          },
-          {
-            "text": "Mapping illustration. Current preview and retained downloads keep separate palette\nhistories.",
+            "text": "Chrome, Edge, Brave, Firefox, Vivaldi and Opera GX.",
             "size": 42,
             "bounds": [
               60.0,
-              1260.212890625,
-              1726.875,
-              1392.340625
+              1173.3587890625,
+              1101.578125,
+              1239.4226562499998
             ]
           },
           {
-            "text": "Preview checks and native acceptance remain separate.",
+            "text": "Discord",
+            "size": 46,
+            "bounds": [
+              60.0,
+              1274.4226562499998,
+              230.984375,
+              1346.7783203124998
+            ]
+          },
+          {
+            "text": "Equibop, Vencord and BetterDiscord.",
             "size": 42,
             "bounds": [
               60.0,
-              1442.340625,
-              1180.40625,
-              1508.4044921875
+              1356.7783203124998,
+              795.71875,
+              1422.8421874999997
+            ]
+          },
+          {
+            "text": "Also",
+            "size": 46,
+            "bounds": [
+              60.0,
+              1457.8421874999997,
+              158.0,
+              1530.1978515624996
+            ]
+          },
+          {
+            "text": "Phone icons and a Garmin watch face candidate.",
+            "size": 42,
+            "bounds": [
+              60.0,
+              1540.1978515624996,
+              1035.59375,
+              1606.2617187499995
+            ]
+          },
+          {
+            "text": "Each application still needs its own check.",
+            "size": 42,
+            "bounds": [
+              60.0,
+              1656.2617187499995,
+              896.234375,
+              1722.3255859374995
             ]
           }
         ],
         "shapes": [
           [
             60,
-            405.212890625,
-            540,
-            525.212890625
+            276.00312499999995,
+            870,
+            1031.003125
           ],
           [
-            60,
-            650.212890625,
-            540,
-            770.212890625
+            90,
+            406.00312499999995,
+            190,
+            496.00312499999995
           ],
           [
-            640,
-            405.212890625,
-            1120,
-            525.212890625
+            90,
+            531.003125,
+            190,
+            621.003125
           ],
           [
-            640,
-            650.212890625,
-            1120,
-            770.212890625
+            90,
+            656.003125,
+            190,
+            746.003125
           ],
           [
-            1220,
-            405.212890625,
-            1700,
-            525.212890625
+            90,
+            781.003125,
+            190,
+            871.003125
           ],
           [
-            1220,
-            650.212890625,
-            1700,
-            770.212890625
+            90,
+            906.003125,
+            190,
+            996.003125
           ],
           [
-            60,
-            945.212890625,
-            560,
-            1215.212890625
-          ],
-          [
-            650,
-            945.212890625,
-            1150,
-            1215.212890625
-          ],
-          [
-            1240,
-            945.212890625,
+            930,
+            276.00312499999995,
             1740,
-            1215.212890625
+            1031.003125
+          ],
+          [
+            960,
+            406.00312499999995,
+            1060,
+            496.00312499999995
+          ],
+          [
+            960,
+            531.003125,
+            1060,
+            621.003125
+          ],
+          [
+            960,
+            656.003125,
+            1060,
+            746.003125
+          ],
+          [
+            960,
+            781.003125,
+            1060,
+            871.003125
+          ],
+          [
+            960,
+            906.003125,
+            1060,
+            996.003125
           ]
         ],
         "main_label_pixels": 40,
@@ -2736,8 +2962,8 @@
       },
       "narrow": {
         "width": 960,
-        "height": 2258,
-        "composition": "semantic role to host field mappings",
+        "height": 2845,
+        "composition": "Clair and Obscur palettes and the platforms they ship to",
         "labels": [
           {
             "text": "Clair and Obscur",
@@ -2750,182 +2976,398 @@
             ]
           },
           {
-            "text": "SEMANTIC ROLE TO HOST FIELD\nMAPPINGS",
+            "text": "Two black and white appearances for\napplications, phone icons and a watch\nface.",
             "size": 42,
             "bounds": [
               60.0,
               153.08515625000018,
-              729.40625,
-              285.2128906250002
+              823.0,
+              351.27675781250014
             ]
           },
           {
-            "text": "Chrome adapter: role names become\nhost fields",
-            "size": 44,
+            "text": "Clair",
+            "size": 56,
+            "bounds": [
+              90.0,
+              436.27675781250014,
+              217.0,
+              524.3619140625001
+            ]
+          },
+          {
+            "text": "light",
+            "size": 42,
+            "bounds": [
+              350.0,
+              451.27675781250014,
+              435.0,
+              517.340625
+            ]
+          },
+          {
+            "text": "Background",
+            "size": 42,
+            "bounds": [
+              220.0,
+              553.2767578125001,
+              465.140625,
+              619.340625
+            ]
+          },
+          {
+            "text": "#ffffff",
+            "size": 42,
+            "bounds": [
+              470.0,
+              553.2767578125001,
+              584.796875,
+              619.340625
+            ]
+          },
+          {
+            "text": "Lettering",
+            "size": 42,
+            "bounds": [
+              220.0,
+              678.2767578125001,
+              403.578125,
+              744.340625
+            ]
+          },
+          {
+            "text": "#000000",
+            "size": 42,
+            "bounds": [
+              470.0,
+              678.2767578125001,
+              659.0,
+              744.340625
+            ]
+          },
+          {
+            "text": "Secondary",
+            "size": 42,
+            "bounds": [
+              220.0,
+              803.2767578125001,
+              440.65625,
+              869.340625
+            ]
+          },
+          {
+            "text": "#444444",
+            "size": 42,
+            "bounds": [
+              470.0,
+              803.2767578125001,
+              659.0,
+              869.340625
+            ]
+          },
+          {
+            "text": "Panel",
+            "size": 42,
+            "bounds": [
+              220.0,
+              928.2767578125001,
+              332.625,
+              994.340625
+            ]
+          },
+          {
+            "text": "#f0f0f0",
+            "size": 42,
+            "bounds": [
+              470.0,
+              928.2767578125001,
+              626.0,
+              994.340625
+            ]
+          },
+          {
+            "text": "Outline",
+            "size": 42,
+            "bounds": [
+              220.0,
+              1053.2767578125001,
+              366.078125,
+              1119.340625
+            ]
+          },
+          {
+            "text": "#666666",
+            "size": 42,
+            "bounds": [
+              470.0,
+              1053.2767578125001,
+              653.0,
+              1119.340625
+            ]
+          },
+          {
+            "text": "Obscur",
+            "size": 56,
+            "bounds": [
+              90.0,
+              1251.2767578125001,
+              290.0,
+              1339.3619140625
+            ]
+          },
+          {
+            "text": "dark",
+            "size": 42,
+            "bounds": [
+              380.0,
+              1266.2767578125001,
+              469.65625,
+              1332.3406250000003
+            ]
+          },
+          {
+            "text": "Background",
+            "size": 42,
+            "bounds": [
+              220.0,
+              1368.2767578125001,
+              465.140625,
+              1434.3406250000003
+            ]
+          },
+          {
+            "text": "#000000",
+            "size": 42,
+            "bounds": [
+              470.0,
+              1368.2767578125001,
+              659.0,
+              1434.3406250000003
+            ]
+          },
+          {
+            "text": "Lettering",
+            "size": 42,
+            "bounds": [
+              220.0,
+              1493.2767578125001,
+              403.578125,
+              1559.3406250000003
+            ]
+          },
+          {
+            "text": "#ffffff",
+            "size": 42,
+            "bounds": [
+              470.0,
+              1493.2767578125001,
+              584.796875,
+              1559.3406250000003
+            ]
+          },
+          {
+            "text": "Secondary",
+            "size": 42,
+            "bounds": [
+              220.0,
+              1618.2767578125001,
+              440.65625,
+              1684.3406250000003
+            ]
+          },
+          {
+            "text": "#cccccc",
+            "size": 42,
+            "bounds": [
+              470.0,
+              1618.2767578125001,
+              641.0,
+              1684.3406250000003
+            ]
+          },
+          {
+            "text": "Panel",
+            "size": 42,
+            "bounds": [
+              220.0,
+              1743.2767578125001,
+              332.625,
+              1809.3406250000003
+            ]
+          },
+          {
+            "text": "#151515",
+            "size": 42,
+            "bounds": [
+              470.0,
+              1743.2767578125001,
+              623.0,
+              1809.3406250000003
+            ]
+          },
+          {
+            "text": "Outline",
+            "size": 42,
+            "bounds": [
+              220.0,
+              1868.2767578125001,
+              366.078125,
+              1934.3406250000003
+            ]
+          },
+          {
+            "text": "#999999",
+            "size": 42,
+            "bounds": [
+              470.0,
+              1868.2767578125001,
+              653.0,
+              1934.3406250000003
+            ]
+          },
+          {
+            "text": "Browsers",
+            "size": 46,
             "bounds": [
               60.0,
-              345.2128906250002,
-              843.640625,
-              483.6324218750003
+              2041.2767578125001,
+              268.28125,
+              2113.632421875
             ]
           },
           {
-            "text": "canvas",
-            "size": 48,
-            "bounds": [
-              85.0,
-              573.6324218750003,
-              251.28125,
-              649.1339843750004
-            ]
-          },
-          {
-            "text": "frame",
-            "size": 48,
-            "bounds": [
-              585.0,
-              573.6324218750003,
-              721.5625,
-              649.1339843750004
-            ]
-          },
-          {
-            "text": "panel",
-            "size": 48,
-            "bounds": [
-              85.0,
-              728.6324218750003,
-              213.46875,
-              804.1339843750004
-            ]
-          },
-          {
-            "text": "toolbar",
-            "size": 48,
-            "bounds": [
-              585.0,
-              728.6324218750003,
-              750.0,
-              804.1339843750004
-            ]
-          },
-          {
-            "text": "text",
-            "size": 48,
-            "bounds": [
-              85.0,
-              883.6324218750003,
-              173.296875,
-              959.1339843750004
-            ]
-          },
-          {
-            "text": "tab_text",
-            "size": 48,
-            "bounds": [
-              585.0,
-              883.6324218750003,
-              771.53125,
-              959.1339843750004
-            ]
-          },
-          {
-            "text": "One source vocabulary. Host specific\nadapters.",
-            "size": 44,
-            "bounds": [
-              60.0,
-              1063.6324218750003,
-              839.578125,
-              1202.0519531250002
-            ]
-          },
-          {
-            "text": "Package: inspect the generated\nmanifest",
-            "size": 44,
-            "bounds": [
-              60.0,
-              1252.0519531250002,
-              733.859375,
-              1390.4714843750003
-            ]
-          },
-          {
-            "text": "Browser: select a package\nindependently of page appearance",
-            "size": 44,
-            "bounds": [
-              60.0,
-              1430.4714843750003,
-              791.0625,
-              1568.8910156250004
-            ]
-          },
-          {
-            "text": "Native: separate installation and restart\nchecks",
-            "size": 44,
-            "bounds": [
-              60.0,
-              1653.8910156250004,
-              896.046875,
-              1792.3105468750005
-            ]
-          },
-          {
-            "text": "Mapping illustration. Current preview and\nretained downloads keep separate palette\nhistories.",
+            "text": "Chrome, Edge, Brave, Firefox, Vivaldi and\nOpera GX.",
             "size": 42,
             "bounds": [
               60.0,
-              1837.3105468750005,
-              893.203125,
-              2035.5021484375004
+              2123.632421875,
+              883.796875,
+              2255.76015625
             ]
           },
           {
-            "text": "Preview checks and native acceptance\nremain separate.",
+            "text": "Discord",
+            "size": 46,
+            "bounds": [
+              60.0,
+              2290.76015625,
+              230.984375,
+              2363.1158203125
+            ]
+          },
+          {
+            "text": "Equibop, Vencord and BetterDiscord.",
             "size": 42,
             "bounds": [
               60.0,
-              2085.5021484375,
-              835.109375,
-              2217.6298828125
+              2373.1158203125,
+              795.71875,
+              2439.1796875
+            ]
+          },
+          {
+            "text": "Also",
+            "size": 46,
+            "bounds": [
+              60.0,
+              2474.1796875,
+              158.0,
+              2546.5353515625
+            ]
+          },
+          {
+            "text": "Phone icons and a Garmin watch face\ncandidate.",
+            "size": 42,
+            "bounds": [
+              60.0,
+              2556.5353515625,
+              814.59375,
+              2688.6630859375
+            ]
+          },
+          {
+            "text": "Each application still needs its own check.",
+            "size": 42,
+            "bounds": [
+              60.0,
+              2738.6630859375,
+              896.234375,
+              2804.726953125
             ]
           }
         ],
         "shapes": [
           [
             60,
-            543.6324218750003,
-            390,
-            653.6324218750003
+            411.27675781250014,
+            900,
+            1166.2767578125001
           ],
           [
-            560,
-            543.6324218750003,
-            900,
-            653.6324218750003
+            90,
+            541.2767578125001,
+            190,
+            631.2767578125001
+          ],
+          [
+            90,
+            666.2767578125001,
+            190,
+            756.2767578125001
+          ],
+          [
+            90,
+            791.2767578125001,
+            190,
+            881.2767578125001
+          ],
+          [
+            90,
+            916.2767578125001,
+            190,
+            1006.2767578125001
+          ],
+          [
+            90,
+            1041.2767578125001,
+            190,
+            1131.2767578125001
           ],
           [
             60,
-            698.6324218750003,
-            390,
-            808.6324218750003
-          ],
-          [
-            560,
-            698.6324218750003,
+            1226.2767578125001,
             900,
-            808.6324218750003
+            1981.2767578125001
           ],
           [
-            60,
-            853.6324218750003,
-            390,
-            963.6324218750003
+            90,
+            1356.2767578125001,
+            190,
+            1446.2767578125001
           ],
           [
-            560,
-            853.6324218750003,
-            900,
-            963.6324218750003
+            90,
+            1481.2767578125001,
+            190,
+            1571.2767578125001
+          ],
+          [
+            90,
+            1606.2767578125001,
+            190,
+            1696.2767578125001
+          ],
+          [
+            90,
+            1731.2767578125001,
+            190,
+            1821.2767578125001
+          ],
+          [
+            90,
+            1856.2767578125001,
+            190,
+            1946.2767578125001
           ]
         ],
         "main_label_pixels": 48,
@@ -3332,10 +3774,10 @@
     "fonttools": "4.63.0"
   },
   "inputs_sha256_lf": {
-    "assets/profile-explainers-input.json": "d2c8143e71252916ae2ba890c20792b35825370990a6d01221ab6867e6dc9eb2",
+    "assets/profile-explainers-input.json": "6eb2beede86fb8743a459cc23bdaa0f69096e7768a4ce592d5bb82b964882a1c",
     "assets/profile-figure-tokens.json": "771f4e631191c42775c6a458a56f996ac0a947b70feb523e1f7a0a62076fc047",
     "scripts/render_project_explainers.py": "fc251bb957f83a0a4ad778375734b824d28720b1569a7450c56dd6326e108b10",
-    "scripts/profile_mechanisms.py": "abc65b022b907abe1cdd1d6b26e26d8d1408339329a4c71d2e942bee7a5dce2a",
+    "scripts/profile_mechanisms.py": "cc8369ac91a08095ca697eb32430a34c1e05a101834f8dae76b7161896dce8a6",
     "requirements-figures.txt": "3bc78c01a3305d85d889b7ae16b9022a5dc38e5fd705ab1aec26b7cd00988024"
   },
   "outputs_sha256": {
@@ -3371,10 +3813,10 @@
     "assets/explainers/adaptive-obscur-wide.svg": "58ed18e3ec40963a5189516324dc6cf7fcd596064642c6c9161ab70361ddc15e",
     "assets/explainers/adaptive-obscur-narrow.png": "375859208a361150eccf869388c6c6da9556b2e2fc0119f5b942bf2358728828",
     "assets/explainers/adaptive-obscur-narrow.svg": "fff63f615bcf3c625996cbd7e061ff33ab34ed6ef23c443f81af7321f603190c",
-    "assets/explainers/themes-obscur-wide.png": "cc8864425c43b98797bd5620455a644df22d2068a29645ca8af764eca8009ad6",
-    "assets/explainers/themes-obscur-wide.svg": "bcc525418afe7e014f406c40be94bbcbdbb7c972bd361465d7d7972cc55fe9e0",
-    "assets/explainers/themes-obscur-narrow.png": "0d7bd5e4b55fd2fec12e91bfa4ebe97f4d3b10a4bd06bc645450181bbe640a15",
-    "assets/explainers/themes-obscur-narrow.svg": "b26cfad3f6c3c0550ce2542c84aaf50db16c10aac16833c4e24ad0cf1c58a513",
+    "assets/explainers/themes-obscur-wide.png": "168c2dd360b7981fa52ef1b7ac7d171c579ad52544d8132bc921be5a525354c1",
+    "assets/explainers/themes-obscur-wide.svg": "09dcd74c6a3178bd7f7c6f9dfa94d23c877d6c7895695d9155a1b99ae07de7eb",
+    "assets/explainers/themes-obscur-narrow.png": "1072d024a500620dec816380688f7eed212806d0149af08c494fced559f64b4e",
+    "assets/explainers/themes-obscur-narrow.svg": "e463e9d1f830193356be2b3211aa8dfa34c4111b918d638bab8e686a628fb30c",
     "assets/explainers/calendar-obscur-wide.png": "49f0c1851ad77b84c4ebe1589691191769f075186d79745bb9705d2009e0cca2",
     "assets/explainers/calendar-obscur-wide.svg": "8bb7d9ac985417c09cb188449deef73e17122965530231ca91c9e1522e29859a",
     "assets/explainers/calendar-obscur-narrow.png": "619b22830b1ce63493f33f89c39a1af48a5f85d764e4c7c410ba78f2b1c3553c",
