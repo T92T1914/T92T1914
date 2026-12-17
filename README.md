@@ -327,12 +327,10 @@ historical damage remain unfinished research goals.
 
 <picture>
   <source media="(max-width: 680px)" srcset="assets/explainers/atlas-obscur-narrow.png">
-  <img src="assets/explainers/atlas-obscur-wide.png" alt="Three steps in the Tornado Atlas museum. Search 80,318 NOAA tornado records from 1950 through 2025. Follow one of seven storm accounts, with a path replay for El Reno. Check the evidence dossiers, where each photograph or video links to its source and unknown camera positions are not shown as registered imagery." width="900">
+  <img src="assets/explainers/atlas-obscur-wide.png" alt="Three steps in the Tornado Atlas museum. Search 80,318 NOAA source records from 1950 through 2025. Follow one of seven storm accounts, with a path replay for El Reno. Check the evidence dossiers, where each photograph or video links to its source, and an unknown camera position stays marked as unknown." width="900">
 </picture>
 
-The figure follows what a visitor finds. Joplin has no reviewed replay, and the
-figure claims a path replay for El Reno only. A clock claim alone does not register
-changing appearance, and an illustrative model is labeled as one.
+Only El Reno has a replay of its path so far. Illustrations in the Atlas are labeled as illustrations.
 [Explore the project](https://t92t1914.github.io/tornado-atlas/) ·
 [Source and limits](PROFILE_EXPLAINERS.md) ·
 [Full size infographic](assets/explainers/atlas-obscur-wide.png)
@@ -566,10 +564,10 @@ checked yet.
 
 <picture>
   <source media="(max-width: 680px)" srcset="assets/explainers/themes-obscur-narrow.png">
-  <img src="assets/explainers/themes-obscur-wide.png" alt="Two palettes drawn as swatches with their hex values. Clair is light, with a white canvas and black text. Obscur is dark, with a black canvas and white text. Below, the hosts the family has packages and previews for: Chrome, Edge, Brave, Firefox, Vivaldi, Opera GX, Equibop, Vencord, BetterDiscord, phone icons and a Garmin watch face candidate. All downloads are previews." width="900">
+  <img src="assets/explainers/themes-obscur-wide.png" alt="Two palettes drawn as swatches with their hex values. Clair is light, with a white canvas and black text. Obscur is dark, with a black canvas and white text. Below, the hosts the family has packages and previews for: Chrome, Edge, Brave, Firefox, Vivaldi, Opera GX, Equibop, Vencord, BetterDiscord, phone icons and a Garmin watch face candidate." width="900">
 </picture>
 
-The swatches show five roles from `tokens-monochrome.json`, version 1.0.0. A working preview does not
+The swatches show five of the shared color values in `tokens-monochrome.json`, version 1.0.0. A working preview does not
 establish native installation, restart persistence or complete host compatibility.
 [Explore the project](https://t92t1914.github.io/clair-obscur-themes/) ·
 [Source and limits](PROFILE_EXPLAINERS.md) ·

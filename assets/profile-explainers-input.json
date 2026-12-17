@@ -12,7 +12,7 @@
         "docs/sycl-cuda-results.md"
       ],
       "subtitle": "A C++ runtime that runs three numerical workloads on a CPU or a GPU.",
-      "footer": "One RTX 4090 under WSL. The working desktop kept the card at 14 to 36 percent load between calls. Each timing is a complete synchronous call, and both backends ran on the same NVIDIA GPU.",
+      "footer": "In idle readings the working desktop alone used 14 to 36 percent of the card.",
       "essential_text": "On one RTX 4090, the median complete SYCL call was 0.7 to 11.3 percent below the CUDA call in all nine conditions of two runs. In each condition SYCL was slower in 34 to 60 of the 120 back to back pairs.",
       "page": "https://t92t1914.github.io/heterogeneous-batch-runtime/",
       "composition": "SYCL and CUDA call time on one GPU",
@@ -278,7 +278,7 @@
       ],
       "subtitle": "An interactive museum of historical tornadoes.",
       "footer": "Illustrations are labeled as illustrations.",
-      "essential_text": "The atlas holds 80,318 NOAA source records for US years 1950 through 2025 and seven storm accounts, with a path replay for El Reno. Its evidence dossiers link each photograph or video to its source, and a media item with an unknown camera position is not shown as registered imagery.",
+      "essential_text": "The atlas holds 80,318 NOAA source records for US years 1950 through 2025 and seven storm accounts, with a path replay for El Reno. Its evidence dossiers link each photograph or video to its source, and an unknown camera position stays marked as unknown.",
       "page": "https://t92t1914.github.io/tornado-atlas/",
       "composition": "record search, storm accounts and evidence dossiers",
       "renderer": "project-specific",
@@ -289,7 +289,7 @@
           {
             "title": "1 Search the records",
             "big": "80,318",
-            "body": "NOAA tornado records for US years 1950 through 2025."
+            "body": "NOAA source records for US years 1950 through 2025."
           },
           {
             "title": "2 Follow a storm",
@@ -299,11 +299,11 @@
           {
             "title": "3 Check sources",
             "big": "Dossiers",
-            "body": "Each photograph or video links to its source. A media item with an unknown camera position is not shown as registered imagery."
+            "body": "Each photograph or video links to its source, and an unknown camera position stays marked as unknown."
           }
         ]
       },
-      "alt": "Three steps in the Tornado Atlas museum. Search 80,318 NOAA tornado records from 1950 through 2025. Follow one of seven storm accounts, with a path replay for El Reno. Check the evidence dossiers, where each photograph or video links to its source and unknown camera positions are not shown as registered imagery."
+      "alt": "Three steps in the Tornado Atlas museum. Search 80,318 NOAA source records from 1950 through 2025. Follow one of seven storm accounts, with a path replay for El Reno. Check the evidence dossiers, where each photograph or video links to its source, and an unknown camera position stays marked as unknown."
     },
     {
       "id": "shipment",
@@ -395,7 +395,7 @@
         "tokens-monochrome.json"
       ],
       "subtitle": "Two black and white appearances for applications, phone icons and a watch face.",
-      "footer": "All downloads are previews. Native acceptance is still open.",
+      "footer": "Each application still needs its own check.",
       "essential_text": "Clair is a white background with black lettering and Obscur reverses it, with neutral gray for secondary text. Packages and previews cover Chrome, Edge, Brave, Firefox, Vivaldi, Opera GX, Equibop, Vencord and BetterDiscord, with phone icons and a Garmin watch face candidate. All downloads are previews.",
       "page": "https://t92t1914.github.io/clair-obscur-themes/",
       "composition": "Clair and Obscur palettes and the platforms they ship to",
@@ -405,11 +405,11 @@
         "source": "tokens-monochrome.json version 1.0.0 and the README of clair-obscur-themes at 25d367c, application table and opening paragraph.",
         "rows": [
           [
-            "Canvas",
+            "Background",
             "canvas"
           ],
           [
-            "Text",
+            "Lettering",
             "text"
           ],
           [
@@ -417,11 +417,11 @@
             "muted"
           ],
           [
-            "Control",
+            "Panel",
             "control"
           ],
           [
-            "Border",
+            "Outline",
             "border"
           ]
         ],
@@ -451,12 +451,12 @@
             "body": "Chrome, Edge, Brave, Firefox, Vivaldi and Opera GX."
           },
           {
-            "head": "Discord clients",
+            "head": "Discord",
             "body": "Equibop, Vencord and BetterDiscord."
           },
           {
             "head": "Also",
-            "body": "Phone icons and a Garmin watch face candidate. All downloads are previews."
+            "body": "Phone icons and a Garmin watch face candidate."
           }
         ]
       },

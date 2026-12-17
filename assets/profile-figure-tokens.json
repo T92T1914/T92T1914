@@ -12,6 +12,7 @@
     "panel": "#151515",
     "text": "#ffffff",
     "muted": "#cccccc",
+    "divider": "#505050",
     "border": "#999999",
     "accent": "#ffffff"
   }
