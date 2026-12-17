@@ -7,7 +7,7 @@ Each project section also supplies ordinary text and full size/source links.
 
 | Project | Profile explanation | What its webpage adds |
 | --- | --- | --- |
-| [Runtime](https://t92t1914.github.io/heterogeneous-batch-runtime/) | Masked cells and a separate storage lifetime rail | Ownership contracts, backend discovery, retained provider comparisons and unfavorable results |
+| [Runtime](https://t92t1914.github.io/heterogeneous-batch-runtime/) | Retained SYCL and CUDA call medians for nine conditions on one RTX 4090 | Ownership contracts, backend discovery, retained provider comparisons and unfavorable results |
 | [Ragged](https://t92t1914.github.io/ragged-pool/) | Retained grouped vectors, weights, empty output and gradient return | Shapes and offsets, arithmetic, training/source routes and derivative limits |
 | [MCTS](https://t92t1914.github.io/mcts-combat-engine/) | Retained reward bars and separate visit counts | Saved decision selection, search work, parallel/repeatability readers and evaluation limits |
 | [Solver](https://t92t1914.github.io/exact-blackjack-solver/) | Retained paired compositions and negative expected returns | Rules, installed examples and separate exact/approximate split studies |

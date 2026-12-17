@@ -22,8 +22,12 @@ class Diagram:
         self.size = 48 if narrow else 40
         self.text(60, 30, project['title'], 56 if narrow else 54, 'Bold', width=self.w-120)
         self.top = self.bottom + 35
-        self.text(60, self.top, project['composition'].upper(), 30, 'SemiBold',
-                  'accent', width=self.w-120)
+        subtitle = project.get('subtitle')
+        if subtitle:
+            self.text(60, self.top, subtitle, 42, 'Regular', 'muted', width=self.w-120)
+        else:
+            self.text(60, self.top, project['composition'].upper(), 30, 'SemiBold',
+                      'accent', width=self.w-120)
         self.top = self.bottom + 60
 
     @property
@@ -120,43 +124,65 @@ class Diagram:
                 'kind':self.project['figure_class'],'new_project_execution':False}
 
 
+def dot(d,x,y,filled):
+    from matplotlib.patches import Circle
+    d.ax.add_patch(Circle((x,y),15,facecolor=d.roles['text'] if filled else d.roles['canvas'],
+                          edgecolor=d.roles['text'],linewidth=3,zorder=4))
+    d.shapes.append([x-15,y-15,x+15,y+15])
+
+
 def runtime(d):
+    data=d.project['data']
+    sizes=[('32 by 32 image',0),('256 by 256 image',3),('1024 by 1024 image',6)]
+    names=['Masked sum','Histogram','Stencil']
+    lo,hi=0.86,1.02
+    ticks=(0.90,0.95,1.00)
     y=d.top
-    d.text(60,y,'Ordinary uncancelled sum',face='SemiBold');y+=85
-    x=230 if d.narrow else 330;cell=170
-    d.text(60,y+20,'values',40)
-    d.text(60,y+135,'mask',40)
-    for i,(value,mask) in enumerate([(2,1),(-3,0),(5,1)]):
-        d.panel(x+i*cell,y,140,95)
-        d.text(x+35+i*cell,y+22,str(value),50,'SemiBold')
-        d.panel(x+i*cell,y+115,140,95)
-        d.text(x+40+i*cell,y+137,str(mask),50,'SemiBold')
-        if not mask:d.line((x+i*cell+10,y+12),(x+i*cell+130,y+83),role='muted',lw=2)
+    d.text(60,y,data['heading'],46,'SemiBold',width=d.w-120);y=d.bottom+30
+    dot(d,75,y+25,False);d.text(110,y,'First run',42)
+    lx=390 if not d.narrow else 330
+    dot(d,lx+15,y+25,True);d.text(lx+50,y,'Second run',42)
+    y=d.bottom+40
+    label_x,x0,x1=(60,370,880) if d.narrow else (60,450,1090)
+    xs=lambda v:x0+(v-lo)/(hi-lo)*(x1-x0)
+    pitch=66
+    top=y
+    row=0
+    rows_y={}
+    for heading,start in sizes:
+        d.text(label_x,y+row*pitch,heading,42,'SemiBold');row+=1
+        for k in range(3):
+            rows_y[start+k]=y+row*pitch
+            d.text(label_x+30,y+row*pitch,names[k],42);row+=1
+    bottom=y+row*pitch
+    for v in ticks:
+        d.line((xs(v),top),(xs(v),bottom),role='accent' if v==1.0 else 'divider',
+               lw=3 if v==1.0 else 0.72,z=1)
+    for i,cond in enumerate(data['conditions']):
+        yy=rows_y[i]+25
+        r1=cond['first_run']['sycl_ms']/cond['first_run']['cuda_ms']
+        r2=cond['second_run']['sycl_ms']/cond['second_run']['cuda_ms']
+        d.line((xs(r1),yy),(xs(r2),yy),role='muted',lw=3,z=2)
+        dot(d,xs(r1),yy,False);dot(d,xs(r2),yy,True)
+    for v in ticks:
+        d.text(xs(v)-50,bottom+12,'%.2f'%v,42,'Regular','muted')
+    d.text(x0-60,bottom+80,'SYCL faster',42,role='muted')
+    d.text(xs(1.0)-130,bottom+80,'CUDA call',42,'SemiBold')
+    d.text(label_x,d.bottom+30,'Median of 120 calls, SYCL time divided by CUDA time',42,
+           width=(d.w-120) if d.narrow else (x1-label_x+40))
+    chart_bottom=d.bottom
     if d.narrow:
-        d.arrow((480,y+230),(480,y+290));d.text(170,y+310,'2 + 5 = 7.0',66,'Bold')
-        y+=465
+        px,pw,y=60,840,chart_bottom+60
     else:
-        d.arrow((880,y+105),(1060,y+105));d.text(1120,y+75,'2 + 5 = 7.0',66,'Bold');y+=325
-    d.text(60,y,'A separate ownership rule',face='SemiBold');y+=95
-    left,right=100,d.w-100
-    if d.narrow:
-        d.panel(left,y+60,right-left,165)
-        d.text(left+25,y+80,'Input + output storage\nstay owned',42,width=right-left-50)
-        rail=y+280
-        d.line((left,rail),(right,rail),role='accent')
-        for xx in (left,(left+right)/2,right):
-            d.line((xx,rail-30),(xx,rail+30),role='accent')
-        for xx,label,width in ((60,'Admit',180),(350,'Cancel\nintent',230),(650,'Physical\nreturn',250)):
-            d.text(xx,rail+55,label,38,width=width)
-        d.text(60,rail+205,'Cancel intent does not end the storage lifetime.',42,width=840)
-    else:
-        d.panel(left,y+60,right-left,95)
-        d.text(left+25,y+80,'Input and output storage stay owned',44,width=right-left-50)
-        d.line((left,y+205),(right,y+205),role='accent')
-        for xx,label in ((left,'Admit'),((left+right)/2,'Cancel intent'),(right,'Physical return')):
-            d.line((xx,y+175),(xx,y+230),role='accent')
-            d.text(max(60,min(xx-55,d.w-330)),y+250,label,40,width=310)
-        d.text(60,y+355,'Cancel intent does not end the storage lifetime.',44,width=d.w-120)
+        px,pw,y=1180,560,top-10
+    ty=y+30
+    ty=d.text(px+30,ty,'SYCL median below CUDA',42,'SemiBold',width=pw-60)+20
+    ty=d.text(px+30,ty,'0.7 to 11.3',66,'Bold',width=pw-60)+10
+    ty=d.text(px+30,ty,'percent in all nine conditions of both runs',42,role='muted',width=pw-60)+50
+    ty=d.text(px+30,ty,'SYCL slower in',42,'SemiBold',width=pw-60)+20
+    ty=d.text(px+30,ty,'34 to 60',66,'Bold',width=pw-60)+10
+    ty=d.text(px+30,ty,'of 120 back to back pairs in each condition',42,role='muted',width=pw-60)
+    d.panel(px,y,pw,ty+30-y)
 
 
 def adaptive(d):

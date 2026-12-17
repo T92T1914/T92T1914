@@ -74,12 +74,13 @@ vendor is shown.
 
 <picture>
   <source media="(max-width: 680px)" srcset="assets/explainers/runtime-obscur-narrow.png">
-  <img src="assets/explainers/runtime-obscur-wide.png" alt="Masked cells omit -3 and sum 2 plus 5 to 7.0. A separate ownership rail extends through cancellation intent until physical return." width="900">
+  <img src="assets/explainers/runtime-obscur-wide.png" alt="Dot chart of nine conditions on one RTX 4090: three workloads at three image sizes. In each, the median complete SYCL call was 0.7 to 11.3 percent below the CUDA call in both runs, and SYCL was slower in 34 to 60 of 120 back to back pairs." width="900">
 </picture>
 
-For values `[2, -3, 5]` and mask `[1, 0, 1]`, the ordinary uncancelled sum is
-`7.0`. Running storage stays owned until physical return. This conceptual
-illustration adds no timing or CPU/GPU result.
+The figure plots the nine conditions of the SYCL and CUDA
+[timing comparison](https://github.com/T92T1914/heterogeneous-batch-runtime/blob/cd42a3f0039c5a66f489430baeeaf8888ee4f6ef/docs/sycl-cuda-results.md)
+named above, with the first run as a hollow dot and the second as a filled one.
+It was made from that page's tables of medians and adds no new timing.
 [Explore the project](https://t92t1914.github.io/heterogeneous-batch-runtime/) ·
 [Source and limits](PROFILE_EXPLAINERS.md) ·
 [Full size infographic](assets/explainers/runtime-obscur-wide.png)
