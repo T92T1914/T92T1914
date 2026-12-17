@@ -573,25 +573,6 @@ establish native installation, restart persistence or complete host compatibilit
 [Source and limits](PROFILE_EXPLAINERS.md) ·
 [Full size infographic](assets/explainers/themes-obscur-wide.png)
 
-### Calendar Tracker AI
-
-[Calendar Tracker AI](https://github.com/T92T1914/calendar-tracker-ai) is a small
-Python text menu application for a CSCI498 version control lab. It adds, lists,
-edits, deletes and searches local events, saves JSON and exports a new CSV.
-It is a single writer coursework application without online calendar integration,
-time zone handling or an AI service.
-
-<picture>
-  <source media="(max-width: 680px)" srcset="assets/explainers/calendar-obscur-narrow.png">
-  <img src="assets/explainers/calendar-obscur-wide.png" alt="A synthetic Lab review event becomes schema 1 JSON and a separate CSV row. Temporary file replacement happens before in memory adoption. Failed writes retain the prior state." width="900">
-</picture>
-
-A validated event goes into schema 1 JSON, and export writes a separate new CSV.
-The repository includes the local setup and version history.
-[Explore the project](https://t92t1914.github.io/calendar-tracker-ai/) ·
-[Source and limits](PROFILE_EXPLAINERS.md) ·
-[Full size infographic](assets/explainers/calendar-obscur-wide.png)
-
 ## How I approach the work
 
 I keep examples, tests, measurements and design notes close to the code because
