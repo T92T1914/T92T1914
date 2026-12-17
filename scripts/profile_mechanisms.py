@@ -187,30 +187,30 @@ def runtime(d):
 
 def adaptive(d):
     y=d.top
-    d.text(60,y,'Retained example: 101 requests',face='SemiBold',width=d.w-120);y+=100
+    d.text(60,y,'Worked example: 101 requests',face='SemiBold',width=d.w-120);y+=100
     if d.narrow:
-        d.text(60,y,'Physical computation',42,'SemiBold');y+=75
-        d.box(60,y,840,'Payload 0 runs','New requests can replace waiting work.',h=270);y+=320
-        d.box(250,y,650,'Waiting value: 100','99 waiting replacements.',h=220);y+=255
+        d.text(60,y,'Calculation',42,'SemiBold');y+=75
+        d.box(60,y,840,'Request 0 is calculating','Newer requests can replace waiting ones.',h=270);y+=320
+        d.box(250,y,650,'Waiting: 100','Replaced 99 times.',h=220);y+=255
         d.arrow((130,y-225),(130,y+35))
-        d.box(60,y+45,840,'Payload 0 returns','Obsolete result is rejected.',h=230);y+=300
+        d.box(60,y+45,840,'Request 0 finishes','Too old, so it is rejected.',h=230);y+=300
         d.arrow((480,y-22),(480,y+12))
-        d.box(60,y+15,840,'Payload 100 runs and returns','Physical completion is reconciled.',h=270);y+=330
-        d.text(60,y,'Adoption gate: is this still current?',48,'Bold',width=840)
-        d.box(60,d.bottom+45,840,'Adopt the current answer','Payload 100. Revision 101.',h=250)
+        d.box(60,y+15,840,'Request 100 finishes','It is the newest, so it is kept.',h=270);y+=330
+        d.text(60,y,'Is this still the newest?',48,'Bold',width=840)
+        d.box(60,d.bottom+45,840,'Use this answer','Request 100, revision 101.',h=250)
     else:
-        labels=['Incoming requests','Physical work','Current answer']
+        labels=['New requests','Calculation','Answer in use']
         for i,label in enumerate(labels):
             yy=y+i*235;d.text(60,yy,label,40,'SemiBold',width=275)
             d.line((370,yy+45),(1700,yy+45),role='muted',z=0)
-        d.box(420,y-10,450,'Payload 0 admitted',h=160,size=40)
-        d.box(940,y-10,680,'Latest waiting value: 100',h=105,size=40)
-        d.box(420,y+215,600,'Compute 0 -> return','Old result is rejected.',h=195,size=42)
-        d.box(1120,y+215,565,'Compute 100 -> return',h=195,size=42)
+        d.box(420,y-10,450,'Request 0 comes in',h=160,size=40)
+        d.box(940,y-10,680,'Newest waiting: 100',h=105,size=40)
+        d.box(420,y+215,600,'Request 0 finishes','Too old, so it is rejected.',h=195,size=42)
+        d.box(1120,y+215,565,'Request 100 finishes',h=195,size=42)
         d.arrow((1020,y+312),(1100,y+312))
-        d.box(1120,y+450,565,'Adopt revision 101','Payload 100 is the current answer.',h=262,size=40)
+        d.box(1120,y+450,565,'Use this answer','Revision 101 is the current answer.',h=262,size=40)
         d.arrow((1400,y+415),(1400,y+440))
-        d.text(60,y+745,'2 computations. 99 waiting replacements. 1 obsolete result rejected.',38,
+        d.text(60,y+745,'2 calculations. 99 waiting requests replaced. 1 old result rejected.',38,
                width=d.w-120)
 
 
@@ -255,41 +255,40 @@ def shipment(d):
         d.text(60,y,'Operator',44,'SemiBold');d.text(625,y,'Server',44,'SemiBold');y+=90
         d.line((left,y),(left,y+1150),dashed=True)
         d.line((right,y),(right,y+1150),dashed=True)
-        d.text(160,y,'Casey assignment\nExpected version 2',46,width=610)
+        d.text(160,y,'Assign to Casey, if the\nrecord is at version 2',46,width=610)
         d.arrow((left,y+145),(right,y+145));y+=205
         d.panel(160,y,650,345)
-        d.text(190,y+25,'ONE ATOMIC COMMIT',36,'SemiBold','accent')
-        d.text(190,y+90,'Record -> version 3\nOne history event\nSaved response receipt',44,width=590)
+        d.text(190,y+25,'One commit saves all three',40,'SemiBold',width=590)
+        d.text(190,y+90,'The record, now version 3\nOne history event\nA saved copy of the reply',44,width=590)
         d.arrow((right,y+390),(left+160,y+390),dashed=True)
         d.line((left+140,y+370),(left+180,y+410),role='text')
         d.line((left+140,y+410),(left+180,y+370),role='text')
         d.text(235,y+420,'Reply lost after commit',42,'SemiBold',width=610)
         y+=530
-        d.text(160,y,'Explicit retry\nSame key + body',46,width=610)
+        d.text(160,y,'Retry\nThe identical request',46,width=610)
         d.arrow((left,y+140),(right,y+140));y+=190
-        d.text(160,y,'Current authorization\nMatching retained receipt',42,width=650)
+        d.text(160,y,'The server checks the\nsender is still authorized',42,width=650)
         d.arrow((right,y+165),(left,y+165));y+=205
-        d.text(140,y,'Return historical response\nRetry adds zero events',46,'SemiBold',width=700);y=d.bottom+60
-        d.text(60,y,'Later resolution: version 4, four events.',42,width=840)
+        d.text(140,y,'Return the saved reply\nNo second history event',46,'SemiBold',width=700)
     else:
         left,right=230,1500
-        d.text(60,y,'Operator',46,'SemiBold');d.text(1300,y,'Server transaction',46,'SemiBold',width=450);y+=90
-        d.line((left,y),(left,y+820),dashed=True,z=0)
-        d.line((right,y),(right,y+820),dashed=True,z=0)
-        d.text(410,y,'Assign Casey. Expect version 2.',44,width=970)
+        d.text(60,y,'Operator',46,'SemiBold');d.text(1380,y,'Server',46,'SemiBold',width=300);y+=90
+        d.line((left,y),(left,y+870),dashed=True,z=0)
+        d.line((right,y),(right,y+870),dashed=True,z=0)
+        d.shapes.append([left,y,right,y+870])
+        d.text(410,y,'Assign to Casey, if the record is at version 2.',44,width=1050)
         d.arrow((left,y+95),(right,y+95))
-        d.panel(790,y+155,930,230)
-        d.text(820,y+180,'ONE ATOMIC COMMIT',34,'SemiBold','accent')
-        d.text(820,y+245,'Record v3 + history event + saved receipt',42,width=860)
+        d.panel(520,y+155,930,230)
+        d.text(550,y+180,'One commit saves all three',40,'SemiBold',width=870)
+        d.text(550,y+245,'The record, now version 3, one history event and a saved copy of the reply',42,width=870)
         d.arrow((right,y+435),(left+160,y+435),dashed=True)
         d.line((left+140,y+415),(left+180,y+455),role='text')
         d.line((left+140,y+455),(left+180,y+415),role='text')
         d.text(460,y+465,'Reply lost after commit',44,'SemiBold')
-        d.text(420,y+560,'Retry: original key + body',44)
+        d.text(420,y+560,'Retry the identical request',44)
         d.arrow((left,y+640),(right,y+640))
-        d.text(600,y+695,'Authorized receipt replay. No new event.',42,width=1080)
-        d.arrow((right,y+790),(left,y+790))
-        d.text(60,y+850,'Historical v3 response is separate from the later current v4 state.',42,width=d.w-120)
+        d.text(300,y+675,'The server checks the sender is still authorized and returns the saved reply. No second history event.',42,width=1150)
+        d.arrow((right,y+835),(left,y+835))
 
 
 def themes(d):
