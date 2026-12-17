@@ -1,0 +1,31 @@
+name: Profile sources
+
+# Reads only. The source check compares each section's reviewed head with the
+# default branch of its project. It opens no issue and no pull request.
+on:
+  schedule:
+    - cron: "17 6 * * 1"
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  sources:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - name: Figure checks
+        run: |
+          python3 scripts/render_project_explainers.py --check
+          python3 scripts/render_header.py --check
+      - name: Source check tests
+        run: python3 -m unittest discover -s tests
+      - name: Source check
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 scripts/check_profile_sources.py --check
