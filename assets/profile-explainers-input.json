@@ -12,7 +12,7 @@
         "docs/sycl-cuda-results.md"
       ],
       "subtitle": "A C++ runtime that runs three numerical workloads on a CPU or a GPU.",
-      "footer": "One RTX 4090 under WSL. The working desktop kept the card at 14 to 36 percent load between calls. Each timing is a complete synchronous call, and both backends ran on the same NVIDIA GPU.",
+      "footer": "In idle readings the working desktop alone used 14 to 36 percent of the card.",
       "essential_text": "On one RTX 4090, the median complete SYCL call was 0.7 to 11.3 percent below the CUDA call in all nine conditions of two runs. In each condition SYCL was slower in 34 to 60 of the 120 back to back pairs.",
       "page": "https://t92t1914.github.io/heterogeneous-batch-runtime/",
       "composition": "SYCL and CUDA call time on one GPU",

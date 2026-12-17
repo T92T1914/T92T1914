@@ -15,7 +15,7 @@
           "docs/sycl-cuda-results.md"
         ],
         "subtitle": "A C++ runtime that runs three numerical workloads on a CPU or a GPU.",
-        "footer": "One RTX 4090 under WSL. The working desktop kept the card at 14 to 36 percent load between calls. Each timing is a complete synchronous call, and both backends ran on the same NVIDIA GPU.",
+        "footer": "In idle readings the working desktop alone used 14 to 36 percent of the card.",
         "essential_text": "On one RTX 4090, the median complete SYCL call was 0.7 to 11.3 percent below the CUDA call in all nine conditions of two runs. In each condition SYCL was slower in 34 to 60 of the 120 back to back pairs.",
         "page": "https://t92t1914.github.io/heterogeneous-batch-runtime/",
         "composition": "SYCL and CUDA call time on one GPU",
@@ -420,6 +420,7 @@
       "panel": "#151515",
       "text": "#ffffff",
       "muted": "#cccccc",
+      "divider": "#505050",
       "border": "#999999",
       "accent": "#ffffff"
     }
@@ -428,7 +429,7 @@
     "runtime": {
       "wide": {
         "width": 1800,
-        "height": 1807,
+        "height": 1675,
         "composition": "SYCL and CUDA call time on one GPU",
         "labels": [
           {
@@ -722,13 +723,13 @@
             ]
           },
           {
-            "text": "One RTX 4090 under WSL. The working desktop kept the card at 14 to 36 percent\nload between calls. Each timing is a complete synchronous call, and both backends\nran on the same NVIDIA GPU.",
+            "text": "In idle readings the working desktop alone used 14 to 36 percent of the card.",
             "size": 42,
             "bounds": [
               60.0,
               1568.5503906249996,
-              1718.421875,
-              1766.7419921874998
+              1585.78125,
+              1634.6142578124995
             ]
           }
         ],
@@ -866,7 +867,7 @@
       },
       "narrow": {
         "width": 960,
-        "height": 2909,
+        "height": 2710,
         "composition": "SYCL and CUDA call time on one GPU",
         "labels": [
           {
@@ -1160,13 +1161,13 @@
             ]
           },
           {
-            "text": "One RTX 4090 under WSL. The working\ndesktop kept the card at 14 to 36 percent\nload between calls. Each timing is a\ncomplete synchronous call, and both\nbackends ran on the same NVIDIA GPU.",
+            "text": "In idle readings the working desktop\nalone used 14 to 36 percent of the card.",
             "size": 42,
             "bounds": [
               60.0,
               2537.8365234375005,
-              879.25,
-              2868.1558593750005
+              853.59375,
+              2669.9642578125004
             ]
           }
         ],
@@ -3466,17 +3467,17 @@
     "fonttools": "4.63.0"
   },
   "inputs_sha256_lf": {
-    "assets/profile-explainers-input.json": "2b271828adc31c83bb86a2040a4150bf7febbcb8f3958b3fa72a14f79464b793",
-    "assets/profile-figure-tokens.json": "65e87d918e76744e0c222c3db1452e149091affabad37764531a79bcbf6fe81f",
+    "assets/profile-explainers-input.json": "af38e12d4c8377c548e3d20434a873c9274dc149ef5eba620db394ca70fcf28d",
+    "assets/profile-figure-tokens.json": "771f4e631191c42775c6a458a56f996ac0a947b70feb523e1f7a0a62076fc047",
     "scripts/render_project_explainers.py": "fc251bb957f83a0a4ad778375734b824d28720b1569a7450c56dd6326e108b10",
-    "scripts/profile_mechanisms.py": "97e457c83f892bd29efcbe038436542c3253cab61b91e583e3c98d2f97b93b1b",
+    "scripts/profile_mechanisms.py": "dcaa62da84a7829faa3b6a4ff06faec8029803fb5de586f35d3bd8d1b214b4c1",
     "requirements-figures.txt": "3bc78c01a3305d85d889b7ae16b9022a5dc38e5fd705ab1aec26b7cd00988024"
   },
   "outputs_sha256": {
-    "assets/explainers/runtime-obscur-wide.png": "2e0a475ec5bef4f36dfe5c08d60d64d57de0c1ae7cbc695379b04ba6d65e1d5a",
-    "assets/explainers/runtime-obscur-wide.svg": "076ea37a7828c17f1de2404454919993fd3dde09ed8bb98cbb78775965d18a78",
-    "assets/explainers/runtime-obscur-narrow.png": "b33740802c9a8ec1325e0ec973f3761dca5f616a35b101ff97b52172f7592e74",
-    "assets/explainers/runtime-obscur-narrow.svg": "dd0051db302ac9079cf58f530d204cae75a965fd559763a1777195e56ae38feb",
+    "assets/explainers/runtime-obscur-wide.png": "1cb7765e68bb6d4b7f89be382ce74b41fe87cce03943838ae9c1f59c326ccd99",
+    "assets/explainers/runtime-obscur-wide.svg": "51367778de27afc0b2a7fe5f4c71613e427c7a10961416e01dc40f54f72c580b",
+    "assets/explainers/runtime-obscur-narrow.png": "28ba64aae4a411fdd894fe6318be20a56ea0c71b862c9b583a3cf41a0ef5e663",
+    "assets/explainers/runtime-obscur-narrow.svg": "ce9a50630ac07029ef6363d8c5e4bd2dc4fa2ab65217dd50e96314d9a8d52767",
     "assets/explainers/ragged-obscur-wide.png": "326819856e97d9489970a70eb7625b270e0dd6847088945c51c4b2650dc183eb",
     "assets/explainers/ragged-obscur-wide.svg": "9b6189fb2b1717181fa68ffaa35925c0164d2fd4f13b9fecb9f42848428d1e95",
     "assets/explainers/ragged-obscur-narrow.png": "60265dca1630e7821cdee39f380a857e81f18cf91c7ebd1fa827c38edc4d8d8a",
