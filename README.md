@@ -327,12 +327,10 @@ historical damage remain unfinished research goals.
 
 <picture>
   <source media="(max-width: 680px)" srcset="assets/explainers/atlas-obscur-narrow.png">
-  <img src="assets/explainers/atlas-obscur-wide.png" alt="A source record links to an observation passport with independent intake, assertion, time, spatial, availability and rights fields. Clock roles and procedural illustration remain separate from documentary evidence." width="900">
+  <img src="assets/explainers/atlas-obscur-wide.png" alt="Three steps in the Tornado Atlas museum. Search 80,318 NOAA source records from 1950 through 2025. Follow one of seven storm accounts, with a path replay for El Reno. Check the evidence dossiers, where each photograph or video links to its source, and an unknown camera position stays marked as unknown." width="900">
 </picture>
 
-A source's clock and viewpoint inform what can be said about a historical event.
-A clock claim alone does not register changing appearance. Unknowns remain
-explicit, and an illustrative model is labeled separately.
+Only El Reno has a replay of its path so far. Illustrations in the Atlas are labeled as illustrations.
 [Explore the project](https://t92t1914.github.io/tornado-atlas/) ·
 [Source and limits](PROFILE_EXPLAINERS.md) ·
 [Full size infographic](assets/explainers/atlas-obscur-wide.png)

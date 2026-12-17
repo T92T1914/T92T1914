@@ -273,19 +273,40 @@
         "id": "atlas",
         "title": "Tornado Atlas",
         "repository": "tornado-atlas",
-        "source_revision": "24baed6b9160932c654c4f99af1c39081494acf9",
+        "source_revision": "648b6bf70bdd25dc7f6a6c06a632aeffea7f775a",
         "source_paths": [
           "README.md",
-          "docs/archive-dossiers.md",
-          "docs/reconstruction-plan.md"
+          "docs/event-replay-packages.md",
+          "docs/archive-dossiers.md"
         ],
-        "footer": "Unknowns stay explicit. Observation and illustration stay separate.",
-        "essential_text": "A credited source carries its clock, viewpoint and uncertainty into the evidence route. A source clock alone does not register historical appearance, and an illustrative model is labeled separately.",
+        "subtitle": "An interactive museum of historical tornadoes.",
+        "footer": "Illustrations are labeled as illustrations.",
+        "essential_text": "The atlas holds 80,318 NOAA source records for US years 1950 through 2025 and seven storm accounts, with a path replay for El Reno. Its evidence dossiers link each photograph or video to its source, and an unknown camera position stays marked as unknown.",
         "page": "https://t92t1914.github.io/tornado-atlas/",
-        "composition": "evidence passport and clock boundary",
+        "composition": "record search, storm accounts and evidence dossiers",
         "renderer": "project-specific",
         "figure_class": "conceptual mechanism",
-        "alt": "A source record links to an observation passport with independent intake, assertion, time, spatial, availability and rights fields. Clock roles and procedural illustration remain separate from documentary evidence."
+        "data": {
+          "source": "README.md of tornado-atlas at 648b6bf, paragraphs on the atlas record count, the evidence dossiers and the seven accounts. docs/event-replay-packages.md and the README say Joplin has no reviewed replay, so the path replay is claimed for El Reno only.",
+          "steps": [
+            {
+              "title": "1 Search the records",
+              "big": "80,318",
+              "body": "NOAA source records for US years 1950 through 2025."
+            },
+            {
+              "title": "2 Follow a storm",
+              "big": "7 accounts",
+              "body": "El Reno, Joplin, Blackwell, Tuscaloosa and Birmingham, Newcastle and Moore, Udall, and Greensburg. El Reno also has a replay of its path."
+            },
+            {
+              "title": "3 Check sources",
+              "big": "Dossiers",
+              "body": "Each photograph or video links to its source, and an unknown camera position stays marked as unknown."
+            }
+          ]
+        },
+        "alt": "Three steps in the Tornado Atlas museum. Search 80,318 NOAA source records from 1950 through 2025. Follow one of seven storm accounts, with a path replay for El Reno. Check the evidence dossiers, where each photograph or video links to its source, and an unknown camera position stays marked as unknown."
       },
       {
         "id": "shipment",
@@ -1439,8 +1460,8 @@
     "atlas": {
       "wide": {
         "width": 1800,
-        "height": 1813,
-        "composition": "evidence passport and clock boundary",
+        "height": 1217,
+        "composition": "record search, storm accounts and evidence dossiers",
         "labels": [
           {
             "text": "Tornado Atlas",
@@ -1453,203 +1474,113 @@
             ]
           },
           {
-            "text": "EVIDENCE PASSPORT AND CLOCK BOUNDARY",
+            "text": "An interactive museum of historical tornadoes.",
             "size": 42,
             "bounds": [
               60.0,
               149.93925781250005,
-              1015.21875,
+              986.4375,
               216.00312499999995
             ]
           },
           {
-            "text": "A credited source record",
-            "size": 42,
-            "bounds": [
-              84.0,
-              298.00312499999995,
-              588.90625,
-              364.06699218749986
-            ]
-          },
-          {
-            "text": "Locator, creator and\ninspection coverage.",
-            "size": 42,
-            "bounds": [
-              84.0,
-              379.06699218749986,
-              498.375,
-              511.1947265624999
-            ]
-          },
-          {
-            "text": "Evidence passport",
-            "size": 48,
-            "bounds": [
-              878.0,
-              304.00312499999995,
-              1316.40625,
-              379.50468750000005
-            ]
-          },
-          {
-            "text": "Independent fields, not one verified\nbadge",
-            "size": 42,
-            "bounds": [
-              878.0,
-              384.00312499999995,
-              1583.59375,
-              516.130859375
-            ]
-          },
-          {
-            "text": "Intake",
-            "size": 42,
-            "bounds": [
-              878.0,
-              526.003125,
-              998.265625,
-              592.0669921875
-            ]
-          },
-          {
-            "text": "Assertion",
-            "size": 42,
-            "bounds": [
-              878.0,
-              603.003125,
-              1065.65625,
-              669.0669921875
-            ]
-          },
-          {
-            "text": "Time registration",
-            "size": 42,
-            "bounds": [
-              878.0,
-              680.003125,
-              1213.296875,
-              746.0669921875
-            ]
-          },
-          {
-            "text": "Spatial registration",
-            "size": 42,
-            "bounds": [
-              878.0,
-              757.003125,
-              1250.703125,
-              823.0669921875
-            ]
-          },
-          {
-            "text": "Availability",
-            "size": 42,
-            "bounds": [
-              878.0,
-              834.003125,
-              1090.78125,
-              900.0669921875
-            ]
-          },
-          {
-            "text": "Rights",
-            "size": 42,
-            "bounds": [
-              878.0,
-              911.003125,
-              1001.59375,
-              977.0669921875
-            ]
-          },
-          {
-            "text": "Clock roles",
+            "text": "1 Search the records",
             "size": 46,
             "bounds": [
-              60.0,
-              606.003125,
-              307.984375,
-              678.3587890624999
+              90.0,
+              301.00312499999995,
+              541.5,
+              373.3587890624999
             ]
           },
           {
-            "text": "Capture time\nPublication time\nPlayer relative time",
+            "text": "80,318",
+            "size": 66,
+            "bounds": [
+              90.0,
+              388.3587890624999,
+              310.546875,
+              492.17343749999986
+            ]
+          },
+          {
+            "text": "NOAA source records\nfor US years 1950\nthrough 2025.",
             "size": 42,
             "bounds": [
-              60.0,
-              686.003125,
-              437.0625,
-              884.1947265625
+              90.0,
+              502.17343749999986,
+              522.0625,
+              700.3650390624999
             ]
           },
           {
-            "text": "A clock alone does not register\na viewpoint.",
-            "size": 42,
-            "bounds": [
-              60.0,
-              1017.0669921875,
-              674.890625,
-              1149.1947265625
-            ]
-          },
-          {
-            "text": "Time and viewpoint may remain unknown.",
+            "text": "2 Follow a storm",
             "size": 46,
             "bounds": [
+              673.0,
+              301.00312499999995,
+              1035.8125,
+              373.3587890624999
+            ]
+          },
+          {
+            "text": "7 accounts",
+            "size": 66,
+            "bounds": [
+              673.0,
+              388.3587890624999,
+              1025.515625,
+              492.17343749999986
+            ]
+          },
+          {
+            "text": "El Reno, Joplin,\nBlackwell, Tuscaloosa\nand Birmingham,\nNewcastle and Moore,\nUdall, and\nGreensburg. El Reno\nalso has a replay of its\npath.",
+            "size": 42,
+            "bounds": [
+              673.0,
+              502.17343749999986,
+              1118.28125,
+              1030.6843749999998
+            ]
+          },
+          {
+            "text": "3 Check sources",
+            "size": 46,
+            "bounds": [
+              1256.0,
+              301.00312499999995,
+              1627.984375,
+              373.3587890624999
+            ]
+          },
+          {
+            "text": "Dossiers",
+            "size": 66,
+            "bounds": [
+              1256.0,
+              388.3587890624999,
+              1539.0,
+              492.17343749999986
+            ]
+          },
+          {
+            "text": "Each photograph or\nvideo links to its\nsource, and an\nunknown camera\nposition stays marked\nas unknown.",
+            "size": 42,
+            "bounds": [
+              1256.0,
+              502.17343749999986,
+              1692.3125,
+              898.556640625
+            ]
+          },
+          {
+            "text": "Illustrations are labeled as illustrations.",
+            "size": 42,
+            "bounds": [
               60.0,
-              1209.1947265625,
-              993.8125,
-              1281.5503906249999
-            ]
-          },
-          {
-            "text": "Documentary evidence",
-            "size": 42,
-            "bounds": [
-              84.0,
-              1348.5503906249999,
-              558.078125,
-              1414.6142578124998
-            ]
-          },
-          {
-            "text": "Inspect the dossier and unresolved\ncontext.",
-            "size": 42,
-            "bounds": [
-              84.0,
-              1429.6142578124998,
-              780.6875,
-              1561.7419921874998
-            ]
-          },
-          {
-            "text": "Procedural illustration",
-            "size": 42,
-            "bounds": [
-              964.0,
-              1348.5503906249999,
-              1412.296875,
-              1414.6142578124998
-            ]
-          },
-          {
-            "text": "Separate, explicitly labeled layer.",
-            "size": 42,
-            "bounds": [
-              964.0,
-              1429.6142578124998,
-              1615.21875,
-              1495.6781249999997
-            ]
-          },
-          {
-            "text": "Unknowns stay explicit. Observation and illustration stay separate.",
-            "size": 42,
-            "bounds": [
-              60.0,
-              1706.5503906249999,
-              1380.9375,
-              1772.6142578125
+              1110.6843749999998,
+              828.296875,
+              1176.7482421874997
             ]
           }
         ],
@@ -1657,26 +1588,20 @@
           [
             60,
             276.00312499999995,
-            650,
-            556.003125
+            573,
+            1060.6843749999998
           ],
           [
-            850,
+            643,
             276.00312499999995,
-            1740,
-            1026.003125
+            1156,
+            1060.6843749999998
           ],
           [
-            60,
-            1326.5503906249999,
-            860,
-            1656.5503906249999
-          ],
-          [
-            940,
-            1326.5503906249999,
-            1740,
-            1656.5503906249999
+            1226,
+            276.00312499999995,
+            1739,
+            1060.6843749999998
           ]
         ],
         "main_label_pixels": 40,
@@ -1685,8 +1610,8 @@
       },
       "narrow": {
         "width": 960,
-        "height": 2548,
-        "composition": "evidence passport and clock boundary",
+        "height": 2005,
+        "composition": "record search, storm accounts and evidence dossiers",
         "labels": [
           {
             "text": "Tornado Atlas",
@@ -1699,194 +1624,134 @@
             ]
           },
           {
-            "text": "EVIDENCE PASSPORT AND CLOCK\nBOUNDARY",
+            "text": "An interactive museum of historical\ntornadoes.",
             "size": 42,
             "bounds": [
               60.0,
               153.08515625000018,
-              766.015625,
+              761.1875,
               285.2128906250002
             ]
           },
           {
-            "text": "Source record -> observation",
-            "size": 48,
+            "text": "1 Search the records",
+            "size": 46,
             "bounds": [
-              60.0,
-              345.2128906250002,
-              732.21875,
-              420.7144531250003
+              90.0,
+              370.2128906250002,
+              541.5,
+              442.5685546875002
             ]
           },
           {
-            "text": "Evidence passport",
-            "size": 48,
+            "text": "80,318",
+            "size": 66,
             "bounds": [
-              88.0,
-              468.2128906250002,
-              526.40625,
-              543.7144531250003
+              90.0,
+              457.5685546875002,
+              310.546875,
+              561.3832031250001
             ]
           },
           {
-            "text": "Independent fields, not one verified\nbadge",
+            "text": "NOAA source records for US years\n1950 through 2025.",
             "size": 42,
             "bounds": [
-              88.0,
-              548.2128906250002,
-              793.59375,
-              680.3406250000003
+              90.0,
+              571.3832031250001,
+              781.421875,
+              703.5109375000002
             ]
           },
           {
-            "text": "Intake",
+            "text": "2 Follow a storm",
+            "size": 46,
+            "bounds": [
+              90.0,
+              828.5109375000002,
+              452.8125,
+              900.8666015625001
+            ]
+          },
+          {
+            "text": "7 accounts",
+            "size": 66,
+            "bounds": [
+              90.0,
+              915.8666015625001,
+              442.515625,
+              1019.6812500000001
+            ]
+          },
+          {
+            "text": "El Reno, Joplin, Blackwell, Tuscaloosa\nand Birmingham, Newcastle and\nMoore, Udall, and Greensburg. El Reno\nalso has a replay of its path.",
             "size": 42,
             "bounds": [
-              88.0,
-              690.2128906250002,
-              208.265625,
-              756.2767578125001
+              90.0,
+              1029.68125,
+              858.28125,
+              1293.9367187500002
             ]
           },
           {
-            "text": "Assertion",
+            "text": "3 Check sources",
+            "size": 46,
+            "bounds": [
+              90.0,
+              1418.9367187500002,
+              461.984375,
+              1491.2923828125001
+            ]
+          },
+          {
+            "text": "Dossiers",
+            "size": 66,
+            "bounds": [
+              90.0,
+              1506.2923828125001,
+              373.0,
+              1610.10703125
+            ]
+          },
+          {
+            "text": "Each photograph or video links to its\nsource, and an unknown camera\nposition stays marked as unknown.",
             "size": 42,
             "bounds": [
-              88.0,
-              767.2128906250002,
-              275.65625,
-              833.2767578125001
+              90.0,
+              1620.10703125,
+              815.78125,
+              1818.2986328125003
             ]
           },
           {
-            "text": "Time registration",
-            "size": 42,
-            "bounds": [
-              88.0,
-              844.2128906250002,
-              423.296875,
-              910.2767578125001
-            ]
-          },
-          {
-            "text": "Spatial registration",
-            "size": 42,
-            "bounds": [
-              88.0,
-              921.2128906250002,
-              460.703125,
-              987.2767578125001
-            ]
-          },
-          {
-            "text": "Availability",
-            "size": 42,
-            "bounds": [
-              88.0,
-              998.2128906250002,
-              300.78125,
-              1064.2767578125001
-            ]
-          },
-          {
-            "text": "Rights",
-            "size": 42,
-            "bounds": [
-              88.0,
-              1075.2128906250002,
-              211.59375,
-              1141.2767578125001
-            ]
-          },
-          {
-            "text": "Time and viewpoint may remain\nunknown.",
-            "size": 44,
-            "bounds": [
-              60.0,
-              1250.2128906250002,
-              735.625,
-              1388.632421875
-            ]
-          },
-          {
-            "text": "Capture / publication / player clocks have\ndifferent roles.",
+            "text": "Illustrations are labeled as illustrations.",
             "size": 42,
             "bounds": [
               60.0,
-              1433.632421875,
-              886.859375,
-              1565.7601562500001
-            ]
-          },
-          {
-            "text": "Documentary evidence",
-            "size": 48,
-            "bounds": [
-              84.0,
-              1637.7601562500001,
-              621.09375,
-              1713.26171875
-            ]
-          },
-          {
-            "text": "Inspect the source dossier and its\nlimits.",
-            "size": 44,
-            "bounds": [
-              84.0,
-              1728.26171875,
-              783.84375,
-              1866.68125
-            ]
-          },
-          {
-            "text": "Procedural illustration",
-            "size": 48,
-            "bounds": [
-              84.0,
-              2017.7601562500001,
-              594.078125,
-              2093.26171875
-            ]
-          },
-          {
-            "text": "Labeled separately. Not a source\nobservation.",
-            "size": 44,
-            "bounds": [
-              84.0,
-              2108.26171875,
-              769.546875,
-              2246.68125
-            ]
-          },
-          {
-            "text": "Unknowns stay explicit. Observation and\nillustration stay separate.",
-            "size": 42,
-            "bounds": [
-              60.0,
-              2375.7601562500004,
-              870.34375,
-              2507.887890625
+              1898.2986328125003,
+              828.296875,
+              1964.3625000000002
             ]
           }
         ],
         "shapes": [
           [
             60,
-            440.2128906250002,
+            345.2128906250002,
             900,
-            1190.2128906250002
+            733.5109375000002
           ],
           [
             60,
-            1615.7601562500001,
+            803.5109375000002,
             900,
-            1945.7601562500001
+            1323.9367187500002
           ],
           [
             60,
-            1995.7601562500001,
+            1393.9367187500002,
             900,
-            2325.7601562500004
+            1848.2986328125003
           ]
         ],
         "main_label_pixels": 48,
@@ -3467,10 +3332,10 @@
     "fonttools": "4.63.0"
   },
   "inputs_sha256_lf": {
-    "assets/profile-explainers-input.json": "af38e12d4c8377c548e3d20434a873c9274dc149ef5eba620db394ca70fcf28d",
+    "assets/profile-explainers-input.json": "d2c8143e71252916ae2ba890c20792b35825370990a6d01221ab6867e6dc9eb2",
     "assets/profile-figure-tokens.json": "771f4e631191c42775c6a458a56f996ac0a947b70feb523e1f7a0a62076fc047",
     "scripts/render_project_explainers.py": "fc251bb957f83a0a4ad778375734b824d28720b1569a7450c56dd6326e108b10",
-    "scripts/profile_mechanisms.py": "dcaa62da84a7829faa3b6a4ff06faec8029803fb5de586f35d3bd8d1b214b4c1",
+    "scripts/profile_mechanisms.py": "abc65b022b907abe1cdd1d6b26e26d8d1408339329a4c71d2e942bee7a5dce2a",
     "requirements-figures.txt": "3bc78c01a3305d85d889b7ae16b9022a5dc38e5fd705ab1aec26b7cd00988024"
   },
   "outputs_sha256": {
@@ -3490,10 +3355,10 @@
     "assets/explainers/solver-obscur-wide.svg": "05dbb6d16793cd19ad5897e86c93088a92c1f26cb2bc286bea697a155721951b",
     "assets/explainers/solver-obscur-narrow.png": "74995f455490f7a3242c4a8fb9f792519b1c76442f42b0818998b5096066a4d2",
     "assets/explainers/solver-obscur-narrow.svg": "e2840848023d58bc71f811cc40be99e1c770cbe6b9431c05b921e26f54035696",
-    "assets/explainers/atlas-obscur-wide.png": "f518fc9d5b2e6b99e6d52c7b923d146b532836f9787bd15157d22ecfa273f7a0",
-    "assets/explainers/atlas-obscur-wide.svg": "5fc91d2ade9333dfb7cf09884da621b4a809b0cd707d55151416cd746e33fdb1",
-    "assets/explainers/atlas-obscur-narrow.png": "1238cf1d77ce8d6e05d8435bab7e0f838e8139620cc2035b42ea8b6c7883a940",
-    "assets/explainers/atlas-obscur-narrow.svg": "529326404d251ee886965986fe997c7e3e83ab6785214e88ca7793e56b9eede0",
+    "assets/explainers/atlas-obscur-wide.png": "41075e63d1ea64e7fc382c6055a3619528492f160838ab2780856a6097a8dabc",
+    "assets/explainers/atlas-obscur-wide.svg": "cb6211632ed2ded12e31a2b340a01c02f287352825f7fef5bf0365953f29ff1d",
+    "assets/explainers/atlas-obscur-narrow.png": "1c681d0936eca5a2ebd04ccfd8051027ad9946a1e38d843db87b3518343d1242",
+    "assets/explainers/atlas-obscur-narrow.svg": "4bd77672c9ece11aa574ceb153cdce1410a3afee0a2abd29a4e25476d7aa5ba5",
     "assets/explainers/shipment-obscur-wide.png": "2a7a31219109078ebbee3867cb0c1820f0aeaefcd8c2de791093dad6bebf3aac",
     "assets/explainers/shipment-obscur-wide.svg": "8d04031d389de1e21c334cbefca24fa09e65ee171c4807d9f7461ecd7360c2fc",
     "assets/explainers/shipment-obscur-narrow.png": "6c24ba3e5a165226954be9275ea4728e36b93f765db4e7277a92407745808c4d",

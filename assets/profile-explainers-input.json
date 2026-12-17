@@ -270,19 +270,40 @@
       "id": "atlas",
       "title": "Tornado Atlas",
       "repository": "tornado-atlas",
-      "source_revision": "24baed6b9160932c654c4f99af1c39081494acf9",
+      "source_revision": "648b6bf70bdd25dc7f6a6c06a632aeffea7f775a",
       "source_paths": [
         "README.md",
-        "docs/archive-dossiers.md",
-        "docs/reconstruction-plan.md"
+        "docs/event-replay-packages.md",
+        "docs/archive-dossiers.md"
       ],
-      "footer": "Unknowns stay explicit. Observation and illustration stay separate.",
-      "essential_text": "A credited source carries its clock, viewpoint and uncertainty into the evidence route. A source clock alone does not register historical appearance, and an illustrative model is labeled separately.",
+      "subtitle": "An interactive museum of historical tornadoes.",
+      "footer": "Illustrations are labeled as illustrations.",
+      "essential_text": "The atlas holds 80,318 NOAA source records for US years 1950 through 2025 and seven storm accounts, with a path replay for El Reno. Its evidence dossiers link each photograph or video to its source, and an unknown camera position stays marked as unknown.",
       "page": "https://t92t1914.github.io/tornado-atlas/",
-      "composition": "evidence passport and clock boundary",
+      "composition": "record search, storm accounts and evidence dossiers",
       "renderer": "project-specific",
       "figure_class": "conceptual mechanism",
-      "alt": "A source record links to an observation passport with independent intake, assertion, time, spatial, availability and rights fields. Clock roles and procedural illustration remain separate from documentary evidence."
+      "data": {
+        "source": "README.md of tornado-atlas at 648b6bf, paragraphs on the atlas record count, the evidence dossiers and the seven accounts. docs/event-replay-packages.md and the README say Joplin has no reviewed replay, so the path replay is claimed for El Reno only.",
+        "steps": [
+          {
+            "title": "1 Search the records",
+            "big": "80,318",
+            "body": "NOAA source records for US years 1950 through 2025."
+          },
+          {
+            "title": "2 Follow a storm",
+            "big": "7 accounts",
+            "body": "El Reno, Joplin, Blackwell, Tuscaloosa and Birmingham, Newcastle and Moore, Udall, and Greensburg. El Reno also has a replay of its path."
+          },
+          {
+            "title": "3 Check sources",
+            "big": "Dossiers",
+            "body": "Each photograph or video links to its source, and an unknown camera position stays marked as unknown."
+          }
+        ]
+      },
+      "alt": "Three steps in the Tornado Atlas museum. Search 80,318 NOAA source records from 1950 through 2025. Follow one of seven storm accounts, with a path replay for El Reno. Check the evidence dossiers, where each photograph or video links to its source, and an unknown camera position stays marked as unknown."
     },
     {
       "id": "shipment",

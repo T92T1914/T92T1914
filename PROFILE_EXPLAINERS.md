@@ -11,7 +11,7 @@ Each project section also supplies ordinary text and full size/source links.
 | [Ragged](https://t92t1914.github.io/ragged-pool/) | Retained grouped vectors, weights, empty output and gradient return | Shapes and offsets, arithmetic, training/source routes and derivative limits |
 | [MCTS](https://t92t1914.github.io/mcts-combat-engine/) | Retained reward bars and separate visit counts | Saved decision selection, search work, parallel/repeatability readers and evaluation limits |
 | [Solver](https://t92t1914.github.io/exact-blackjack-solver/) | Retained paired compositions and negative expected returns | Rules, installed examples and separate exact/approximate split studies |
-| [Atlas](https://t92t1914.github.io/tornado-atlas/) | An observation passport and distinct clock roles | Dossiers, source contracts, documentary limits and replay, with illustration labeled separately |
+| [Atlas](https://t92t1914.github.io/tornado-atlas/) | Three steps a visitor takes: the record search, the storm accounts and the evidence dossiers | Dossiers, source contracts, documentary limits and replay, with illustration labeled separately |
 | [Shipment](https://t92t1914.github.io/shipment-exception-workspace/) | Atomic commit, lost response and authorized same intent retry | The complete versioned scenario, genuine installed capture, authorization and historical receipt limits |
 | [Freight](https://t92t1914.github.io/freight-forecast/) | Retained held out curves and error comparison | Synthetic/BTS evaluations, intervals, chronology and the separate simpler baseline win |
 | [Adaptive](https://t92t1914.github.io/adaptive-timing-engine/) | Requests, physical work and current answer adoption | Saved trace exploration, revised input contracts and installed consumer routes |
@@ -26,8 +26,7 @@ attached. Rendering this collection again performs no underlying project executi
 
 The six other compositions use [project specific drawers](scripts/profile_mechanisms.py)
 and the pinned [profile palette](assets/profile-figure-tokens.json). Lifecycle
-spacing shows order, not elapsed time. Atlas labels independent fields without
-grading a historical source. Theme mapping names do not regenerate retained
+spacing shows order, not elapsed time. Theme mapping names do not regenerate retained
 packages or equate browser preview with native installation.
 
 The six drawn compositions use the monochrome Obscur palette, which is black with
