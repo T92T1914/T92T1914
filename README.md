@@ -316,6 +316,13 @@ El Reno, Joplin, Blackwell, Tuscaloosa and Birmingham, Newcastle and Moore,
 Udall, and Greensburg. Maps, photographs and evidence dossiers connect
 observations to their sources.
 
+In the two short periods where a visible funnel width is reported, the El Reno
+replay draws an estimated funnel surface in place of its illustration. It comes
+from a vortex that Bluestein and colleagues (2018) fitted to radar data, and it
+is labeled an estimate, not a picture of what the funnel looked like. The
+[design note](https://github.com/T92T1914/tornado-atlas/blob/648b6bf/docs/el-reno-funnel-estimate.md)
+gives each assumption.
+
 Reported times, camera observations and illustrative models remain separate.
 The local research desk exports reviewed publication candidates without private
 notes. The museum is usable now. Registered changing appearance and calibrated
