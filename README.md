@@ -89,7 +89,7 @@ It was made from that page's tables of medians and adds no new timing.
 
 This small PyTorch component combines each group of items, whatever its length, into one vector using softmax weights.
 Ordinary PyTorch composition already expresses the operation, and the project claims no new algorithm and no general performance advantage.
-[Project README](https://github.com/T92T1914/ragged-pool/blob/4637c19e074d16073e35b100690d3582fa8c43df/README.md)
+[Project README](https://github.com/T92T1914/ragged-pool/blob/c62b76b26d8b448351ef91c9a0da29308fa7e0ad/README.md)
 
 C++ handles the CPU
 forward and backward operations, and Python connects them to training. The package
@@ -114,6 +114,15 @@ shape `torch.compile` route uses `aot_eager` to capture forward and backward
 graphs and check matched training updates. Those graphs run with eager PyTorch,
 without optimized code generation or a speed claim. The compiled consumer has no
 new sanitizer result.
+
+The companion's forward kernel, admission check and backward kernel now run in
+parallel by default, in place of the earlier versions, which stay
+selectable. The [complete call note](https://github.com/T92T1914/ragged-pool/blob/c62b76b26d8b448351ef91c9a0da29308fa7e0ad/cuda/COMPLETE_CALL.md)
+records its predictions, committed before that card was timed. The study held 66
+of its 73 predictions, and in its forward plus backward step the eager PyTorch
+composition still finished first on one of the fourteen shapes, Skewed full
+batch. No Compute Sanitizer run covers the admission check or the backward kernel
+yet, and the project makes no general speed claim.
 
 Separate bounded CUDA routes now cover padded inputs, dynamic training, trusted
 inference export and selected second derivatives. Later native derivative
