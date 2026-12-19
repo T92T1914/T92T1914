@@ -16,7 +16,6 @@ Each project section also supplies ordinary text and full size/source links.
 | [Freight](https://t92t1914.github.io/freight-forecast/) | Retained held out curves and error comparison | Synthetic/BTS evaluations, intervals, chronology and the separate simpler baseline win |
 | [Adaptive](https://t92t1914.github.io/adaptive-timing-engine/) | Requests, physical work and current answer adoption | Saved trace exploration, revised input contracts and installed consumer routes |
 | [Themes](https://t92t1914.github.io/clair-obscur-themes/) | The Clair and Obscur palettes as swatches, and the hosts that have packages or previews | Specimen, independent package selection, artwork, restoration guidance and host limits |
-| [Calendar](https://t92t1914.github.io/calendar-tracker-ai/) | An event represented as JSON and CSV | Complete file examples, validation, atomic replacement, export escaping and local setup |
 
 The [input model](assets/profile-explainers-input.json) identifies the source
 revision, paths and figure class. Four retained families are copied byte for byte
@@ -62,5 +61,5 @@ study remains collapsed. Ragged's first order illustration is narrower than the
 library's qualified derivative routes. MCTS reward is shaped reward, not win
 probability. Solver's exact hit/stand example remains separate from its original
 approximate split path. Freight's synthetic data remains separate from BTS.
-Shipment's static page does not host its application. Calendar is a local
-text menu coursework program without an online calendar or AI service.
+Shipment's static page does not host its application. The committed files still
+include the Calendar figure, which the profile README no longer shows.
