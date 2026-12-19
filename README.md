@@ -261,8 +261,11 @@ hit and double values, not splits, and is tested against the Python route within
 `1e-12`. In one saved run on one desktop, Python took 28 to 66 times as long as
 the core on six cold requests. On the same requests repeated, the core took longer
 on all six, by less than 5 percent on the dealer and about 7 times as long on the
-hands, where only the core's route checks its arguments.
-[Compiled core and its timings](https://github.com/T92T1914/exact-blackjack-solver/blob/9a3b5ee47efffaf20297444fcca519b3c522ed8f/docs/compiled-core.md)
+hands, where only the core's route checks its arguments. In later runs where
+neither route checked during the timing, Python took 3.3 to 3.4 times as long as
+the core's own function on the repeated hands, while on the repeated dealer
+requests that function took 1.5 to 1.6 times as long as Python's.
+[Compiled core and its timings](https://github.com/T92T1914/exact-blackjack-solver/blob/f9ddc653be15124f27b39f8f2c8e9d4460d24409/docs/compiled-core.md)
 
 [Explore the models](https://t92t1914.github.io/exact-blackjack-solver/#model-route) ·
 [Calculate and replay the H17 request](https://github.com/T92T1914/exact-blackjack-solver/blob/7cd97b5d686089a429b7c31dd610b3f7a034ede5/README.md#a-complete-h17-ace-calculation) ·
@@ -315,6 +318,13 @@ Atlas combines a searchable NOAA record collection with seven historical account
 El Reno, Joplin, Blackwell, Tuscaloosa and Birmingham, Newcastle and Moore,
 Udall, and Greensburg. Maps, photographs and evidence dossiers connect
 observations to their sources.
+
+In the two short periods where a visible funnel width is reported, the El Reno
+replay draws an estimated funnel surface in place of its illustration. It comes
+from a vortex that Bluestein and colleagues (2018) fitted to radar data, and it
+is labeled an estimate, not a picture of what the funnel looked like. The
+[design note](https://github.com/T92T1914/tornado-atlas/blob/648b6bf/docs/el-reno-funnel-estimate.md)
+gives each assumption.
 
 Reported times, camera observations and illustrative models remain separate.
 The local research desk exports reviewed publication candidates without private
