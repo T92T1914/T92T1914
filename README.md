@@ -418,7 +418,7 @@ use synthetic records. There is no carrier integration or production deployment.
 
 <picture>
   <source media="(max-width: 680px)" srcset="assets/explainers/shipment-obscur-narrow.png">
-  <img src="assets/explainers/shipment-obscur-wide.png" alt="Operator and server sequence: an expected version 2 Casey assignment commits record v3, one history event and a response receipt atomically. The reply is lost after commit. An authorized same key and body retry returns the historical response without another event." width="900">
+  <img src="assets/explainers/shipment-obscur-wide.png" alt="Operator and server sequence. The operator assigns an exception to Casey if the record is still at version 2. The server saves the new record, one history event and a copy of the reply in one commit. The reply is lost. The operator retries the identical request, and the server, finding the sender still authorized, returns the saved reply without a second history event." width="900">
 </picture>
 
 Casey assignment commits version 3, its history event and saved response together.
@@ -523,7 +523,7 @@ human behavior.
 
 <picture>
   <source media="(max-width: 680px)" srcset="assets/explainers/adaptive-obscur-narrow.png">
-  <img src="assets/explainers/adaptive-obscur-wide.png" alt="Retained worker example separates incoming requests, physical computation and answer adoption. Payload 0 returns stale. Latest payload 100 is computed and adopted at revision 101. There are two computations and 99 waiting replacements." width="900">
+  <img src="assets/explainers/adaptive-obscur-wide.png" alt="Worked example in three rows: new requests, the calculation and the answer in use. Request 0 finishes too late and is rejected. The newest request, 100, is calculated and becomes the current answer at revision 101. Two calculations ran and 99 waiting requests were replaced." width="900">
 </picture>
 
 A newer request can replace waiting work without claiming that an older running
