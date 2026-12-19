@@ -318,7 +318,7 @@
           "docs/operator-walkthrough.md",
           "docs/DESIGN.md"
         ],
-        "subtitle": "A local demo for assigning and resolving synthetic shipment exceptions.",
+        "subtitle": "A small React and Python application for assigning and resolving synthetic shipment exceptions.",
         "footer": "Resolving the exception later makes it version 4.",
         "essential_text": "After version 2, Casey assignment commits version 3 with its history event and saved response. A still-authorized retry of the original key and body recovers that response without another event. A later resolution reaches version 4. Current server authorization remains authoritative.",
         "page": "https://t92t1914.github.io/shipment-exception-workspace/",
@@ -1822,7 +1822,7 @@
     "shipment": {
       "wide": {
         "width": 1800,
-        "height": 1393,
+        "height": 1459,
         "composition": "atomic transaction and lost reply sequence",
         "labels": [
           {
@@ -1836,13 +1836,13 @@
             ]
           },
           {
-            "text": "A local demo for assigning and resolving synthetic shipment exceptions.",
+            "text": "A small React and Python application for assigning and resolving synthetic shipment\nexceptions.",
             "size": 42,
             "bounds": [
               60.0,
               149.93925781250005,
-              1496.796875,
-              216.00312499999995
+              1738.078125,
+              282.0669921875001
             ]
           },
           {
@@ -1850,9 +1850,9 @@
             "size": 46,
             "bounds": [
               60.0,
-              276.00312499999995,
+              342.0669921875001,
               256.125,
-              348.3587890624999
+              414.42265625000005
             ]
           },
           {
@@ -1860,9 +1860,9 @@
             "size": 46,
             "bounds": [
               1380.0,
-              276.00312499999995,
+              342.0669921875001,
               1526.859375,
-              348.3587890624999
+              414.42265625000005
             ]
           },
           {
@@ -1870,9 +1870,9 @@
             "size": 44,
             "bounds": [
               410.0,
-              366.00312499999995,
+              432.0669921875001,
               1334.453125,
-              435.212890625
+              501.27675781250014
             ]
           },
           {
@@ -1880,9 +1880,9 @@
             "size": 42,
             "bounds": [
               550.0,
-              546.003125,
+              612.0669921875001,
               1100.671875,
-              612.0669921875
+              678.1308593750001
             ]
           },
           {
@@ -1890,9 +1890,9 @@
             "size": 42,
             "bounds": [
               550.0,
-              611.003125,
+              677.0669921875001,
               1315.328125,
-              743.130859375
+              809.1947265625001
             ]
           },
           {
@@ -1900,9 +1900,9 @@
             "size": 44,
             "bounds": [
               460.0,
-              831.003125,
+              897.0669921875001,
               951.71875,
-              900.212890625
+              966.2767578125001
             ]
           },
           {
@@ -1910,9 +1910,9 @@
             "size": 44,
             "bounds": [
               420.0,
-              926.003125,
+              992.0669921875001,
               966.734375,
-              995.212890625
+              1061.2767578125001
             ]
           },
           {
@@ -1920,9 +1920,9 @@
             "size": 42,
             "bounds": [
               300.0,
-              1041.003125,
+              1107.0669921875,
               1324.640625,
-              1173.130859375
+              1239.1947265625001
             ]
           },
           {
@@ -1930,24 +1930,24 @@
             "size": 42,
             "bounds": [
               60.0,
-              1286.003125,
+              1352.0669921875,
               1016.140625,
-              1352.0669921875
+              1418.130859375
             ]
           }
         ],
         "shapes": [
           [
             230,
-            366.00312499999995,
+            432.0669921875001,
             1500,
-            1236.003125
+            1302.0669921875
           ],
           [
             520,
-            521.003125,
+            587.0669921875001,
             1450,
-            751.003125
+            817.0669921875001
           ]
         ],
         "main_label_pixels": 40,
@@ -1956,7 +1956,7 @@
       },
       "narrow": {
         "width": 960,
-        "height": 2021,
+        "height": 2087,
         "composition": "atomic transaction and lost reply sequence",
         "labels": [
           {
@@ -1970,13 +1970,13 @@
             ]
           },
           {
-            "text": "A local demo for assigning and resolving\nsynthetic shipment exceptions.",
+            "text": "A small React and Python application for\nassigning and resolving synthetic\nshipment exceptions.",
             "size": 42,
             "bounds": [
               60.0,
               241.1703124999999,
-              868.671875,
-              373.29804687499995
+              866.578125,
+              439.36191406249986
             ]
           },
           {
@@ -1984,9 +1984,9 @@
             "size": 44,
             "bounds": [
               60.0,
-              433.29804687499995,
+              499.36191406249986,
               248.171875,
-              502.5078125
+              568.5716796874999
             ]
           },
           {
@@ -1994,9 +1994,9 @@
             "size": 44,
             "bounds": [
               625.0,
-              433.29804687499995,
+              499.36191406249986,
               765.875,
-              502.5078125
+              568.5716796874999
             ]
           },
           {
@@ -2004,9 +2004,9 @@
             "size": 46,
             "bounds": [
               160.0,
-              523.298046875,
+              589.3619140624999,
               644.640625,
-              668.0093749999999
+              734.0732421874998
             ]
           },
           {
@@ -2014,9 +2014,9 @@
             "size": 42,
             "bounds": [
               190.0,
-              753.298046875,
+              819.3619140624999,
               740.671875,
-              819.3619140624999
+              885.4257812499998
             ]
           },
           {
@@ -2024,9 +2024,9 @@
             "size": 44,
             "bounds": [
               190.0,
-              818.298046875,
+              884.3619140624999,
               734.875,
-              1025.9273437499999
+              1091.9912109374998
             ]
           },
           {
@@ -2034,9 +2034,9 @@
             "size": 42,
             "bounds": [
               235.0,
-              1148.298046875,
+              1214.3619140624999,
               703.828125,
-              1214.3619140625
+              1280.42578125
             ]
           },
           {
@@ -2044,9 +2044,9 @@
             "size": 46,
             "bounds": [
               160.0,
-              1258.298046875,
+              1324.3619140624999,
               616.6875,
-              1403.009375
+              1469.0732421875
             ]
           },
           {
@@ -2054,9 +2054,9 @@
             "size": 42,
             "bounds": [
               160.0,
-              1448.298046875,
+              1514.3619140624999,
               642.796875,
-              1580.42578125
+              1646.4896484375
             ]
           },
           {
@@ -2064,9 +2064,9 @@
             "size": 46,
             "bounds": [
               140.0,
-              1653.298046875,
+              1719.3619140624999,
               680.546875,
-              1798.009375
+              1864.0732421875
             ]
           },
           {
@@ -2074,18 +2074,18 @@
             "size": 42,
             "bounds": [
               60.0,
-              1848.009375,
+              1914.0732421875,
               809.375,
-              1980.1371093750001
+              2046.2009765625
             ]
           }
         ],
         "shapes": [
           [
             160,
-            728.298046875,
+            794.3619140624999,
             810,
-            1073.298046875
+            1139.3619140624999
           ]
         ],
         "main_label_pixels": 48,
@@ -3762,7 +3762,7 @@
     "fonttools": "4.63.0"
   },
   "inputs_sha256_lf": {
-    "assets/profile-explainers-input.json": "82a09a442bcf7b3dbd1c083daca1cd60dbfb36ee0c656607d15b77febd8cbc46",
+    "assets/profile-explainers-input.json": "34d8f24d57cb25cdbce85a02a49e95966092289c7e3c2a0539158002c8a061e1",
     "assets/profile-figure-tokens.json": "771f4e631191c42775c6a458a56f996ac0a947b70feb523e1f7a0a62076fc047",
     "scripts/render_project_explainers.py": "fc251bb957f83a0a4ad778375734b824d28720b1569a7450c56dd6326e108b10",
     "scripts/profile_mechanisms.py": "9f77009ac5f8477da145676bd9e64ef35c599a256f62258ad5a8da374e0840f0",
@@ -3789,10 +3789,10 @@
     "assets/explainers/atlas-obscur-wide.svg": "cb6211632ed2ded12e31a2b340a01c02f287352825f7fef5bf0365953f29ff1d",
     "assets/explainers/atlas-obscur-narrow.png": "1c681d0936eca5a2ebd04ccfd8051027ad9946a1e38d843db87b3518343d1242",
     "assets/explainers/atlas-obscur-narrow.svg": "4bd77672c9ece11aa574ceb153cdce1410a3afee0a2abd29a4e25476d7aa5ba5",
-    "assets/explainers/shipment-obscur-wide.png": "1383a8c4f1a274d3f1fdeaff9f4f1b554f972a6423832af63335284d51806d7f",
-    "assets/explainers/shipment-obscur-wide.svg": "0e913f22aea115a5c9b328c2c8f7138368abe447a490ae5883fb7c5aa532fda6",
-    "assets/explainers/shipment-obscur-narrow.png": "cc7ab7f6a690d627452f7bbe22cbc2b7117ee26704f9692f5a274f49c7180575",
-    "assets/explainers/shipment-obscur-narrow.svg": "bfcbce745db38d70404a2663000b794731907d806feaa8d2e2e38f0b8ef71169",
+    "assets/explainers/shipment-obscur-wide.png": "4aa3a7748a0fbf2398fa6c853328480b8a5898834bf2c65d59e4630586bc33b7",
+    "assets/explainers/shipment-obscur-wide.svg": "9104ceb74c2f20756f7b9e282c7d3014f5ec83f7fd888168e197243c2bee8091",
+    "assets/explainers/shipment-obscur-narrow.png": "7944c2686590ba53b7cf5fb3cba1cf0c4962adc6cf6356e4bdf8acca7f4d07e2",
+    "assets/explainers/shipment-obscur-narrow.svg": "d732fa316271c7c67f3713e09ab8ee36e26220ac7c145d82dedfbecd6a6059e8",
     "assets/explainers/freight-obscur-wide.png": "9bb19c8ac5b3517dc7bb7d48ebc6959482d057bb6ccec2a5d0d8e43c473238be",
     "assets/explainers/freight-obscur-wide.svg": "fcbfb285d54e452e7d41b8d4c10a39374dd97f9f9f1071fe8bf0a1af83f4c4f5",
     "assets/explainers/freight-obscur-narrow.png": "549814372e328363ab6e539cb2972e266d1aea75a35f9e41482f9c7d91489a27",

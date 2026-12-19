@@ -315,7 +315,7 @@
         "docs/operator-walkthrough.md",
         "docs/DESIGN.md"
       ],
-      "subtitle": "A local demo for assigning and resolving synthetic shipment exceptions.",
+      "subtitle": "A small React and Python application for assigning and resolving synthetic shipment exceptions.",
       "footer": "Resolving the exception later makes it version 4.",
       "essential_text": "After version 2, Casey assignment commits version 3 with its history event and saved response. A still-authorized retry of the original key and body recovers that response without another event. A later resolution reaches version 4. Current server authorization remains authoritative.",
       "page": "https://t92t1914.github.io/shipment-exception-workspace/",
