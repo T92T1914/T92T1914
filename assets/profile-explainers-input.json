@@ -315,13 +315,14 @@
         "docs/operator-walkthrough.md",
         "docs/DESIGN.md"
       ],
-      "footer": "A lost reply follows the commit. Later resolution reaches v4.",
+      "subtitle": "A small React and Python application for assigning and resolving synthetic shipment exceptions.",
+      "footer": "Resolving the exception later makes it version 4.",
       "essential_text": "After version 2, Casey assignment commits version 3 with its history event and saved response. A still-authorized retry of the original key and body recovers that response without another event. A later resolution reaches version 4. Current server authorization remains authoritative.",
       "page": "https://t92t1914.github.io/shipment-exception-workspace/",
       "composition": "atomic transaction and lost reply sequence",
       "renderer": "project-specific",
       "figure_class": "conceptual mechanism",
-      "alt": "Operator and server sequence: an expected-version-2 Casey assignment commits record v3, one history event and a response receipt atomically. The reply is lost after commit; an authorized same-key/body retry returns the historical response without another event."
+      "alt": "Operator and server sequence. The operator assigns an exception to Casey if the record is still at version 2. The server saves the new record, one history event and a copy of the reply in one commit. The reply is lost. The operator retries the identical request, and the server, finding the sender still authorized, returns the saved reply without a second history event."
     },
     {
       "id": "freight",
@@ -376,13 +377,14 @@
         "docs/visual-example-data.json",
         "docs/revision-file.md"
       ],
-      "footer": "Physical completion and adoption of the current answer are separate.",
+      "subtitle": "Records an older calculation finishing after its input changed, and keeps it from replacing the current answer.",
+      "footer": "The older calculation is not stopped. Its result is only refused.",
       "essential_text": "A newer request can replace waiting work without claiming that an older running calculation has stopped. The retained worker example computes payloads 0 and 100 and rejects the obsolete result, retaining payload 100 at revision 101.",
       "page": "https://t92t1914.github.io/adaptive-timing-engine/",
       "composition": "revision lanes and adoption gate",
       "renderer": "project-specific",
       "figure_class": "conceptual mechanism",
-      "alt": "Retained worker example separates incoming requests, physical computation and answer adoption. Payload 0 returns stale; latest payload 100 is computed and adopted at revision 101. There are two computations and 99 waiting replacements."
+      "alt": "Worked example in three rows: new requests, the calculation and the answer in use. Request 0 finishes too late and is rejected. The newest request, 100, is calculated and becomes the current answer at revision 101. Two calculations ran and 99 waiting requests were replaced."
     },
     {
       "id": "themes",

@@ -318,13 +318,14 @@
           "docs/operator-walkthrough.md",
           "docs/DESIGN.md"
         ],
-        "footer": "A lost reply follows the commit. Later resolution reaches v4.",
+        "subtitle": "A small React and Python application for assigning and resolving synthetic shipment exceptions.",
+        "footer": "Resolving the exception later makes it version 4.",
         "essential_text": "After version 2, Casey assignment commits version 3 with its history event and saved response. A still-authorized retry of the original key and body recovers that response without another event. A later resolution reaches version 4. Current server authorization remains authoritative.",
         "page": "https://t92t1914.github.io/shipment-exception-workspace/",
         "composition": "atomic transaction and lost reply sequence",
         "renderer": "project-specific",
         "figure_class": "conceptual mechanism",
-        "alt": "Operator and server sequence: an expected-version-2 Casey assignment commits record v3, one history event and a response receipt atomically. The reply is lost after commit; an authorized same-key/body retry returns the historical response without another event."
+        "alt": "Operator and server sequence. The operator assigns an exception to Casey if the record is still at version 2. The server saves the new record, one history event and a copy of the reply in one commit. The reply is lost. The operator retries the identical request, and the server, finding the sender still authorized, returns the saved reply without a second history event."
       },
       {
         "id": "freight",
@@ -379,13 +380,14 @@
           "docs/visual-example-data.json",
           "docs/revision-file.md"
         ],
-        "footer": "Physical completion and adoption of the current answer are separate.",
+        "subtitle": "Records an older calculation finishing after its input changed, and keeps it from replacing the current answer.",
+        "footer": "The older calculation is not stopped. Its result is only refused.",
         "essential_text": "A newer request can replace waiting work without claiming that an older running calculation has stopped. The retained worker example computes payloads 0 and 100 and rejects the obsolete result, retaining payload 100 at revision 101.",
         "page": "https://t92t1914.github.io/adaptive-timing-engine/",
         "composition": "revision lanes and adoption gate",
         "renderer": "project-specific",
         "figure_class": "conceptual mechanism",
-        "alt": "Retained worker example separates incoming requests, physical computation and answer adoption. Payload 0 returns stale; latest payload 100 is computed and adopted at revision 101. There are two computations and 99 waiting replacements."
+        "alt": "Worked example in three rows: new requests, the calculation and the answer in use. Request 0 finishes too late and is rejected. The newest request, 100, is calculated and becomes the current answer at revision 101. Two calculations ran and 99 waiting requests were replaced."
       },
       {
         "id": "themes",
@@ -1820,7 +1822,7 @@
     "shipment": {
       "wide": {
         "width": 1800,
-        "height": 1439,
+        "height": 1459,
         "composition": "atomic transaction and lost reply sequence",
         "labels": [
           {
@@ -1834,13 +1836,13 @@
             ]
           },
           {
-            "text": "ATOMIC TRANSACTION AND LOST REPLY SEQUENCE",
+            "text": "A small React and Python application for assigning and resolving synthetic shipment\nexceptions.",
             "size": 42,
             "bounds": [
               60.0,
               149.93925781250005,
-              1152.5625,
-              216.00312499999995
+              1738.078125,
+              282.0669921875001
             ]
           },
           {
@@ -1848,49 +1850,49 @@
             "size": 46,
             "bounds": [
               60.0,
-              276.00312499999995,
+              342.0669921875001,
               256.125,
-              348.3587890624999
+              414.42265625000005
             ]
           },
           {
-            "text": "Server transaction",
+            "text": "Server",
             "size": 46,
             "bounds": [
-              1300.0,
-              276.00312499999995,
-              1708.4375,
-              348.3587890624999
+              1380.0,
+              342.0669921875001,
+              1526.859375,
+              414.42265625000005
             ]
           },
           {
-            "text": "Assign Casey. Expect version 2.",
+            "text": "Assign to Casey, if the record is at version 2.",
             "size": 44,
             "bounds": [
               410.0,
-              366.00312499999995,
-              1074.34375,
-              435.212890625
+              432.0669921875001,
+              1334.453125,
+              501.27675781250014
             ]
           },
           {
-            "text": "ONE ATOMIC COMMIT",
+            "text": "One commit saves all three",
             "size": 42,
             "bounds": [
-              820.0,
-              546.003125,
-              1280.015625,
-              612.0669921875
+              550.0,
+              612.0669921875001,
+              1100.671875,
+              678.1308593750001
             ]
           },
           {
-            "text": "Record v3 + history event + saved receipt",
+            "text": "The record, now version 3, one history\nevent and a saved copy of the reply",
             "size": 42,
             "bounds": [
-              820.0,
-              611.003125,
-              1652.1875,
-              677.0669921875
+              550.0,
+              677.0669921875001,
+              1315.328125,
+              809.1947265625001
             ]
           },
           {
@@ -1898,58 +1900,54 @@
             "size": 44,
             "bounds": [
               460.0,
-              831.003125,
+              897.0669921875001,
               951.71875,
-              900.212890625
+              966.2767578125001
             ]
           },
           {
-            "text": "Retry: original key + body",
+            "text": "Retry the identical request",
             "size": 44,
             "bounds": [
               420.0,
-              926.003125,
-              952.84375,
-              995.212890625
+              992.0669921875001,
+              966.734375,
+              1061.2767578125001
             ]
           },
           {
-            "text": "Authorized receipt replay. No new event.",
+            "text": "The server checks the sender is still authorized and\nreturns the saved reply. No second history event.",
             "size": 42,
             "bounds": [
-              600.0,
-              1061.003125,
-              1407.546875,
-              1127.0669921875
+              300.0,
+              1107.0669921875,
+              1324.640625,
+              1239.1947265625001
             ]
           },
           {
-            "text": "Historical v3 response is separate from the later current v4 state.",
-            "size": 42,
-            "bounds": [
-              60.0,
-              1216.003125,
-              1354.34375,
-              1282.0669921875
-            ]
-          },
-          {
-            "text": "A lost reply follows the commit. Later resolution reaches v4.",
+            "text": "Resolving the exception later makes it version 4.",
             "size": 42,
             "bounds": [
               60.0,
-              1332.0669921875,
-              1246.671875,
-              1398.130859375
+              1352.0669921875,
+              1016.140625,
+              1418.130859375
             ]
           }
         ],
         "shapes": [
           [
-            790,
-            521.003125,
-            1720,
-            751.003125
+            230,
+            432.0669921875001,
+            1500,
+            1302.0669921875
+          ],
+          [
+            520,
+            587.0669921875001,
+            1450,
+            817.0669921875001
           ]
         ],
         "main_label_pixels": 40,
@@ -1958,7 +1956,7 @@
       },
       "narrow": {
         "width": 960,
-        "height": 2147,
+        "height": 2087,
         "composition": "atomic transaction and lost reply sequence",
         "labels": [
           {
@@ -1972,13 +1970,13 @@
             ]
           },
           {
-            "text": "ATOMIC TRANSACTION AND LOST\nREPLY SEQUENCE",
+            "text": "A small React and Python application for\nassigning and resolving synthetic\nshipment exceptions.",
             "size": 42,
             "bounds": [
               60.0,
               241.1703124999999,
-              772.453125,
-              373.29804687499995
+              866.578125,
+              439.36191406249986
             ]
           },
           {
@@ -1986,9 +1984,9 @@
             "size": 44,
             "bounds": [
               60.0,
-              433.29804687499995,
+              499.36191406249986,
               248.171875,
-              502.5078125
+              568.5716796874999
             ]
           },
           {
@@ -1996,39 +1994,39 @@
             "size": 44,
             "bounds": [
               625.0,
-              433.29804687499995,
+              499.36191406249986,
               765.875,
-              502.5078125
+              568.5716796874999
             ]
           },
           {
-            "text": "Casey assignment\nExpected version 2",
+            "text": "Assign to Casey, if the\nrecord is at version 2",
             "size": 46,
             "bounds": [
               160.0,
-              523.298046875,
-              576.65625,
-              668.0093749999999
+              589.3619140624999,
+              644.640625,
+              734.0732421874998
             ]
           },
           {
-            "text": "ONE ATOMIC COMMIT",
+            "text": "One commit saves all three",
             "size": 42,
             "bounds": [
               190.0,
-              753.298046875,
-              650.015625,
-              819.3619140624999
+              819.3619140624999,
+              740.671875,
+              885.4257812499998
             ]
           },
           {
-            "text": "Record -> version 3\nOne history event\nSaved response receipt",
+            "text": "The record, now version 3\nOne history event\nA saved copy of the reply",
             "size": 44,
             "bounds": [
               190.0,
-              818.298046875,
-              682.03125,
-              1025.9273437499999
+              884.3619140624999,
+              734.875,
+              1091.9912109374998
             ]
           },
           {
@@ -2036,68 +2034,58 @@
             "size": 42,
             "bounds": [
               235.0,
-              1148.298046875,
+              1214.3619140624999,
               703.828125,
-              1214.3619140625
+              1280.42578125
             ]
           },
           {
-            "text": "Explicit retry\nSame key + body",
+            "text": "Retry\nThe identical request",
             "size": 46,
             "bounds": [
               160.0,
-              1258.298046875,
-              538.296875,
-              1403.009375
+              1324.3619140624999,
+              616.6875,
+              1469.0732421875
             ]
           },
           {
-            "text": "Current authorization\nMatching retained receipt",
+            "text": "The server checks the\nsender is still authorized",
             "size": 42,
             "bounds": [
               160.0,
-              1448.298046875,
-              669.390625,
-              1580.42578125
+              1514.3619140624999,
+              642.796875,
+              1646.4896484375
             ]
           },
           {
-            "text": "Return historical response\nRetry adds zero events",
+            "text": "Return the saved reply\nNo second history event",
             "size": 46,
             "bounds": [
               140.0,
-              1653.298046875,
-              721.15625,
-              1798.009375
+              1719.3619140624999,
+              680.546875,
+              1864.0732421875
             ]
           },
           {
-            "text": "Later resolution: version 4, four events.",
+            "text": "Resolving the exception later makes it\nversion 4.",
             "size": 42,
             "bounds": [
               60.0,
-              1858.009375,
-              835.390625,
-              1924.0732421875
-            ]
-          },
-          {
-            "text": "A lost reply follows the commit. Later\nresolution reaches v4.",
-            "size": 42,
-            "bounds": [
-              60.0,
-              1974.0732421875,
-              795.09375,
-              2106.2009765625
+              1914.0732421875,
+              809.375,
+              2046.2009765625
             ]
           }
         ],
         "shapes": [
           [
             160,
-            728.298046875,
+            794.3619140624999,
             810,
-            1073.298046875
+            1139.3619140624999
           ]
         ],
         "main_label_pixels": 48,
@@ -2152,7 +2140,7 @@
     "adaptive": {
       "wide": {
         "width": 1800,
-        "height": 1344,
+        "height": 1410,
         "composition": "revision lanes and adoption gate",
         "labels": [
           {
@@ -2166,176 +2154,176 @@
             ]
           },
           {
-            "text": "REVISION LANES AND ADOPTION GATE",
+            "text": "Records an older calculation finishing after its input changed, and keeps it from\nreplacing the current answer.",
             "size": 42,
             "bounds": [
               60.0,
               149.93925781250005,
-              868.140625,
-              216.00312499999995
+              1635.203125,
+              282.0669921875001
             ]
           },
           {
-            "text": "Retained example: 101 requests",
+            "text": "Worked example: 101 requests",
             "size": 42,
             "bounds": [
               60.0,
-              276.00312499999995,
-              699.46875,
-              342.06699218749986
+              342.0669921875001,
+              679.40625,
+              408.130859375
             ]
           },
           {
-            "text": "Incoming\nrequests",
+            "text": "New\nrequests",
             "size": 42,
             "bounds": [
               60.0,
-              376.00312499999995,
-              249.0,
-              508.130859375
+              442.0669921875001,
+              238.734375,
+              574.1947265625001
             ]
           },
           {
-            "text": "Physical\nwork",
+            "text": "Calculation",
             "size": 42,
             "bounds": [
               60.0,
-              611.003125,
-              230.703125,
-              743.130859375
+              677.0669921875001,
+              289.0,
+              743.1308593750001
             ]
           },
           {
-            "text": "Current\nanswer",
+            "text": "Answer in\nuse",
             "size": 42,
             "bounds": [
               60.0,
-              846.003125,
-              216.484375,
-              978.130859375
+              912.0669921875001,
+              264.359375,
+              1044.1947265625001
             ]
           },
           {
-            "text": "Payload 0 admitted",
+            "text": "Request 0 comes in",
             "size": 42,
             "bounds": [
               444.0,
-              388.00312499999995,
-              835.765625,
-              454.06699218749986
+              454.0669921875001,
+              844.46875,
+              520.1308593750001
             ]
           },
           {
-            "text": "Latest waiting value: 100",
+            "text": "Newest waiting: 100",
             "size": 42,
             "bounds": [
               964.0,
-              388.00312499999995,
-              1468.171875,
-              454.06699218749986
+              454.0669921875001,
+              1374.640625,
+              520.1308593750001
             ]
           },
           {
-            "text": "Compute 0 -> return",
+            "text": "Request 0 finishes",
             "size": 42,
             "bounds": [
               444.0,
-              613.003125,
-              857.078125,
-              679.0669921875
+              679.0669921875001,
+              821.71875,
+              745.1308593750001
             ]
           },
           {
-            "text": "Old result is rejected.",
+            "text": "Too old, so it is rejected.",
             "size": 42,
             "bounds": [
               444.0,
-              694.0669921875,
-              863.796875,
-              760.130859375
+              760.1308593750001,
+              926.609375,
+              826.1947265625001
             ]
           },
           {
-            "text": "Compute 100 -> return",
+            "text": "Request 100 finishes",
             "size": 42,
             "bounds": [
               1144.0,
-              613.003125,
-              1603.078125,
-              679.0669921875
+              679.0669921875001,
+              1567.71875,
+              745.1308593750001
             ]
           },
           {
-            "text": "Adopt revision 101",
+            "text": "Use this answer",
             "size": 42,
             "bounds": [
               1144.0,
-              848.003125,
-              1515.65625,
-              914.0669921875
+              914.0669921875001,
+              1469.4375,
+              980.1308593750001
             ]
           },
           {
-            "text": "Payload 100 is the\ncurrent answer.",
+            "text": "Revision 101 is the current\nanswer.",
             "size": 42,
             "bounds": [
               1144.0,
-              929.0669921875,
-              1506.0,
-              1061.1947265625
+              995.1308593750001,
+              1657.53125,
+              1127.2585937500003
             ]
           },
           {
-            "text": "2 computations. 99 waiting replacements. 1 obsolete result rejected.",
+            "text": "2 calculations. 99 waiting requests replaced. 1 old result rejected.",
             "size": 42,
             "bounds": [
               60.0,
-              1121.003125,
-              1411.484375,
-              1187.0669921875
+              1187.0669921875,
+              1357.390625,
+              1253.130859375
             ]
           },
           {
-            "text": "Physical completion and adoption of the current answer are separate.",
+            "text": "The older calculation is not stopped. Its result is only refused.",
             "size": 42,
             "bounds": [
               60.0,
-              1237.0669921875,
-              1445.28125,
-              1303.130859375
+              1303.130859375,
+              1281.609375,
+              1369.1947265625
             ]
           }
         ],
         "shapes": [
           [
             420,
-            366.00312499999995,
+            432.0669921875001,
             870,
-            526.003125
+            592.0669921875001
           ],
           [
             940,
-            366.00312499999995,
+            432.0669921875001,
             1620,
-            471.00312499999995
+            537.0669921875001
           ],
           [
             420,
-            591.003125,
+            657.0669921875001,
             1020,
-            786.003125
+            852.0669921875001
           ],
           [
             1120,
-            591.003125,
+            657.0669921875001,
             1685,
-            786.003125
+            852.0669921875001
           ],
           [
             1120,
-            826.003125,
+            892.0669921875001,
             1685,
-            1088.003125
+            1154.0669921875
           ]
         ],
         "main_label_pixels": 40,
@@ -2344,7 +2332,7 @@
       },
       "narrow": {
         "width": 960,
-        "height": 2252,
+        "height": 2384,
         "composition": "revision lanes and adoption gate",
         "labels": [
           {
@@ -2358,186 +2346,186 @@
             ]
           },
           {
-            "text": "REVISION LANES AND ADOPTION GATE",
+            "text": "Records an older calculation finishing\nafter its input changed, and keeps it from\nreplacing the current answer.",
             "size": 42,
             "bounds": [
               60.0,
               153.08515625000018,
-              868.140625,
-              219.1490234375001
+              878.109375,
+              351.27675781250014
             ]
           },
           {
-            "text": "Retained example: 101 requests",
+            "text": "Worked example: 101 requests",
             "size": 48,
             "bounds": [
               60.0,
-              279.1490234375001,
-              784.125,
-              354.6505859375002
+              411.27675781250014,
+              759.765625,
+              486.7783203125002
             ]
           },
           {
-            "text": "Physical computation",
+            "text": "Calculation",
             "size": 42,
             "bounds": [
               60.0,
-              379.1490234375001,
-              498.90625,
-              445.212890625
+              511.27675781250014,
+              289.0,
+              577.340625
             ]
           },
           {
-            "text": "Payload 0 runs",
+            "text": "Request 0 is calculating",
             "size": 48,
             "bounds": [
               84.0,
-              476.1490234375001,
-              429.390625,
-              551.6505859375002
+              608.2767578125001,
+              635.859375,
+              683.7783203125002
             ]
           },
           {
-            "text": "New requests can replace waiting\nwork.",
+            "text": "Newer requests can replace waiting\nones.",
             "size": 44,
             "bounds": [
               84.0,
-              566.6505859375002,
-              789.734375,
-              705.0701171875003
+              698.7783203125002,
+              831.9375,
+              837.1978515625003
             ]
           },
           {
-            "text": "Waiting value: 100",
+            "text": "Waiting: 100",
             "size": 48,
             "bounds": [
               274.0,
-              796.1490234375001,
-              698.96875,
-              871.6505859375002
+              928.2767578125001,
+              561.359375,
+              1003.7783203125002
             ]
           },
           {
-            "text": "99 waiting replacements.",
+            "text": "Replaced 99 times.",
             "size": 44,
             "bounds": [
               274.0,
-              886.6505859375002,
-              798.84375,
-              955.8603515625002
+              1018.7783203125002,
+              672.359375,
+              1087.9880859375003
             ]
           },
           {
-            "text": "Payload 0 returns",
+            "text": "Request 0 finishes",
             "size": 48,
             "bounds": [
               84.0,
-              1096.1490234375,
-              492.8125,
-              1171.6505859375002
+              1228.2767578125001,
+              511.671875,
+              1303.7783203125
             ]
           },
           {
-            "text": "Obsolete result is rejected.",
+            "text": "Too old, so it is rejected.",
             "size": 44,
             "bounds": [
               84.0,
-              1186.6505859375002,
-              641.328125,
-              1255.8603515625002
+              1318.7783203125,
+              589.40625,
+              1387.9880859375
             ]
           },
           {
-            "text": "Payload 100 runs and returns",
+            "text": "Request 100 finishes",
             "size": 48,
             "bounds": [
               84.0,
-              1366.1490234375,
-              758.8125,
-              1441.6505859375002
+              1498.2767578125001,
+              563.671875,
+              1573.7783203125
             ]
           },
           {
-            "text": "Physical completion is reconciled.",
+            "text": "It is the newest, so it is kept.",
             "size": 44,
             "bounds": [
               84.0,
-              1456.6505859375002,
-              791.046875,
-              1525.8603515625002
+              1588.7783203125,
+              668.0625,
+              1657.9880859375
             ]
           },
           {
-            "text": "Adoption gate: is this still current?",
+            "text": "Is this still the newest?",
             "size": 48,
             "bounds": [
               60.0,
-              1659.1490234375,
-              862.71875,
-              1734.6505859375002
+              1791.2767578125001,
+              592.90625,
+              1866.7783203125
             ]
           },
           {
-            "text": "Adopt the current answer",
+            "text": "Use this answer",
             "size": 48,
             "bounds": [
               84.0,
-              1801.6505859375002,
-              672.078125,
-              1877.1521484375003
+              1933.7783203125,
+              451.375,
+              2009.2798828125
             ]
           },
           {
-            "text": "Payload 100. Revision 101.",
+            "text": "Request 100, revision 101.",
             "size": 44,
             "bounds": [
               84.0,
-              1892.1521484375003,
-              624.390625,
-              1961.3619140625003
+              2024.2798828125,
+              615.65625,
+              2093.4896484375
             ]
           },
           {
-            "text": "Physical completion and adoption of the\ncurrent answer are separate.",
+            "text": "The older calculation is not stopped. Its\nresult is only refused.",
             "size": 42,
             "bounds": [
               60.0,
-              2079.6505859375,
-              859.796875,
-              2211.7783203125
+              2211.7783203125,
+              842.203125,
+              2343.9060546875
             ]
           }
         ],
         "shapes": [
           [
             60,
-            454.1490234375001,
+            586.2767578125001,
             900,
-            724.1490234375001
+            856.2767578125001
           ],
           [
             250,
-            774.1490234375001,
+            906.2767578125001,
             900,
-            994.1490234375001
+            1126.2767578125001
           ],
           [
             60,
-            1074.1490234375,
+            1206.2767578125001,
             900,
-            1304.1490234375
+            1436.2767578125001
           ],
           [
             60,
-            1344.1490234375,
+            1476.2767578125001,
             900,
-            1614.1490234375
+            1746.2767578125001
           ],
           [
             60,
-            1779.6505859375002,
+            1911.7783203125,
             900,
-            2029.6505859375002
+            2161.7783203125
           ]
         ],
         "main_label_pixels": 48,
@@ -3774,10 +3762,10 @@
     "fonttools": "4.63.0"
   },
   "inputs_sha256_lf": {
-    "assets/profile-explainers-input.json": "6eb2beede86fb8743a459cc23bdaa0f69096e7768a4ce592d5bb82b964882a1c",
+    "assets/profile-explainers-input.json": "34d8f24d57cb25cdbce85a02a49e95966092289c7e3c2a0539158002c8a061e1",
     "assets/profile-figure-tokens.json": "771f4e631191c42775c6a458a56f996ac0a947b70feb523e1f7a0a62076fc047",
     "scripts/render_project_explainers.py": "fc251bb957f83a0a4ad778375734b824d28720b1569a7450c56dd6326e108b10",
-    "scripts/profile_mechanisms.py": "cc8369ac91a08095ca697eb32430a34c1e05a101834f8dae76b7161896dce8a6",
+    "scripts/profile_mechanisms.py": "9f77009ac5f8477da145676bd9e64ef35c599a256f62258ad5a8da374e0840f0",
     "requirements-figures.txt": "3bc78c01a3305d85d889b7ae16b9022a5dc38e5fd705ab1aec26b7cd00988024"
   },
   "outputs_sha256": {
@@ -3801,18 +3789,18 @@
     "assets/explainers/atlas-obscur-wide.svg": "cb6211632ed2ded12e31a2b340a01c02f287352825f7fef5bf0365953f29ff1d",
     "assets/explainers/atlas-obscur-narrow.png": "1c681d0936eca5a2ebd04ccfd8051027ad9946a1e38d843db87b3518343d1242",
     "assets/explainers/atlas-obscur-narrow.svg": "4bd77672c9ece11aa574ceb153cdce1410a3afee0a2abd29a4e25476d7aa5ba5",
-    "assets/explainers/shipment-obscur-wide.png": "2a7a31219109078ebbee3867cb0c1820f0aeaefcd8c2de791093dad6bebf3aac",
-    "assets/explainers/shipment-obscur-wide.svg": "8d04031d389de1e21c334cbefca24fa09e65ee171c4807d9f7461ecd7360c2fc",
-    "assets/explainers/shipment-obscur-narrow.png": "6c24ba3e5a165226954be9275ea4728e36b93f765db4e7277a92407745808c4d",
-    "assets/explainers/shipment-obscur-narrow.svg": "15adb95261150e8eaca65f9377d8a615485a728e9695fa265c7217d637ffc3a0",
+    "assets/explainers/shipment-obscur-wide.png": "4aa3a7748a0fbf2398fa6c853328480b8a5898834bf2c65d59e4630586bc33b7",
+    "assets/explainers/shipment-obscur-wide.svg": "9104ceb74c2f20756f7b9e282c7d3014f5ec83f7fd888168e197243c2bee8091",
+    "assets/explainers/shipment-obscur-narrow.png": "7944c2686590ba53b7cf5fb3cba1cf0c4962adc6cf6356e4bdf8acca7f4d07e2",
+    "assets/explainers/shipment-obscur-narrow.svg": "d732fa316271c7c67f3713e09ab8ee36e26220ac7c145d82dedfbecd6a6059e8",
     "assets/explainers/freight-obscur-wide.png": "9bb19c8ac5b3517dc7bb7d48ebc6959482d057bb6ccec2a5d0d8e43c473238be",
     "assets/explainers/freight-obscur-wide.svg": "fcbfb285d54e452e7d41b8d4c10a39374dd97f9f9f1071fe8bf0a1af83f4c4f5",
     "assets/explainers/freight-obscur-narrow.png": "549814372e328363ab6e539cb2972e266d1aea75a35f9e41482f9c7d91489a27",
     "assets/explainers/freight-obscur-narrow.svg": "c9dffaa95a84e3b1acfec1ef078bd3217e0b41fe06f8b3acff525e35981b07f3",
-    "assets/explainers/adaptive-obscur-wide.png": "4c31535b14e9831c622d653816cb9dedd4df61ad311e2cf8fa98c29421f7bc2b",
-    "assets/explainers/adaptive-obscur-wide.svg": "58ed18e3ec40963a5189516324dc6cf7fcd596064642c6c9161ab70361ddc15e",
-    "assets/explainers/adaptive-obscur-narrow.png": "375859208a361150eccf869388c6c6da9556b2e2fc0119f5b942bf2358728828",
-    "assets/explainers/adaptive-obscur-narrow.svg": "fff63f615bcf3c625996cbd7e061ff33ab34ed6ef23c443f81af7321f603190c",
+    "assets/explainers/adaptive-obscur-wide.png": "509f8dbf7920f2a543b2dc0939e7a674418cf99f95a756668d51e0f5294953d2",
+    "assets/explainers/adaptive-obscur-wide.svg": "e0a9d5b1e1802246b73f0a4b96be169a2806fe59d826443f92afded03770ad0c",
+    "assets/explainers/adaptive-obscur-narrow.png": "665a78dd2f80bcd446af1e60021f06369a2d923cdbde23d919371c2e3e5b7afc",
+    "assets/explainers/adaptive-obscur-narrow.svg": "b68edd01e3462351a8a0c31c6717e7997335197df8d69d3a5e2c2f11c6630255",
     "assets/explainers/themes-obscur-wide.png": "168c2dd360b7981fa52ef1b7ac7d171c579ad52544d8132bc921be5a525354c1",
     "assets/explainers/themes-obscur-wide.svg": "09dcd74c6a3178bd7f7c6f9dfa94d23c877d6c7895695d9155a1b99ae07de7eb",
     "assets/explainers/themes-obscur-narrow.png": "1072d024a500620dec816380688f7eed212806d0149af08c494fced559f64b4e",
