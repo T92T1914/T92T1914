@@ -675,7 +675,7 @@
     {
       "id": "ragged",
       "repository": "ragged-pool",
-      "reviewed_head": "c62b76b26d8b448351ef91c9a0da29308fa7e0ad",
+      "reviewed_head": "ad4a26d0875b8afb30c31b323d11110951c6dda7",
       "paths": [
         "README.md",
         "docs/contract.md"
