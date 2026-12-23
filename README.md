@@ -363,9 +363,9 @@ Only El Reno has a replay of its path so far. Illustrations in the Atlas are lab
 
 ### Shipment Exception Workspace
 
-[Shipment Exception Workspace](https://github.com/T92T1914/shipment-exception-workspace) is a local demo for creating, finding, inspecting, assigning and resolving synthetic shipment exceptions.
+[Shipment Exception Workspace](https://github.com/T92T1914/shipment-exception-workspace) is a small React and Python application for creating, finding, inspecting, assigning and resolving synthetic shipment exceptions.
 On one declared synthetic local Windows and PostgreSQL workload, all 5,400 measured requests completed correctly across 24 fresh state replicates.
-[Project README](https://github.com/T92T1914/shipment-exception-workspace/blob/750823a2592ff658190ea96eb0c9dae5c8de8120/README.md)
+[Project README](https://github.com/T92T1914/shipment-exception-workspace/blob/9e20ad5c8f53817b02b434d17beb6ba005a3e1d8/README.md)
 
 The application is built with React and TypeScript, FastAPI and
 PostgreSQL. Operators in the seeded organizations can create exceptions, search
