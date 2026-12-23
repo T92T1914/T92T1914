@@ -3759,7 +3759,7 @@
   "renderer_versions": {
     "python": "3.13.3",
     "matplotlib": "3.11.1",
-    "fonttools": "4.69.1"
+    "fonttools": "4.63.0"
   },
   "inputs_sha256_lf": {
     "assets/profile-explainers-input.json": "1f45c12ede200dcecc2e7c95e8ebf3d908a25114575b133d83087645203fd97b",
