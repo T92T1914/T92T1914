@@ -230,7 +230,7 @@
         "id": "solver",
         "title": "Exact Blackjack Solver",
         "repository": "exact-blackjack-solver",
-        "source_revision": "3ee436e2074395e61e08ff4a8b8bfba66c3ba110",
+        "source_revision": "0cfd5047ef4816d6eac7c9bc509c7e3f4a347b6a",
         "source_paths": [
           "docs/visual-example.md",
           "docs/visual-example-data.json"
@@ -244,25 +244,25 @@
         "reused_artifacts": {
           "wide.png": {
             "repository": "exact-blackjack-solver",
-            "revision": "3ee436e2074395e61e08ff4a8b8bfba66c3ba110",
+            "revision": "0cfd5047ef4816d6eac7c9bc509c7e3f4a347b6a",
             "path": "docs/blackjack-composition-obscur-wide.png",
             "sha256": "a2467cbac69bca6554ad5c43e4e08c2c84d12e917c8fd65eae1eb4bd5c5ff54e"
           },
           "wide.svg": {
             "repository": "exact-blackjack-solver",
-            "revision": "3ee436e2074395e61e08ff4a8b8bfba66c3ba110",
+            "revision": "0cfd5047ef4816d6eac7c9bc509c7e3f4a347b6a",
             "path": "docs/blackjack-composition-obscur-wide.svg",
             "sha256": "8615856256d4e032db7ef6216b8d37982c0617355168aa822d466cf16be5a720"
           },
           "narrow.png": {
             "repository": "exact-blackjack-solver",
-            "revision": "3ee436e2074395e61e08ff4a8b8bfba66c3ba110",
+            "revision": "0cfd5047ef4816d6eac7c9bc509c7e3f4a347b6a",
             "path": "docs/blackjack-composition-obscur.png",
             "sha256": "6b76ddc8cd135d5606465f7d96d5b31c059a8eb0e1cc76e7e8dd98919d839b3a"
           },
           "narrow.svg": {
             "repository": "exact-blackjack-solver",
-            "revision": "3ee436e2074395e61e08ff4a8b8bfba66c3ba110",
+            "revision": "0cfd5047ef4816d6eac7c9bc509c7e3f4a347b6a",
             "path": "docs/blackjack-composition-obscur.svg",
             "sha256": "c45a1e6108d36f6e0201673c284ef2ce37f5437c8325125efceb4582176a5558"
           }
@@ -1483,13 +1483,13 @@
         "provenance": {
           "wide.png": {
             "repository": "exact-blackjack-solver",
-            "revision": "3ee436e2074395e61e08ff4a8b8bfba66c3ba110",
+            "revision": "0cfd5047ef4816d6eac7c9bc509c7e3f4a347b6a",
             "path": "docs/blackjack-composition-obscur-wide.png",
             "sha256": "a2467cbac69bca6554ad5c43e4e08c2c84d12e917c8fd65eae1eb4bd5c5ff54e"
           },
           "wide.svg": {
             "repository": "exact-blackjack-solver",
-            "revision": "3ee436e2074395e61e08ff4a8b8bfba66c3ba110",
+            "revision": "0cfd5047ef4816d6eac7c9bc509c7e3f4a347b6a",
             "path": "docs/blackjack-composition-obscur-wide.svg",
             "sha256": "8615856256d4e032db7ef6216b8d37982c0617355168aa822d466cf16be5a720"
           }
@@ -1504,13 +1504,13 @@
         "provenance": {
           "narrow.png": {
             "repository": "exact-blackjack-solver",
-            "revision": "3ee436e2074395e61e08ff4a8b8bfba66c3ba110",
+            "revision": "0cfd5047ef4816d6eac7c9bc509c7e3f4a347b6a",
             "path": "docs/blackjack-composition-obscur.png",
             "sha256": "6b76ddc8cd135d5606465f7d96d5b31c059a8eb0e1cc76e7e8dd98919d839b3a"
           },
           "narrow.svg": {
             "repository": "exact-blackjack-solver",
-            "revision": "3ee436e2074395e61e08ff4a8b8bfba66c3ba110",
+            "revision": "0cfd5047ef4816d6eac7c9bc509c7e3f4a347b6a",
             "path": "docs/blackjack-composition-obscur.svg",
             "sha256": "c45a1e6108d36f6e0201673c284ef2ce37f5437c8325125efceb4582176a5558"
           }
@@ -3762,7 +3762,7 @@
     "fonttools": "4.63.0"
   },
   "inputs_sha256_lf": {
-    "assets/profile-explainers-input.json": "c0a8de1c02d9422cb8184e4cbc2294471c86a05288828edd489f9348338b0249",
+    "assets/profile-explainers-input.json": "6045f1a345ffc0945a347d58c8d0c2fde10744c6d810e38a3630d0409baa2b89",
     "assets/profile-figure-tokens.json": "771f4e631191c42775c6a458a56f996ac0a947b70feb523e1f7a0a62076fc047",
     "scripts/render_project_explainers.py": "fc251bb957f83a0a4ad778375734b824d28720b1569a7450c56dd6326e108b10",
     "scripts/profile_mechanisms.py": "9f77009ac5f8477da145676bd9e64ef35c599a256f62258ad5a8da374e0840f0",

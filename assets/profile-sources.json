@@ -693,7 +693,7 @@
     {
       "id": "solver",
       "repository": "exact-blackjack-solver",
-      "reviewed_head": "3ee436e2074395e61e08ff4a8b8bfba66c3ba110",
+      "reviewed_head": "0cfd5047ef4816d6eac7c9bc509c7e3f4a347b6a",
       "paths": [
         "docs/visual-example.md",
         "docs/visual-example-data.json"

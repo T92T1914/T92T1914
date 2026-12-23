@@ -227,7 +227,7 @@
       "id": "solver",
       "title": "Exact Blackjack Solver",
       "repository": "exact-blackjack-solver",
-      "source_revision": "3ee436e2074395e61e08ff4a8b8bfba66c3ba110",
+      "source_revision": "0cfd5047ef4816d6eac7c9bc509c7e3f4a347b6a",
       "source_paths": [
         "docs/visual-example.md",
         "docs/visual-example-data.json"
@@ -241,25 +241,25 @@
       "reused_artifacts": {
         "wide.png": {
           "repository": "exact-blackjack-solver",
-          "revision": "3ee436e2074395e61e08ff4a8b8bfba66c3ba110",
+          "revision": "0cfd5047ef4816d6eac7c9bc509c7e3f4a347b6a",
           "path": "docs/blackjack-composition-obscur-wide.png",
           "sha256": "a2467cbac69bca6554ad5c43e4e08c2c84d12e917c8fd65eae1eb4bd5c5ff54e"
         },
         "wide.svg": {
           "repository": "exact-blackjack-solver",
-          "revision": "3ee436e2074395e61e08ff4a8b8bfba66c3ba110",
+          "revision": "0cfd5047ef4816d6eac7c9bc509c7e3f4a347b6a",
           "path": "docs/blackjack-composition-obscur-wide.svg",
           "sha256": "8615856256d4e032db7ef6216b8d37982c0617355168aa822d466cf16be5a720"
         },
         "narrow.png": {
           "repository": "exact-blackjack-solver",
-          "revision": "3ee436e2074395e61e08ff4a8b8bfba66c3ba110",
+          "revision": "0cfd5047ef4816d6eac7c9bc509c7e3f4a347b6a",
           "path": "docs/blackjack-composition-obscur.png",
           "sha256": "6b76ddc8cd135d5606465f7d96d5b31c059a8eb0e1cc76e7e8dd98919d839b3a"
         },
         "narrow.svg": {
           "repository": "exact-blackjack-solver",
-          "revision": "3ee436e2074395e61e08ff4a8b8bfba66c3ba110",
+          "revision": "0cfd5047ef4816d6eac7c9bc509c7e3f4a347b6a",
           "path": "docs/blackjack-composition-obscur.svg",
           "sha256": "c45a1e6108d36f6e0201673c284ef2ce37f5437c8325125efceb4582176a5558"
         }
