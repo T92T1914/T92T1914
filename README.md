@@ -152,7 +152,7 @@ The [Linux CPU training examples](https://github.com/T92T1914/ragged-pool/blob/1
 
 <picture>
   <source media="(max-width: 680px)" srcset="assets/explainers/ragged-obscur-narrow.png">
-  <img src="assets/explainers/ragged-obscur-wide.png" alt="Unequal groups feed softmax weighted vector summaries. An empty group returns zeros, and the conceptual first order gradient arrow returns to values and scores." width="900">
+  <img src="assets/explainers/ragged-obscur-wide.png" alt="Unequal groups feed softmax weighted vector summaries. An empty group returns zeros, and a note says gradients reach values and scores." width="900">
 </picture>
 
 In this conceptual example, weights `[0.25, 0.75]` combine `[2, 0]` and `[0, 4]`
