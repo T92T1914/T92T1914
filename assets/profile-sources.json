@@ -199,10 +199,11 @@
     {
       "section": "MCTS Combat Engine",
       "repository": "mcts-combat-engine",
-      "reviewed_head": "36c1685adcfcd7644e838a577b85623dfe9c326c",
+      "reviewed_head": "1e01e6a0f0426d2498116270a39e7abc4c37e47a",
       "paths": [
         "README.md",
         "docs/encounter-outcomes.md",
+        "docs/endgame-values.md",
         "docs/linux-managed-episode.md",
         "docs/managed-encounters.md",
         "docs/mcts-decision-clair-wide.png",
@@ -215,9 +216,9 @@
       ],
       "pins": [
         {
-          "url": "https://github.com/T92T1914/mcts-combat-engine/blob/36c1685adcfcd7644e838a577b85623dfe9c326c/README.md",
+          "url": "https://github.com/T92T1914/mcts-combat-engine/blob/1e01e6a0f0426d2498116270a39e7abc4c37e47a/README.md",
           "kind": "blob",
-          "ref": "36c1685adcfcd7644e838a577b85623dfe9c326c",
+          "ref": "1e01e6a0f0426d2498116270a39e7abc4c37e47a",
           "path": "README.md"
         },
         {
@@ -225,6 +226,12 @@
           "kind": "blob",
           "ref": "d075b7ea94d32de178d8e6e766ab7c66bf8b101e",
           "path": "docs/linux-managed-episode.md"
+        },
+        {
+          "url": "https://github.com/T92T1914/mcts-combat-engine/blob/1e01e6a0f0426d2498116270a39e7abc4c37e47a/docs/endgame-values.md",
+          "kind": "blob",
+          "ref": "1e01e6a0f0426d2498116270a39e7abc4c37e47a",
+          "path": "docs/endgame-values.md"
         },
         {
           "url": "https://github.com/T92T1914/mcts-combat-engine/blob/2a8d2ac354415d765542d61b195dd01baf9c475c/docs/encounter-outcomes.md",
