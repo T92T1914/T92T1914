@@ -168,7 +168,7 @@ training mechanism, while the supported derivative boundaries remain above.
 
 This project uses Monte Carlo tree search to choose actions in a small combat simulator.
 On sixteen controlled modeled states at 32 simulations and a one round horizon, an optional root allocation treatment reduced mean first action reference loss by about 53.2 percent, but the later encounter comparison was inconclusive about which policy wins more often and the standard search policy remains the default.
-[Project README](https://github.com/T92T1914/mcts-combat-engine/blob/36c1685adcfcd7644e838a577b85623dfe9c326c/README.md)
+[Project README](https://github.com/T92T1914/mcts-combat-engine/blob/1e01e6a0f0426d2498116270a39e7abc4c37e47a/README.md)
 
 The search samples possible futures in a compact turn based model. The Python engine stays separate from the companion that
 records decisions and encounters, replays matching records without search and
@@ -190,6 +190,11 @@ better play, authenticate receipt origin or provide a hostile code sandbox.
 A separate [installed Linux consumer](https://github.com/T92T1914/mcts-combat-engine/blob/d075b7ea94d32de178d8e6e766ab7c66bf8b101e/docs/linux-managed-episode.md)
 records and replays through an existing local Docker daemon, with resource
 accounting limited to its owned container and descendants.
+
+I also counted whether an exact solver could check the search at full depth. Of
+425 saved states, 6 fit under a cap of 1,000,000 branches, so I did not build
+the solver. The [counting record](https://github.com/T92T1914/mcts-combat-engine/blob/1e01e6a0f0426d2498116270a39e7abc4c37e47a/docs/endgame-values.md)
+keeps every count and states what the pass did not test.
 
 [Explore the decisions](https://t92t1914.github.io/mcts-combat-engine/) ·
 [Read the encounter finding](https://github.com/T92T1914/mcts-combat-engine/blob/2a8d2ac354415d765542d61b195dd01baf9c475c/docs/encounter-outcomes.md) ·
