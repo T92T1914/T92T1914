@@ -666,7 +666,7 @@
     {
       "id": "runtime",
       "repository": "heterogeneous-batch-runtime",
-      "reviewed_head": "f656844aa34d95962211a8de99d4234c959ba89b",
+      "reviewed_head": "7e408869df15bccceac4c87d91a0a15dbeda5860",
       "paths": [
         "README.md",
         "docs/sycl-cuda-results.md"
@@ -731,7 +731,7 @@
     {
       "id": "adaptive",
       "repository": "adaptive-timing-engine",
-      "reviewed_head": "57f0f33ca2a11459d33681c82831be117baa7b80",
+      "reviewed_head": "7a62f6d0291ba062186691d1648f66b996a60700",
       "paths": [
         "docs/visual-example.md",
         "docs/visual-example-data.json",
