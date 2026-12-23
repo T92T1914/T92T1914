@@ -684,7 +684,7 @@
     {
       "id": "mcts",
       "repository": "mcts-combat-engine",
-      "reviewed_head": "1e01e6a0f0426d2498116270a39e7abc4c37e47a",
+      "reviewed_head": "04f6f43fbeb98593c3cff5b0a88c9885a962594d",
       "paths": [
         "docs/visual-example.md",
         "docs/visual-example-data.json"
