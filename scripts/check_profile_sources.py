@@ -59,6 +59,16 @@ class Missing(Exception):
     """A commit or repository the API says does not exist."""
 
 
+def diff_too_slow(error):
+    """Say whether a 422 means GitHub could not build the diff in time."""
+    try:
+        body = json.loads(error.read().decode("utf-8"))
+        return any(item.get("field") == "diff" and item.get("code") == "not_available"
+                   for item in body["errors"])
+    except (AttributeError, KeyError, OSError, TypeError, ValueError):
+        return False
+
+
 def http_get(path):
     """Read one API path and return the decoded JSON. Tests replace this function."""
     request = urllib.request.Request(API + path, headers={
@@ -77,6 +87,8 @@ def http_get(path):
     except urllib.error.HTTPError as error:
         if error.code in (401, 403, 429):
             raise Refused(f"{error.code} on {path}") from error
+        if error.code == 422 and diff_too_slow(error):
+            raise Refused(f"422 on {path}: the diff took too long to generate") from error
         if error.code in (404, 422):
             raise Missing(f"{error.code} on {path}") from error
         raise Refused(f"{error.code} on {path}") from error

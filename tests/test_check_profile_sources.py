@@ -188,6 +188,25 @@ class HttpTests(unittest.TestCase):
         with self.raise_http(404), self.assertRaises(cps.Missing):
             cps.http_get("/repos/T92T1914/demo")
 
+    def test_422_for_a_diff_that_took_too_long_exits_2(self):
+        body = json.dumps({"message": "Server Error: Sorry, this diff is taking too long "
+                           "to generate.", "errors": [{"resource": "Comparison",
+                           "field": "diff", "code": "not_available"}]}).encode("utf-8")
+
+        def slow(request, timeout):
+            if "/compare/" in request.full_url:
+                raise urllib.error.HTTPError(request.full_url, 422, "no", {}, io.BytesIO(body))
+            return io.BytesIO(b'{"default_branch": "main"}')
+
+        with mock.patch.object(cps.urllib.request, "urlopen", slow):
+            code, lines = cps.check(README, make_inputs(), make_manifest())
+        self.assertEqual(code, cps.REFUSED, lines)
+        self.assertFalse(any("not found" in line for line in lines), lines)
+
+    def test_any_other_422_is_still_missing(self):
+        with self.raise_http(422), self.assertRaises(cps.Missing):
+            cps.http_get("/repos/T92T1914/demo")
+
     def test_main_exits_2_on_a_simulated_403(self):
         with tempfile.TemporaryDirectory() as folder:
             root = Path(folder)
