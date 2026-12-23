@@ -16,10 +16,14 @@ from pathlib import Path
 import posixpath
 import re
 import sys
+import urllib.parse
 
 ROOT = Path(__file__).resolve().parents[1]
 MARKDOWN = re.compile(r"!\[(?P<alt>[^\]]*)\]\((?P<src><[^>]*>|[^)\s]+)")
-KIT_IMAGE = re.compile(r"^(?:\d+\.\s+)?Image:\s*`(?P<src>[^`]+)`")
+REFERENCE = re.compile(r"!\[(?P<alt>[^\]]*)\]\[(?P<label>[^\]]*)\]")
+DEFINITION = re.compile(r"(?m)^ {0,3}\[(?P<label>[^\]]+)\]:\s*(?P<src>\S+)")
+KIT_IMAGE = re.compile(r"^Image:\s*`(?P<src>[^`]+)`")
+IMAGE_FILE = re.compile(r"[\w./-]+\.(?:png|jpe?g|gif|webp|svg)\b", re.IGNORECASE)
 ALT_LINE = "Alt text:"
 
 
@@ -34,12 +38,17 @@ class _Images(html.parser.HTMLParser):
             self.found.append((attrs.get("src") or "", attrs.get("alt") or ""))
 
 
+def bare(words):
+    """Drop the quoting and emphasis marks and the closing period around a name."""
+    return words.replace("\\", "").strip().strip("`*_\"'. ").lower()
+
+
 def says_nothing(src, alt):
     """True when alt is empty or is only the file name, with or without its ending."""
-    name = posixpath.basename(re.split(r"[?#]", src.strip("<>"), maxsplit=1)[0])
-    words = alt.strip().lower()
-    return not words or words in {name.lower(), posixpath.splitext(name)[0].lower(),
-                                  src.strip("<>").lower()}
+    path = urllib.parse.unquote(re.split(r"[?#]", src.strip("<>"), maxsplit=1)[0])
+    name = posixpath.basename(path)
+    words = bare(alt)
+    return not words or words in {bare(name), bare(posixpath.splitext(name)[0]), bare(path)}
 
 
 def readme_images(text):
@@ -49,7 +58,12 @@ def readme_images(text):
     parser = _Images()
     parser.feed(text)
     parser.close()
-    return parser.found + [(m.group("src"), m.group("alt")) for m in MARKDOWN.finditer(text)]
+    found = parser.found + [(m.group("src"), m.group("alt")) for m in MARKDOWN.finditer(text)]
+    targets = {m.group("label").lower(): m.group("src") for m in DEFINITION.finditer(text)}
+    for m in REFERENCE.finditer(text):
+        label = (m.group("label") or m.group("alt")).lower()
+        found.append((targets.get(label, label), m.group("alt")))
+    return found
 
 
 def kit_images(text):
@@ -68,6 +82,17 @@ def kit_images(text):
     return found
 
 
+def unread_lines(text):
+    """Return lines that label an image file in a form kit_images does not read."""
+    bad = []
+    for line in text.splitlines():
+        files = IMAGE_FILE.findall(line)
+        if files and re.match(r"\W*images?\b[^:]{0,3}:", line, re.IGNORECASE):
+            if not KIT_IMAGE.match(line) or len(files) > 1:
+                bad.append(line.strip())
+    return bad
+
+
 def failures(label, images):
     return [f"{label}: no alt text that says something for {src or 'an image with no source'}"
             for src, alt in images if says_nothing(src, alt)]
@@ -82,8 +107,12 @@ def main(argv=None):
     args = parser.parse_args(argv)
     groups = [("README.md", readme_images((args.root / "README.md").read_text(encoding="utf-8")))]
     if args.kit:
-        groups.append((args.kit.name, kit_images(args.kit.read_text(encoding="utf-8"))))
+        posts = args.kit.read_text(encoding="utf-8")
+        groups.append((args.kit.name, kit_images(posts)))
     bad = [line for label, images in groups for line in failures(label, images)]
+    if args.kit:
+        bad += [f"{args.kit.name}: write one image to a line as Image: `path`, not {line}"
+                for line in unread_lines(posts)]
     for label, images in groups:
         if not images:  # an empty read would pass without checking anything
             bad.append(f"{label}: no image found")

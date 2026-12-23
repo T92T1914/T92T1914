@@ -48,7 +48,11 @@ class ReadmeTests(unittest.TestCase):
                         '<img src="assets/x.png" alt="X">',
                         '<img\n  src="assets/x.png"\n  alt="x.png">',
                         "![](assets/x.png)",
-                        "![x.png](assets/x.png)"):
+                        "![x.png](assets/x.png)",
+                        "![**x.png**](assets/x.png)",
+                        "![x\\.png](assets/x.png)",
+                        "![][shot]\n\n[shot]: assets/x.png",
+                        "![x.png][shot]\n\n[shot]: assets/x.png"):
             with self.subTest(planted=planted):
                 code, out = run(GOOD + planted + "\n")
                 self.assertEqual(code, 1)
@@ -69,7 +73,13 @@ class KitTests(unittest.TestCase):
         good = "## 2. B\n\nImage: `images/b.png`.\n\nAlt text: Two lines\n"
         for planted in ("Image: `images/a.png`.\n",
                         "Image: `images/a.png`.\n\nAlt text:\n",
-                        "Image: `images/a.png`.\n\nAlt text: a.png\n"):
+                        "Image: `images/a.png`.\n\nAlt text: a.png\n",
+                        "Image: `images/a.png`.\n\nAlt text: `a.png`.\n",
+                        "- Image: `images/a.png`\n",
+                        "  Image: `images/a.png`\n",
+                        "**Image:** `images/a.png`\n",
+                        "Image: images/a.png\n",
+                        "Images: `images/a.png`, `images/c.png`\n"):
             with self.subTest(planted=planted):
                 code, out = run(GOOD, "## 1. A\n\n" + planted + good)
                 self.assertEqual(code, 1)
