@@ -86,9 +86,10 @@
     {
       "section": "Ragged Pooling for PyTorch",
       "repository": "ragged-pool",
-      "reviewed_head": "4637c19e074d16073e35b100690d3582fa8c43df",
+      "reviewed_head": "c62b76b26d8b448351ef91c9a0da29308fa7e0ad",
       "paths": [
         "README.md",
+        "cuda/COMPLETE_CALL.md",
         "cuda/README.md",
         "cuda/evidence/compiled-windows-sm89-20261021.json",
         "cuda/evidence/windows-sm89-20261021.json",
@@ -105,9 +106,9 @@
       ],
       "pins": [
         {
-          "url": "https://github.com/T92T1914/ragged-pool/blob/4637c19e074d16073e35b100690d3582fa8c43df/README.md",
+          "url": "https://github.com/T92T1914/ragged-pool/blob/c62b76b26d8b448351ef91c9a0da29308fa7e0ad/README.md",
           "kind": "blob",
-          "ref": "4637c19e074d16073e35b100690d3582fa8c43df",
+          "ref": "c62b76b26d8b448351ef91c9a0da29308fa7e0ad",
           "path": "README.md"
         },
         {
@@ -127,6 +128,12 @@
           "kind": "blob",
           "ref": "84302af085b83f6bda8e76ffa676569b26e46cb4",
           "path": "docs/releases/v0.2.0.md"
+        },
+        {
+          "url": "https://github.com/T92T1914/ragged-pool/blob/c62b76b26d8b448351ef91c9a0da29308fa7e0ad/cuda/COMPLETE_CALL.md",
+          "kind": "blob",
+          "ref": "c62b76b26d8b448351ef91c9a0da29308fa7e0ad",
+          "path": "cuda/COMPLETE_CALL.md"
         },
         {
           "url": "https://github.com/T92T1914/ragged-pool/blob/f2031fe8297df24c407413ac76856fc5feabe53b/docs/contract.md",
