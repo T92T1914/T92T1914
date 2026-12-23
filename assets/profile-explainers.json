@@ -187,7 +187,7 @@
         "id": "mcts",
         "title": "MCTS Combat Engine",
         "repository": "mcts-combat-engine",
-        "source_revision": "1e01e6a0f0426d2498116270a39e7abc4c37e47a",
+        "source_revision": "04f6f43fbeb98593c3cff5b0a88c9885a962594d",
         "source_paths": [
           "docs/visual-example.md",
           "docs/visual-example-data.json"
@@ -3762,7 +3762,7 @@
     "fonttools": "4.63.0"
   },
   "inputs_sha256_lf": {
-    "assets/profile-explainers-input.json": "e521a1fd1d397bf8f06a4643479912a6d0edca745664da369e9b87ed276121b0",
+    "assets/profile-explainers-input.json": "3fcbebb627ade4cff3f15dd2b737a2de00405af8767e07db5ab112049834fde7",
     "assets/profile-figure-tokens.json": "771f4e631191c42775c6a458a56f996ac0a947b70feb523e1f7a0a62076fc047",
     "scripts/render_project_explainers.py": "fc251bb957f83a0a4ad778375734b824d28720b1569a7450c56dd6326e108b10",
     "scripts/profile_mechanisms.py": "9f77009ac5f8477da145676bd9e64ef35c599a256f62258ad5a8da374e0840f0",
