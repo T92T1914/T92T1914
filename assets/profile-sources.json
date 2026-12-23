@@ -627,7 +627,7 @@
     {
       "section": "Clair and Obscur",
       "repository": "clair-obscur-themes",
-      "reviewed_head": "926ff3dab09f0a68377d00d0dbb76992d420f2a6",
+      "reviewed_head": "d7d3fb4d4f181dd1842c0d032684eec920d270c0",
       "paths": [
         "README.md",
         "docs/clone-hero.md",
@@ -636,21 +636,21 @@
       ],
       "pins": [
         {
-          "url": "https://github.com/T92T1914/clair-obscur-themes/blob/926ff3dab09f0a68377d00d0dbb76992d420f2a6/README.md",
+          "url": "https://github.com/T92T1914/clair-obscur-themes/blob/d7d3fb4d4f181dd1842c0d032684eec920d270c0/README.md",
           "kind": "blob",
-          "ref": "926ff3dab09f0a68377d00d0dbb76992d420f2a6",
+          "ref": "d7d3fb4d4f181dd1842c0d032684eec920d270c0",
           "path": "README.md"
         },
         {
-          "url": "https://github.com/T92T1914/clair-obscur-themes/blob/6d9647ed350076019143b75bdfa6d72a9b72ce15/docs/garmin-watchface.md",
+          "url": "https://github.com/T92T1914/clair-obscur-themes/blob/d7d3fb4d4f181dd1842c0d032684eec920d270c0/docs/garmin-watchface.md",
           "kind": "blob",
-          "ref": "6d9647ed350076019143b75bdfa6d72a9b72ce15",
+          "ref": "d7d3fb4d4f181dd1842c0d032684eec920d270c0",
           "path": "docs/garmin-watchface.md"
         },
         {
-          "url": "https://github.com/T92T1914/clair-obscur-themes/blob/6d9647ed350076019143b75bdfa6d72a9b72ce15/docs/samsung-icons.md",
+          "url": "https://github.com/T92T1914/clair-obscur-themes/blob/d7d3fb4d4f181dd1842c0d032684eec920d270c0/docs/samsung-icons.md",
           "kind": "blob",
-          "ref": "6d9647ed350076019143b75bdfa6d72a9b72ce15",
+          "ref": "d7d3fb4d4f181dd1842c0d032684eec920d270c0",
           "path": "docs/samsung-icons.md"
         },
         {
