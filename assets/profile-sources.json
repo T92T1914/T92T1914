@@ -86,9 +86,10 @@
     {
       "section": "Ragged Pooling for PyTorch",
       "repository": "ragged-pool",
-      "reviewed_head": "4637c19e074d16073e35b100690d3582fa8c43df",
+      "reviewed_head": "c62b76b26d8b448351ef91c9a0da29308fa7e0ad",
       "paths": [
         "README.md",
+        "cuda/COMPLETE_CALL.md",
         "cuda/README.md",
         "cuda/evidence/compiled-windows-sm89-20261021.json",
         "cuda/evidence/windows-sm89-20261021.json",
@@ -105,9 +106,9 @@
       ],
       "pins": [
         {
-          "url": "https://github.com/T92T1914/ragged-pool/blob/4637c19e074d16073e35b100690d3582fa8c43df/README.md",
+          "url": "https://github.com/T92T1914/ragged-pool/blob/c62b76b26d8b448351ef91c9a0da29308fa7e0ad/README.md",
           "kind": "blob",
-          "ref": "4637c19e074d16073e35b100690d3582fa8c43df",
+          "ref": "c62b76b26d8b448351ef91c9a0da29308fa7e0ad",
           "path": "README.md"
         },
         {
@@ -127,6 +128,12 @@
           "kind": "blob",
           "ref": "84302af085b83f6bda8e76ffa676569b26e46cb4",
           "path": "docs/releases/v0.2.0.md"
+        },
+        {
+          "url": "https://github.com/T92T1914/ragged-pool/blob/c62b76b26d8b448351ef91c9a0da29308fa7e0ad/cuda/COMPLETE_CALL.md",
+          "kind": "blob",
+          "ref": "c62b76b26d8b448351ef91c9a0da29308fa7e0ad",
+          "path": "cuda/COMPLETE_CALL.md"
         },
         {
           "url": "https://github.com/T92T1914/ragged-pool/blob/f2031fe8297df24c407413ac76856fc5feabe53b/docs/contract.md",
@@ -199,10 +206,11 @@
     {
       "section": "MCTS Combat Engine",
       "repository": "mcts-combat-engine",
-      "reviewed_head": "36c1685adcfcd7644e838a577b85623dfe9c326c",
+      "reviewed_head": "1e01e6a0f0426d2498116270a39e7abc4c37e47a",
       "paths": [
         "README.md",
         "docs/encounter-outcomes.md",
+        "docs/endgame-values.md",
         "docs/linux-managed-episode.md",
         "docs/managed-encounters.md",
         "docs/mcts-decision-clair-wide.png",
@@ -215,9 +223,9 @@
       ],
       "pins": [
         {
-          "url": "https://github.com/T92T1914/mcts-combat-engine/blob/36c1685adcfcd7644e838a577b85623dfe9c326c/README.md",
+          "url": "https://github.com/T92T1914/mcts-combat-engine/blob/1e01e6a0f0426d2498116270a39e7abc4c37e47a/README.md",
           "kind": "blob",
-          "ref": "36c1685adcfcd7644e838a577b85623dfe9c326c",
+          "ref": "1e01e6a0f0426d2498116270a39e7abc4c37e47a",
           "path": "README.md"
         },
         {
@@ -225,6 +233,12 @@
           "kind": "blob",
           "ref": "d075b7ea94d32de178d8e6e766ab7c66bf8b101e",
           "path": "docs/linux-managed-episode.md"
+        },
+        {
+          "url": "https://github.com/T92T1914/mcts-combat-engine/blob/1e01e6a0f0426d2498116270a39e7abc4c37e47a/docs/endgame-values.md",
+          "kind": "blob",
+          "ref": "1e01e6a0f0426d2498116270a39e7abc4c37e47a",
+          "path": "docs/endgame-values.md"
         },
         {
           "url": "https://github.com/T92T1914/mcts-combat-engine/blob/2a8d2ac354415d765542d61b195dd01baf9c475c/docs/encounter-outcomes.md",
@@ -613,7 +627,7 @@
     {
       "section": "Clair and Obscur",
       "repository": "clair-obscur-themes",
-      "reviewed_head": "926ff3dab09f0a68377d00d0dbb76992d420f2a6",
+      "reviewed_head": "d7d3fb4d4f181dd1842c0d032684eec920d270c0",
       "paths": [
         "README.md",
         "docs/clone-hero.md",
@@ -622,21 +636,21 @@
       ],
       "pins": [
         {
-          "url": "https://github.com/T92T1914/clair-obscur-themes/blob/926ff3dab09f0a68377d00d0dbb76992d420f2a6/README.md",
+          "url": "https://github.com/T92T1914/clair-obscur-themes/blob/d7d3fb4d4f181dd1842c0d032684eec920d270c0/README.md",
           "kind": "blob",
-          "ref": "926ff3dab09f0a68377d00d0dbb76992d420f2a6",
+          "ref": "d7d3fb4d4f181dd1842c0d032684eec920d270c0",
           "path": "README.md"
         },
         {
-          "url": "https://github.com/T92T1914/clair-obscur-themes/blob/6d9647ed350076019143b75bdfa6d72a9b72ce15/docs/garmin-watchface.md",
+          "url": "https://github.com/T92T1914/clair-obscur-themes/blob/d7d3fb4d4f181dd1842c0d032684eec920d270c0/docs/garmin-watchface.md",
           "kind": "blob",
-          "ref": "6d9647ed350076019143b75bdfa6d72a9b72ce15",
+          "ref": "d7d3fb4d4f181dd1842c0d032684eec920d270c0",
           "path": "docs/garmin-watchface.md"
         },
         {
-          "url": "https://github.com/T92T1914/clair-obscur-themes/blob/6d9647ed350076019143b75bdfa6d72a9b72ce15/docs/samsung-icons.md",
+          "url": "https://github.com/T92T1914/clair-obscur-themes/blob/d7d3fb4d4f181dd1842c0d032684eec920d270c0/docs/samsung-icons.md",
           "kind": "blob",
-          "ref": "6d9647ed350076019143b75bdfa6d72a9b72ce15",
+          "ref": "d7d3fb4d4f181dd1842c0d032684eec920d270c0",
           "path": "docs/samsung-icons.md"
         },
         {

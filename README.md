@@ -89,7 +89,7 @@ It was made from that page's tables of medians and adds no new timing.
 
 This small PyTorch component combines each group of items, whatever its length, into one vector using softmax weights.
 Ordinary PyTorch composition already expresses the operation, and the project claims no new algorithm and no general performance advantage.
-[Project README](https://github.com/T92T1914/ragged-pool/blob/4637c19e074d16073e35b100690d3582fa8c43df/README.md)
+[Project README](https://github.com/T92T1914/ragged-pool/blob/c62b76b26d8b448351ef91c9a0da29308fa7e0ad/README.md)
 
 C++ handles the CPU
 forward and backward operations, and Python connects them to training. The package
@@ -114,6 +114,15 @@ shape `torch.compile` route uses `aot_eager` to capture forward and backward
 graphs and check matched training updates. Those graphs run with eager PyTorch,
 without optimized code generation or a speed claim. The compiled consumer has no
 new sanitizer result.
+
+The companion's forward kernel, admission check and backward kernel now run in
+parallel by default, in place of the earlier versions, which stay
+selectable. The [complete call note](https://github.com/T92T1914/ragged-pool/blob/c62b76b26d8b448351ef91c9a0da29308fa7e0ad/cuda/COMPLETE_CALL.md)
+records its predictions, committed before that card was timed. The study held 66
+of its 73 predictions, and in its forward plus backward step the eager PyTorch
+composition still finished first on one of the fourteen shapes, Skewed full
+batch. No Compute Sanitizer run covers the admission check or the backward kernel
+yet, and the project makes no general speed claim.
 
 Separate bounded CUDA routes now cover padded inputs, dynamic training, trusted
 inference export and selected second derivatives. Later native derivative
@@ -159,7 +168,7 @@ training mechanism, while the supported derivative boundaries remain above.
 
 This project uses Monte Carlo tree search to choose actions in a small combat simulator.
 On sixteen controlled modeled states at 32 simulations and a one round horizon, an optional root allocation treatment reduced mean first action reference loss by about 53.2 percent, but the later encounter comparison was inconclusive about which policy wins more often and the standard search policy remains the default.
-[Project README](https://github.com/T92T1914/mcts-combat-engine/blob/36c1685adcfcd7644e838a577b85623dfe9c326c/README.md)
+[Project README](https://github.com/T92T1914/mcts-combat-engine/blob/1e01e6a0f0426d2498116270a39e7abc4c37e47a/README.md)
 
 The search samples possible futures in a compact turn based model. The Python engine stays separate from the companion that
 records decisions and encounters, replays matching records without search and
@@ -181,6 +190,11 @@ better play, authenticate receipt origin or provide a hostile code sandbox.
 A separate [installed Linux consumer](https://github.com/T92T1914/mcts-combat-engine/blob/d075b7ea94d32de178d8e6e766ab7c66bf8b101e/docs/linux-managed-episode.md)
 records and replays through an existing local Docker daemon, with resource
 accounting limited to its owned container and descendants.
+
+I also counted whether an exact solver could check the search at full depth. Of
+425 saved states, 6 fit under a cap of 1,000,000 branches, so I did not build
+the solver. The [counting record](https://github.com/T92T1914/mcts-combat-engine/blob/1e01e6a0f0426d2498116270a39e7abc4c37e47a/docs/endgame-values.md)
+keeps every count and states what the pass did not test.
 
 [Explore the decisions](https://t92t1914.github.io/mcts-combat-engine/) ·
 [Read the encounter finding](https://github.com/T92T1914/mcts-combat-engine/blob/2a8d2ac354415d765542d61b195dd01baf9c475c/docs/encounter-outcomes.md) ·
@@ -552,13 +566,14 @@ calculation has stopped. The retained worker example computes payloads `0` and
 
 [Clair and Obscur](https://t92t1914.github.io/clair-obscur-themes/) are two appearances built around black and white, covering application themes, phone icons and a Garmin watch face candidate.
 All downloads are labeled as previews while native acceptance remains open.
-[Project README](https://github.com/T92T1914/clair-obscur-themes/blob/926ff3dab09f0a68377d00d0dbb76992d420f2a6/README.md)
+[Project README](https://github.com/T92T1914/clair-obscur-themes/blob/d7d3fb4d4f181dd1842c0d032684eec920d270c0/README.md)
 
 The shared visual theme family has downloadable packages and previews, installation guidance
 and recovery instructions. Package and browser preview checks remain separate from complete
 native compatibility, restart persistence, signing and store approval. The shared
-palette also supplies a [Garmin watch face candidate](https://github.com/T92T1914/clair-obscur-themes/blob/6d9647ed350076019143b75bdfa6d72a9b72ce15/docs/garmin-watchface.md)
-and [phone icons](https://github.com/T92T1914/clair-obscur-themes/blob/6d9647ed350076019143b75bdfa6d72a9b72ce15/docs/samsung-icons.md).
+palette also supplies a [Garmin watch face candidate](https://github.com/T92T1914/clair-obscur-themes/blob/d7d3fb4d4f181dd1842c0d032684eec920d270c0/docs/garmin-watchface.md)
+and [phone icons](https://github.com/T92T1914/clair-obscur-themes/blob/d7d3fb4d4f181dd1842c0d032684eec920d270c0/docs/samsung-icons.md).
+The current watch source is 0.14.0, a simulator checked candidate.
 The 0.12.0 watch face, the version recorded on the watch, has simulator results
 for its active views and a bounded simulator check of its corrected always on
 cycle. It was transferred once to the target watch on November 4, 2026, with an
