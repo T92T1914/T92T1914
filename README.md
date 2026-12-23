@@ -475,7 +475,7 @@ February 2027 release.
 
 <picture>
   <source media="(max-width: 680px)" srcset="assets/explainers/freight-obscur-narrow.png">
-  <img src="assets/explainers/freight-obscur-wide.png" alt="Retained 24 month held out synthetic time series compares observations, model and seasonal baseline with a separate mean absolute error comparison. The BTS result is separate." width="900">
+  <img src="assets/explainers/freight-obscur-wide.png" alt="Retained 24 month held out synthetic time series compares observations, a Ridge model and the same month last year, with a mean absolute error of 226 against 327 moves a month. The BTS result is separate." width="900">
 </picture>
 
 Earlier observations supply the features and later months test the predictions.

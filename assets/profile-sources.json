@@ -675,7 +675,7 @@
     {
       "id": "ragged",
       "repository": "ragged-pool",
-      "reviewed_head": "ddf8002cfd351723ff7a9e6c7471a966b8fe33db",
+      "reviewed_head": "c62b76b26d8b448351ef91c9a0da29308fa7e0ad",
       "paths": [
         "README.md",
         "docs/contract.md"
@@ -693,7 +693,7 @@
     {
       "id": "solver",
       "repository": "exact-blackjack-solver",
-      "reviewed_head": "4f2128eb9692bade742e6684ddc27919b2c63633",
+      "reviewed_head": "3ee436e2074395e61e08ff4a8b8bfba66c3ba110",
       "paths": [
         "docs/visual-example.md",
         "docs/visual-example-data.json"
@@ -702,7 +702,7 @@
     {
       "id": "atlas",
       "repository": "tornado-atlas",
-      "reviewed_head": "648b6bf70bdd25dc7f6a6c06a632aeffea7f775a",
+      "reviewed_head": "a4da5f9bd6ff63508ab3e08120c6a1cc4d38e708",
       "paths": [
         "README.md",
         "docs/event-replay-packages.md",
@@ -722,7 +722,7 @@
     {
       "id": "freight",
       "repository": "freight-forecast",
-      "reviewed_head": "146ecc8efafe172deb41fb067b51329c1c4e8b8d",
+      "reviewed_head": "88c935f9d5719ada0d81195fd6f5b9ff526cb812",
       "paths": [
         "README.md",
         "docs/visual-example.md"
