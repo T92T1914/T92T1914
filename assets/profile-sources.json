@@ -652,7 +652,7 @@
     {
       "id": "runtime",
       "repository": "heterogeneous-batch-runtime",
-      "reviewed_head": "cd42a3f0039c5a66f489430baeeaf8888ee4f6ef",
+      "reviewed_head": "f656844aa34d95962211a8de99d4234c959ba89b",
       "paths": [
         "README.md",
         "docs/sycl-cuda-results.md"
@@ -670,7 +670,7 @@
     {
       "id": "mcts",
       "repository": "mcts-combat-engine",
-      "reviewed_head": "bb9a56fcdd9ce95d55bf9fbed8bfc11f17bcd8e3",
+      "reviewed_head": "1e01e6a0f0426d2498116270a39e7abc4c37e47a",
       "paths": [
         "docs/visual-example.md",
         "docs/visual-example-data.json"
@@ -698,7 +698,7 @@
     {
       "id": "shipment",
       "repository": "shipment-exception-workspace",
-      "reviewed_head": "67d10a531371b1f37b8dfbb7d4ed4fa5bdd3093c",
+      "reviewed_head": "9bcdb1f8660968cf28926632f2d157591eb9f962",
       "paths": [
         "README.md",
         "docs/operator-walkthrough.md",
@@ -717,7 +717,7 @@
     {
       "id": "adaptive",
       "repository": "adaptive-timing-engine",
-      "reviewed_head": "0e63441b6ce772244c507054bf9d10539ba4475a",
+      "reviewed_head": "57f0f33ca2a11459d33681c82831be117baa7b80",
       "paths": [
         "docs/visual-example.md",
         "docs/visual-example-data.json",
