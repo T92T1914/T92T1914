@@ -343,7 +343,7 @@ Udall, and Greensburg. Maps, photographs and evidence dossiers connect
 observations to their sources. Separate browsers hold 2,914 cases of the Japan
 Meteorological Agency from 1961 to 2026, 1,577 of them classified as tornadoes,
 and 738 mainland China cases from 2003 to 2019. These are counts of source
-records, not of unique storms.
+records as of December 2026, not of unique storms.
 
 In the two short periods where a visible funnel width is reported, the El Reno
 replay draws an estimated funnel surface in place of its illustration. It comes
