@@ -89,7 +89,7 @@ It was made from that page's tables of medians and adds no new timing.
 
 This small PyTorch component combines each group of items, whatever its length, into one vector using softmax weights.
 Ordinary PyTorch composition already expresses the operation, and the project claims no new algorithm and no general performance advantage.
-[Project README](https://github.com/T92T1914/ragged-pool/blob/c62b76b26d8b448351ef91c9a0da29308fa7e0ad/README.md)
+[Project README](https://github.com/T92T1914/ragged-pool/blob/496ffb6fea0f9ec40ee199b2f546fcb9546bc762/README.md)
 
 C++ handles the CPU
 forward and backward operations, and Python connects them to training. The package
@@ -117,12 +117,18 @@ new sanitizer result.
 
 The companion's forward kernel, admission check and backward kernel now run in
 parallel by default, in place of the earlier versions, which stay
-selectable. The [complete call note](https://github.com/T92T1914/ragged-pool/blob/c62b76b26d8b448351ef91c9a0da29308fa7e0ad/cuda/COMPLETE_CALL.md)
+selectable. The [complete call note](https://github.com/T92T1914/ragged-pool/blob/496ffb6fea0f9ec40ee199b2f546fcb9546bc762/cuda/COMPLETE_CALL.md)
 records its predictions, committed before that card was timed. The study held 66
 of its 73 predictions, and in its forward plus backward step the eager PyTorch
 composition still finished first on one of the fourteen shapes, Skewed full
-batch. No Compute Sanitizer run covers the admission check or the backward kernel
-yet, and the project makes no general speed claim.
+batch. Compute Sanitizer ran on the build with those defaults. On December 16,
+2026 it reported 0 `memcheck` errors and 0 `racecheck` hazards, and on December
+20 it reported 0 `synccheck` errors. Three of the 507 tests failed under every
+tool in the first run, because the PyTorch profiler they read could not start its
+CUDA tracing beside a sanitizer tool. The second run left those three out and
+passed the other 504. The counts cover the launches those tests make on one card.
+[Sanitizer runs and their limits](https://github.com/T92T1914/ragged-pool/blob/496ffb6fea0f9ec40ee199b2f546fcb9546bc762/cuda/COMPLETE_CALL.md#compute-sanitizer)
+The project makes no general speed claim.
 
 Separate bounded CUDA routes now cover padded inputs, dynamic training, trusted
 inference export and selected second derivatives. Later native derivative
