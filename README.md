@@ -478,9 +478,10 @@ public example contains no real issued forecast. I issued the first real record
 on November 16, 2026, for December 2026, and a second, targeting January 2027,
 on December 16. Nothing is scored until the February 2027 release.
 A [three step report](https://github.com/T92T1914/freight-forecast/blob/88c935f9d5719ada0d81195fd6f5b9ff526cb812/docs/horizon-evaluation.md)
-tests the outlook at the horizon the ledger publishes. On first releases the last
-observation misses by 2.282 index points at three steps, against 1.551 at one,
-and the ledger records and the service still carry no range.
+tests the outlook at the horizon the ledger publishes. Over 72 months from 2020
+through 2025, scored on first releases, the last observation's mean absolute
+error is 2.282 index points at three steps against 1.551 at one. Neither the
+ledger records nor the service gives an uncertainty range.
 
 <picture>
   <source media="(max-width: 680px)" srcset="assets/explainers/freight-obscur-narrow.png">
