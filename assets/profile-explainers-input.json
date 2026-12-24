@@ -6,7 +6,7 @@
       "id": "runtime",
       "title": "Heterogeneous Batch Runtime",
       "repository": "heterogeneous-batch-runtime",
-      "source_revision": "cd42a3f0039c5a66f489430baeeaf8888ee4f6ef",
+      "source_revision": "7e408869df15bccceac4c87d91a0a15dbeda5860",
       "source_paths": [
         "README.md",
         "docs/sycl-cuda-results.md"
@@ -184,7 +184,7 @@
       "id": "mcts",
       "title": "MCTS Combat Engine",
       "repository": "mcts-combat-engine",
-      "source_revision": "bb9a56fcdd9ce95d55bf9fbed8bfc11f17bcd8e3",
+      "source_revision": "04f6f43fbeb98593c3cff5b0a88c9885a962594d",
       "source_paths": [
         "docs/visual-example.md",
         "docs/visual-example-data.json"
@@ -309,7 +309,7 @@
       "id": "shipment",
       "title": "Shipment Exception Workspace",
       "repository": "shipment-exception-workspace",
-      "source_revision": "67d10a531371b1f37b8dfbb7d4ed4fa5bdd3093c",
+      "source_revision": "9bcdb1f8660968cf28926632f2d157591eb9f962",
       "source_paths": [
         "README.md",
         "docs/operator-walkthrough.md",
@@ -371,7 +371,7 @@
       "id": "adaptive",
       "title": "Adaptive Timing Engine",
       "repository": "adaptive-timing-engine",
-      "source_revision": "0e63441b6ce772244c507054bf9d10539ba4475a",
+      "source_revision": "7a62f6d0291ba062186691d1648f66b996a60700",
       "source_paths": [
         "docs/visual-example.md",
         "docs/visual-example-data.json",
