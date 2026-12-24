@@ -400,7 +400,7 @@
     {
       "section": "Shipment Exception Workspace",
       "repository": "shipment-exception-workspace",
-      "reviewed_head": "750823a2592ff658190ea96eb0c9dae5c8de8120",
+      "reviewed_head": "9e20ad5c8f53817b02b434d17beb6ba005a3e1d8",
       "paths": [
         "README.md",
         "docs/DESIGN.md",
@@ -413,9 +413,9 @@
       ],
       "pins": [
         {
-          "url": "https://github.com/T92T1914/shipment-exception-workspace/blob/750823a2592ff658190ea96eb0c9dae5c8de8120/README.md",
+          "url": "https://github.com/T92T1914/shipment-exception-workspace/blob/9e20ad5c8f53817b02b434d17beb6ba005a3e1d8/README.md",
           "kind": "blob",
-          "ref": "750823a2592ff658190ea96eb0c9dae5c8de8120",
+          "ref": "9e20ad5c8f53817b02b434d17beb6ba005a3e1d8",
           "path": "README.md"
         },
         {
