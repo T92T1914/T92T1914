@@ -178,7 +178,7 @@
           "sha256": "263c300db009a846ad1250e30222de7fefc20b48466212316963631c9b73556d"
         }
       },
-      "alt": "Unequal groups feed softmax weighted vector summaries. An empty group returns zeros, and a note says gradients reach values and scores."
+      "alt": "Unequal groups feed softmax weighted vector summaries. An empty group returns zeros, and the third card says gradients reach values and scores."
     },
     {
       "id": "mcts",
