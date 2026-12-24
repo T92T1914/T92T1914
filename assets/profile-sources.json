@@ -702,7 +702,7 @@
     {
       "id": "atlas",
       "repository": "tornado-atlas",
-      "reviewed_head": "ce7bf5f2223b6fee541b68150d2406b1eb92d74f",
+      "reviewed_head": "648b6bf70bdd25dc7f6a6c06a632aeffea7f775a",
       "paths": [
         "README.md",
         "docs/event-replay-packages.md",
