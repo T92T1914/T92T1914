@@ -675,7 +675,7 @@
     {
       "id": "ragged",
       "repository": "ragged-pool",
-      "reviewed_head": "ad4a26d0875b8afb30c31b323d11110951c6dda7",
+      "reviewed_head": "496ffb6fea0f9ec40ee199b2f546fcb9546bc762",
       "paths": [
         "README.md",
         "docs/contract.md"
@@ -693,7 +693,7 @@
     {
       "id": "solver",
       "repository": "exact-blackjack-solver",
-      "reviewed_head": "0cfd5047ef4816d6eac7c9bc509c7e3f4a347b6a",
+      "reviewed_head": "30114915eabba96d1b352c4eba1dff5c7062f1d4",
       "paths": [
         "docs/visual-example.md",
         "docs/visual-example-data.json"
@@ -702,7 +702,7 @@
     {
       "id": "atlas",
       "repository": "tornado-atlas",
-      "reviewed_head": "a4da5f9bd6ff63508ab3e08120c6a1cc4d38e708",
+      "reviewed_head": "ce7bf5f2223b6fee541b68150d2406b1eb92d74f",
       "paths": [
         "README.md",
         "docs/event-replay-packages.md",

@@ -141,7 +141,7 @@
       "id": "ragged",
       "title": "Ragged Pooling for PyTorch",
       "repository": "ragged-pool",
-      "source_revision": "ad4a26d0875b8afb30c31b323d11110951c6dda7",
+      "source_revision": "496ffb6fea0f9ec40ee199b2f546fcb9546bc762",
       "source_paths": [
         "README.md",
         "docs/contract.md"
@@ -227,7 +227,7 @@
       "id": "solver",
       "title": "Exact Blackjack Solver",
       "repository": "exact-blackjack-solver",
-      "source_revision": "0cfd5047ef4816d6eac7c9bc509c7e3f4a347b6a",
+      "source_revision": "30114915eabba96d1b352c4eba1dff5c7062f1d4",
       "source_paths": [
         "docs/visual-example.md",
         "docs/visual-example-data.json"
@@ -241,25 +241,25 @@
       "reused_artifacts": {
         "wide.png": {
           "repository": "exact-blackjack-solver",
-          "revision": "0cfd5047ef4816d6eac7c9bc509c7e3f4a347b6a",
+          "revision": "30114915eabba96d1b352c4eba1dff5c7062f1d4",
           "path": "docs/blackjack-composition-obscur-wide.png",
           "sha256": "a2467cbac69bca6554ad5c43e4e08c2c84d12e917c8fd65eae1eb4bd5c5ff54e"
         },
         "wide.svg": {
           "repository": "exact-blackjack-solver",
-          "revision": "0cfd5047ef4816d6eac7c9bc509c7e3f4a347b6a",
+          "revision": "30114915eabba96d1b352c4eba1dff5c7062f1d4",
           "path": "docs/blackjack-composition-obscur-wide.svg",
           "sha256": "8615856256d4e032db7ef6216b8d37982c0617355168aa822d466cf16be5a720"
         },
         "narrow.png": {
           "repository": "exact-blackjack-solver",
-          "revision": "0cfd5047ef4816d6eac7c9bc509c7e3f4a347b6a",
+          "revision": "30114915eabba96d1b352c4eba1dff5c7062f1d4",
           "path": "docs/blackjack-composition-obscur.png",
           "sha256": "6b76ddc8cd135d5606465f7d96d5b31c059a8eb0e1cc76e7e8dd98919d839b3a"
         },
         "narrow.svg": {
           "repository": "exact-blackjack-solver",
-          "revision": "0cfd5047ef4816d6eac7c9bc509c7e3f4a347b6a",
+          "revision": "30114915eabba96d1b352c4eba1dff5c7062f1d4",
           "path": "docs/blackjack-composition-obscur.svg",
           "sha256": "c45a1e6108d36f6e0201673c284ef2ce37f5437c8325125efceb4582176a5558"
         }
@@ -270,7 +270,7 @@
       "id": "atlas",
       "title": "Tornado Atlas",
       "repository": "tornado-atlas",
-      "source_revision": "a4da5f9bd6ff63508ab3e08120c6a1cc4d38e708",
+      "source_revision": "ce7bf5f2223b6fee541b68150d2406b1eb92d74f",
       "source_paths": [
         "README.md",
         "docs/event-replay-packages.md",
@@ -284,7 +284,7 @@
       "renderer": "project-specific",
       "figure_class": "conceptual mechanism",
       "data": {
-        "source": "README.md of tornado-atlas at a4da5f9, paragraphs on the atlas record count, the evidence dossiers and the seven accounts. docs/event-replay-packages.md and the README say Joplin has no reviewed replay, so the path replay is claimed for El Reno only.",
+        "source": "README.md of tornado-atlas at ce7bf5f, paragraphs on the atlas record count, the evidence dossiers and the seven accounts. docs/event-replay-packages.md and the README say Joplin has no reviewed replay, so the path replay is claimed for El Reno only.",
         "steps": [
           {
             "title": "1 Search the records",

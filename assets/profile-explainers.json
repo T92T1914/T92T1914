@@ -144,7 +144,7 @@
         "id": "ragged",
         "title": "Ragged Pooling for PyTorch",
         "repository": "ragged-pool",
-        "source_revision": "ad4a26d0875b8afb30c31b323d11110951c6dda7",
+        "source_revision": "496ffb6fea0f9ec40ee199b2f546fcb9546bc762",
         "source_paths": [
           "README.md",
           "docs/contract.md"
@@ -230,7 +230,7 @@
         "id": "solver",
         "title": "Exact Blackjack Solver",
         "repository": "exact-blackjack-solver",
-        "source_revision": "0cfd5047ef4816d6eac7c9bc509c7e3f4a347b6a",
+        "source_revision": "30114915eabba96d1b352c4eba1dff5c7062f1d4",
         "source_paths": [
           "docs/visual-example.md",
           "docs/visual-example-data.json"
@@ -244,25 +244,25 @@
         "reused_artifacts": {
           "wide.png": {
             "repository": "exact-blackjack-solver",
-            "revision": "0cfd5047ef4816d6eac7c9bc509c7e3f4a347b6a",
+            "revision": "30114915eabba96d1b352c4eba1dff5c7062f1d4",
             "path": "docs/blackjack-composition-obscur-wide.png",
             "sha256": "a2467cbac69bca6554ad5c43e4e08c2c84d12e917c8fd65eae1eb4bd5c5ff54e"
           },
           "wide.svg": {
             "repository": "exact-blackjack-solver",
-            "revision": "0cfd5047ef4816d6eac7c9bc509c7e3f4a347b6a",
+            "revision": "30114915eabba96d1b352c4eba1dff5c7062f1d4",
             "path": "docs/blackjack-composition-obscur-wide.svg",
             "sha256": "8615856256d4e032db7ef6216b8d37982c0617355168aa822d466cf16be5a720"
           },
           "narrow.png": {
             "repository": "exact-blackjack-solver",
-            "revision": "0cfd5047ef4816d6eac7c9bc509c7e3f4a347b6a",
+            "revision": "30114915eabba96d1b352c4eba1dff5c7062f1d4",
             "path": "docs/blackjack-composition-obscur.png",
             "sha256": "6b76ddc8cd135d5606465f7d96d5b31c059a8eb0e1cc76e7e8dd98919d839b3a"
           },
           "narrow.svg": {
             "repository": "exact-blackjack-solver",
-            "revision": "0cfd5047ef4816d6eac7c9bc509c7e3f4a347b6a",
+            "revision": "30114915eabba96d1b352c4eba1dff5c7062f1d4",
             "path": "docs/blackjack-composition-obscur.svg",
             "sha256": "c45a1e6108d36f6e0201673c284ef2ce37f5437c8325125efceb4582176a5558"
           }
@@ -273,7 +273,7 @@
         "id": "atlas",
         "title": "Tornado Atlas",
         "repository": "tornado-atlas",
-        "source_revision": "a4da5f9bd6ff63508ab3e08120c6a1cc4d38e708",
+        "source_revision": "ce7bf5f2223b6fee541b68150d2406b1eb92d74f",
         "source_paths": [
           "README.md",
           "docs/event-replay-packages.md",
@@ -287,7 +287,7 @@
         "renderer": "project-specific",
         "figure_class": "conceptual mechanism",
         "data": {
-          "source": "README.md of tornado-atlas at a4da5f9, paragraphs on the atlas record count, the evidence dossiers and the seven accounts. docs/event-replay-packages.md and the README say Joplin has no reviewed replay, so the path replay is claimed for El Reno only.",
+          "source": "README.md of tornado-atlas at ce7bf5f, paragraphs on the atlas record count, the evidence dossiers and the seven accounts. docs/event-replay-packages.md and the README say Joplin has no reviewed replay, so the path replay is claimed for El Reno only.",
           "steps": [
             {
               "title": "1 Search the records",
@@ -1483,13 +1483,13 @@
         "provenance": {
           "wide.png": {
             "repository": "exact-blackjack-solver",
-            "revision": "0cfd5047ef4816d6eac7c9bc509c7e3f4a347b6a",
+            "revision": "30114915eabba96d1b352c4eba1dff5c7062f1d4",
             "path": "docs/blackjack-composition-obscur-wide.png",
             "sha256": "a2467cbac69bca6554ad5c43e4e08c2c84d12e917c8fd65eae1eb4bd5c5ff54e"
           },
           "wide.svg": {
             "repository": "exact-blackjack-solver",
-            "revision": "0cfd5047ef4816d6eac7c9bc509c7e3f4a347b6a",
+            "revision": "30114915eabba96d1b352c4eba1dff5c7062f1d4",
             "path": "docs/blackjack-composition-obscur-wide.svg",
             "sha256": "8615856256d4e032db7ef6216b8d37982c0617355168aa822d466cf16be5a720"
           }
@@ -1504,13 +1504,13 @@
         "provenance": {
           "narrow.png": {
             "repository": "exact-blackjack-solver",
-            "revision": "0cfd5047ef4816d6eac7c9bc509c7e3f4a347b6a",
+            "revision": "30114915eabba96d1b352c4eba1dff5c7062f1d4",
             "path": "docs/blackjack-composition-obscur.png",
             "sha256": "6b76ddc8cd135d5606465f7d96d5b31c059a8eb0e1cc76e7e8dd98919d839b3a"
           },
           "narrow.svg": {
             "repository": "exact-blackjack-solver",
-            "revision": "0cfd5047ef4816d6eac7c9bc509c7e3f4a347b6a",
+            "revision": "30114915eabba96d1b352c4eba1dff5c7062f1d4",
             "path": "docs/blackjack-composition-obscur.svg",
             "sha256": "c45a1e6108d36f6e0201673c284ef2ce37f5437c8325125efceb4582176a5558"
           }
@@ -3762,7 +3762,7 @@
     "fonttools": "4.63.0"
   },
   "inputs_sha256_lf": {
-    "assets/profile-explainers-input.json": "98a8de8a1f82690b7da9a8f2215dd452179a0f8f9f8533740f9300e1f9f97f52",
+    "assets/profile-explainers-input.json": "b0046dcd70d5424c5af836564101b14a8f454d49693e724b9ad1841655f7d2a3",
     "assets/profile-figure-tokens.json": "771f4e631191c42775c6a458a56f996ac0a947b70feb523e1f7a0a62076fc047",
     "scripts/render_project_explainers.py": "fc251bb957f83a0a4ad778375734b824d28720b1569a7450c56dd6326e108b10",
     "scripts/profile_mechanisms.py": "9f77009ac5f8477da145676bd9e64ef35c599a256f62258ad5a8da374e0840f0",
@@ -3785,10 +3785,10 @@
     "assets/explainers/solver-obscur-wide.svg": "8615856256d4e032db7ef6216b8d37982c0617355168aa822d466cf16be5a720",
     "assets/explainers/solver-obscur-narrow.png": "6b76ddc8cd135d5606465f7d96d5b31c059a8eb0e1cc76e7e8dd98919d839b3a",
     "assets/explainers/solver-obscur-narrow.svg": "c45a1e6108d36f6e0201673c284ef2ce37f5437c8325125efceb4582176a5558",
-    "assets/explainers/atlas-obscur-wide.png": "ef2a97a0b21de0a48c5af1073517d39fe85cd419dfc782a4c93d6afb96858540",
-    "assets/explainers/atlas-obscur-wide.svg": "8488222196284765b17595f37601b88ff53e8e809314f96ebbbe6b13677d0fe6",
-    "assets/explainers/atlas-obscur-narrow.png": "94cb85e8eb7cbc9d259950bb1f3875c57bd989564eee213a526900c5b2f2d282",
-    "assets/explainers/atlas-obscur-narrow.svg": "749790fc58adfd878a020898a7c33cbf69308fc35cd7b117d4bb9c7129736b2d",
+    "assets/explainers/atlas-obscur-wide.png": "0c971f8ca38772beb9619b6689090f51458f19c8b13a2bf945c87a31450fe627",
+    "assets/explainers/atlas-obscur-wide.svg": "444850fbaefe0fb2f784b1ed957d174e66a066d58ba05ddac4ef5a33979dd0d3",
+    "assets/explainers/atlas-obscur-narrow.png": "33e87b89d7d610f10ea32fba18320a6c0ea19e2f2bb5e4c11d6efb93fec724f6",
+    "assets/explainers/atlas-obscur-narrow.svg": "c19e381a7a48e4e7cbe51a1a72ab704408bea3b75239199189a286bff079dad1",
     "assets/explainers/shipment-obscur-wide.png": "e5ff2eec94b3c97bfe7f146bbed53ec24fe52472b369b88cdbc069e7dfb1827b",
     "assets/explainers/shipment-obscur-wide.svg": "b2427fb2a73f8f0438a8e2c8ff036dd402be4b6a895465dd61cf98d89b18f89c",
     "assets/explainers/shipment-obscur-narrow.png": "6c0b55256b4ffd6aa7664d6b6ebe10b01459f3c4b1168be900e72e3726167755",
