@@ -299,7 +299,7 @@
     {
       "section": "Exact Blackjack Solver",
       "repository": "exact-blackjack-solver",
-      "reviewed_head": "f9ddc653be15124f27b39f8f2c8e9d4460d24409",
+      "reviewed_head": "0cfd5047ef4816d6eac7c9bc509c7e3f4a347b6a",
       "paths": [
         "README.md",
         "docs/ace-terminal-reuse.md",
@@ -313,9 +313,9 @@
       ],
       "pins": [
         {
-          "url": "https://github.com/T92T1914/exact-blackjack-solver/blob/7cd97b5d686089a429b7c31dd610b3f7a034ede5/README.md",
+          "url": "https://github.com/T92T1914/exact-blackjack-solver/blob/0cfd5047ef4816d6eac7c9bc509c7e3f4a347b6a/README.md",
           "kind": "blob",
-          "ref": "7cd97b5d686089a429b7c31dd610b3f7a034ede5",
+          "ref": "0cfd5047ef4816d6eac7c9bc509c7e3f4a347b6a",
           "path": "README.md"
         },
         {
@@ -325,9 +325,9 @@
           "path": "docs/bounded-resplit-calculation.md"
         },
         {
-          "url": "https://github.com/T92T1914/exact-blackjack-solver/blob/f9ddc653be15124f27b39f8f2c8e9d4460d24409/docs/compiled-core.md",
+          "url": "https://github.com/T92T1914/exact-blackjack-solver/blob/0cfd5047ef4816d6eac7c9bc509c7e3f4a347b6a/docs/compiled-core.md",
           "kind": "blob",
-          "ref": "f9ddc653be15124f27b39f8f2c8e9d4460d24409",
+          "ref": "0cfd5047ef4816d6eac7c9bc509c7e3f4a347b6a",
           "path": "docs/compiled-core.md"
         },
         {
@@ -343,33 +343,33 @@
           "path": "docs/ace-terminal-reuse.md"
         },
         {
-          "url": "https://github.com/T92T1914/exact-blackjack-solver/blob/7cd97b5d686089a429b7c31dd610b3f7a034ede5/docs/visual-example.md",
+          "url": "https://github.com/T92T1914/exact-blackjack-solver/blob/0cfd5047ef4816d6eac7c9bc509c7e3f4a347b6a/docs/visual-example.md",
           "kind": "blob",
-          "ref": "7cd97b5d686089a429b7c31dd610b3f7a034ede5",
+          "ref": "0cfd5047ef4816d6eac7c9bc509c7e3f4a347b6a",
           "path": "docs/visual-example.md"
         },
         {
-          "url": "https://raw.githubusercontent.com/T92T1914/exact-blackjack-solver/7cd97b5d686089a429b7c31dd610b3f7a034ede5/docs/blackjack-composition-obscur-wide.png",
+          "url": "https://raw.githubusercontent.com/T92T1914/exact-blackjack-solver/0cfd5047ef4816d6eac7c9bc509c7e3f4a347b6a/docs/blackjack-composition-obscur-wide.png",
           "kind": "raw",
-          "ref": "7cd97b5d686089a429b7c31dd610b3f7a034ede5",
+          "ref": "0cfd5047ef4816d6eac7c9bc509c7e3f4a347b6a",
           "path": "docs/blackjack-composition-obscur-wide.png"
         },
         {
-          "url": "https://raw.githubusercontent.com/T92T1914/exact-blackjack-solver/7cd97b5d686089a429b7c31dd610b3f7a034ede5/docs/blackjack-composition-clair-wide.png",
+          "url": "https://raw.githubusercontent.com/T92T1914/exact-blackjack-solver/0cfd5047ef4816d6eac7c9bc509c7e3f4a347b6a/docs/blackjack-composition-clair-wide.png",
           "kind": "raw",
-          "ref": "7cd97b5d686089a429b7c31dd610b3f7a034ede5",
+          "ref": "0cfd5047ef4816d6eac7c9bc509c7e3f4a347b6a",
           "path": "docs/blackjack-composition-clair-wide.png"
         },
         {
-          "url": "https://raw.githubusercontent.com/T92T1914/exact-blackjack-solver/7cd97b5d686089a429b7c31dd610b3f7a034ede5/docs/blackjack-composition-obscur.png",
+          "url": "https://raw.githubusercontent.com/T92T1914/exact-blackjack-solver/0cfd5047ef4816d6eac7c9bc509c7e3f4a347b6a/docs/blackjack-composition-obscur.png",
           "kind": "raw",
-          "ref": "7cd97b5d686089a429b7c31dd610b3f7a034ede5",
+          "ref": "0cfd5047ef4816d6eac7c9bc509c7e3f4a347b6a",
           "path": "docs/blackjack-composition-obscur.png"
         },
         {
-          "url": "https://raw.githubusercontent.com/T92T1914/exact-blackjack-solver/7cd97b5d686089a429b7c31dd610b3f7a034ede5/docs/blackjack-composition-clair.png",
+          "url": "https://raw.githubusercontent.com/T92T1914/exact-blackjack-solver/0cfd5047ef4816d6eac7c9bc509c7e3f4a347b6a/docs/blackjack-composition-clair.png",
           "kind": "raw",
-          "ref": "7cd97b5d686089a429b7c31dd610b3f7a034ede5",
+          "ref": "0cfd5047ef4816d6eac7c9bc509c7e3f4a347b6a",
           "path": "docs/blackjack-composition-clair.png"
         }
       ]
