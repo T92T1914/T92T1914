@@ -31,7 +31,7 @@ opportunities, especially work involving C++, Python, research tools and softwar
 
 My main systems project is a C++20 runtime that compares three numerical workloads across CPU and GPU execution.
 In its optional image classifier, [batching](https://github.com/T92T1914/heterogeneous-batch-runtime/blob/5d51afd321fc56e1e316ec3ce202d03cd6279146/docs/batching-results.md) reduced complete request cost for two and eight images within each provider, but the CPU stayed faster in every tested batch and the one image CPU result was inconclusive.
-[Project README](https://github.com/T92T1914/heterogeneous-batch-runtime/blob/fb1b5e4b130253cd7c7f6eebf4dc798ec0682bdc/README.md)
+[Project README](https://github.com/T92T1914/heterogeneous-batch-runtime/blob/0d1e7d66ad3fcaa15878968289d19b77bc000d0b/README.md)
 
 The runtime has scalar, optimized CPU and optional
 CUDA paths. Installed consumers can discover compiled backends without confusing
@@ -451,8 +451,8 @@ version 4. This conceptual explanation follows the installed walkthrough.
 ### Freight Forecast
 
 My logistics background is the starting point for [Freight Forecast](https://github.com/T92T1914/freight-forecast), which forecasts monthly shipment volume on seeded synthetic data and serves the forecasts as a containerized API.
-On 24 held out synthetic months the model's mean absolute error is 226 moves per month against 327 for the seasonal baseline, while a separate study on real index data favors the last observation over the fitted model.
-[Project README](https://github.com/T92T1914/freight-forecast/blob/9bc8e84dad7b1a8d9f6b910f2fa81c001e98742e/README.md)
+On 24 held out synthetic months the model's mean absolute error is 226 moves per month against 327 for the same month last year, while a separate study on real index data favors the last observation over the fitted model.
+[Project README](https://github.com/T92T1914/freight-forecast/blob/88c935f9d5719ada0d81195fd6f5b9ff526cb812/README.md)
 
 The project connects
 chronological evaluation to a FastAPI service, containers and monitoring.
@@ -467,7 +467,7 @@ slightly kinder to the model than real time would be. All 72 starting versions a
 month being forecast had ended, so this is not a month of notice. In 8 of them
 the target month was already there, and the replay dropped it before
 forecasting. A later
-[comparison](https://github.com/T92T1914/freight-forecast/blob/9bc8e84dad7b1a8d9f6b910f2fa81c001e98742e/docs/forecast-comparison.md),
+[comparison](https://github.com/T92T1914/freight-forecast/blob/88c935f9d5719ada0d81195fd6f5b9ff526cb812/docs/forecast-comparison.md),
 planned after I knew the average errors, could not clearly tell that first
 release gap apart from noise. Only one of its two paired tests flagged it on
 absolute error and neither did on squared error, although a second method in the
@@ -475,8 +475,12 @@ same report kept only the last observation under both, and only narrowly.
 Against the latest values both paired tests flagged the gap under both measures.
 The forecast ledger separates issuance, source revisions and corrections. Its
 public example contains no real issued forecast. I issued the first real record
-on November 16, 2026, for December 2026, and nothing is scored until the
-February 2027 release.
+on November 16, 2026, for December 2026, and a second, targeting January 2027,
+on December 16. Nothing is scored until the February 2027 release.
+A [three step report](https://github.com/T92T1914/freight-forecast/blob/88c935f9d5719ada0d81195fd6f5b9ff526cb812/docs/horizon-evaluation.md)
+tests the outlook at the horizon the ledger publishes. On first releases the last
+observation misses by 2.282 index points at three steps, against 1.551 at one,
+and the ledger records and the service still carry no range.
 
 <picture>
   <source media="(max-width: 680px)" srcset="assets/explainers/freight-obscur-narrow.png">
@@ -487,20 +491,20 @@ Earlier observations supply the features and later months test the predictions.
 This conceptual route keeps the synthetic series separate from the BTS index,
 where the simpler last observation baseline won.
 [Explore the project](https://t92t1914.github.io/freight-forecast/) ·
-[Read the real time replay](https://github.com/T92T1914/freight-forecast/blob/9bc8e84dad7b1a8d9f6b910f2fa81c001e98742e/docs/real-time-evaluation.md) ·
+[Read the real time replay](https://github.com/T92T1914/freight-forecast/blob/88c935f9d5719ada0d81195fd6f5b9ff526cb812/docs/real-time-evaluation.md) ·
 [Source and limits](PROFILE_EXPLAINERS.md) ·
 [Full size infographic](assets/explainers/freight-obscur-wide.png)
 
 <details>
 <summary>Open the retained synthetic forecast figure and appearance alternatives</summary>
 
-<a href="https://github.com/T92T1914/freight-forecast/blob/c0fec6035e8b93609b422d692b6a4a975d0d6707/docs/visual-example.md">
+<a href="https://github.com/T92T1914/freight-forecast/blob/88c935f9d5719ada0d81195fd6f5b9ff526cb812/docs/visual-example.md">
   <picture>
-    <source media="(min-width: 1024px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/T92T1914/freight-forecast/c0fec6035e8b93609b422d692b6a4a975d0d6707/docs/freight-forecast-obscur-wide.png">
-    <source media="(min-width: 1024px) and (prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/T92T1914/freight-forecast/c0fec6035e8b93609b422d692b6a4a975d0d6707/docs/freight-forecast-clair-wide.png">
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/T92T1914/freight-forecast/c0fec6035e8b93609b422d692b6a4a975d0d6707/docs/freight-forecast-obscur.png">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/T92T1914/freight-forecast/c0fec6035e8b93609b422d692b6a4a975d0d6707/docs/freight-forecast-clair.png">
-    <img src="https://raw.githubusercontent.com/T92T1914/freight-forecast/c0fec6035e8b93609b422d692b6a4a975d0d6707/docs/freight-forecast-clair.png" alt="Recorded synthetic shipments over 24 test months. Model mean absolute error is 226 moves per month versus 327 for the seasonal baseline. Each prediction uses prior observations." width="900">
+    <source media="(min-width: 1024px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/T92T1914/freight-forecast/88c935f9d5719ada0d81195fd6f5b9ff526cb812/docs/freight-forecast-obscur-wide.png">
+    <source media="(min-width: 1024px) and (prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/T92T1914/freight-forecast/88c935f9d5719ada0d81195fd6f5b9ff526cb812/docs/freight-forecast-clair-wide.png">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/T92T1914/freight-forecast/88c935f9d5719ada0d81195fd6f5b9ff526cb812/docs/freight-forecast-obscur.png">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/T92T1914/freight-forecast/88c935f9d5719ada0d81195fd6f5b9ff526cb812/docs/freight-forecast-clair.png">
+    <img src="https://raw.githubusercontent.com/T92T1914/freight-forecast/88c935f9d5719ada0d81195fd6f5b9ff526cb812/docs/freight-forecast-clair.png" alt="Recorded synthetic shipments over 24 test months. Model mean absolute error is 226 moves per month versus 327 for the same month last year. Each prediction uses prior observations." width="900">
   </picture>
 </a>
 
@@ -510,7 +514,10 @@ where the simpler last observation baseline won.
 
 [Adaptive Timing Engine](https://github.com/T92T1914/adaptive-timing-engine) records the completion of an older calculation whose input has changed, without letting it replace the current answer.
 In a gated worker experiment, 101 requests led to two calculations, with 99 waiting requests replaced and one obsolete result rejected.
-[Project README](https://github.com/T92T1914/adaptive-timing-engine/blob/689fe2166e0e6f7fd0ced16f752341aed72c2db4/README.md)
+[Project README](https://github.com/T92T1914/adaptive-timing-engine/blob/68f5815b09c7515d52cc1dbc4028a68878d8a8ec/README.md)
+
+I use it to study what happens when new work arrives before the old calculation
+finishes.
 
 An
 [installed consumer](https://github.com/T92T1914/adaptive-timing-engine/blob/9cadd27c8c72f07c371c54525671c0254a160f20/docs/revision-file.md)
