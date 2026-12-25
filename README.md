@@ -335,14 +335,21 @@ are separate from the original approximate split route.
 
 Tornado Atlas is an interactive museum of historical tornadoes built around source records, documented paths, footage and the questions those records leave open.
 It holds 80,318 NOAA source records for US years 1950 through 2025 with a first detailed exhibit on El Reno, while historically registered 3D storm reconstructions are still ahead.
-[Project README](https://github.com/T92T1914/tornado-atlas/blob/13ad173ff99fea6c13f2f3205792edfca18bbe60/README.md)
+[Project README](https://github.com/T92T1914/tornado-atlas/blob/ce7bf5f2223b6fee541b68150d2406b1eb92d74f/README.md)
 
-I have always been interested in tornadoes. I wanted a way to study where they
-went, what was documented and what we can actually say about how they looked.
+I have always been interested in tornadoes. I wanted a place where I could look
+up a storm, follow where it went, see the evidence behind its history, and
+eventually explore a reconstruction of what it looked like. This project is how I
+am starting to build that. I am starting with the most infamous storms and
+working outward.
+
 Atlas combines a searchable NOAA record collection with seven historical accounts:
 El Reno, Joplin, Blackwell, Tuscaloosa and Birmingham, Newcastle and Moore,
 Udall, and Greensburg. Maps, photographs and evidence dossiers connect
-observations to their sources.
+observations to their sources. Separate browsers hold 2,914 cases of the Japan
+Meteorological Agency from 1961 to 2026, 1,577 of them classified as tornadoes,
+and 738 mainland China cases from 2003 to 2019. These are counts of source
+records as of December 2026, not of unique storms.
 
 In the two short periods where a visible funnel width is reported, the El Reno
 replay draws an estimated funnel surface in place of its illustration. It comes
