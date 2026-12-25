@@ -377,16 +377,16 @@
     {
       "section": "Tornado Atlas",
       "repository": "tornado-atlas",
-      "reviewed_head": "ce7bf5f2223b6fee541b68150d2406b1eb92d74f",
+      "reviewed_head": "ace00af04e5665f4f7dfac50a0abc785e04d93cf",
       "paths": [
         "README.md",
         "docs/el-reno-funnel-estimate.md"
       ],
       "pins": [
         {
-          "url": "https://github.com/T92T1914/tornado-atlas/blob/ce7bf5f2223b6fee541b68150d2406b1eb92d74f/README.md",
+          "url": "https://github.com/T92T1914/tornado-atlas/blob/ace00af04e5665f4f7dfac50a0abc785e04d93cf/README.md",
           "kind": "blob",
-          "ref": "ce7bf5f2223b6fee541b68150d2406b1eb92d74f",
+          "ref": "ace00af04e5665f4f7dfac50a0abc785e04d93cf",
           "path": "README.md"
         },
         {
