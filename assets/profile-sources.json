@@ -673,7 +673,7 @@
     {
       "id": "runtime",
       "repository": "heterogeneous-batch-runtime",
-      "reviewed_head": "0037bbe721e7c778b502e553ba4be70e7bf959c7",
+      "reviewed_head": "538697c8f62a7c1568bfd91863a418625ce7518d",
       "paths": [
         "README.md",
         "docs/sycl-cuda-results.md"

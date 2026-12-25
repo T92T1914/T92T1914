@@ -9,7 +9,7 @@
         "id": "runtime",
         "title": "Heterogeneous Batch Runtime",
         "repository": "heterogeneous-batch-runtime",
-        "source_revision": "0037bbe721e7c778b502e553ba4be70e7bf959c7",
+        "source_revision": "538697c8f62a7c1568bfd91863a418625ce7518d",
         "source_paths": [
           "README.md",
           "docs/sycl-cuda-results.md"
@@ -3762,17 +3762,17 @@
     "fonttools": "4.63.0"
   },
   "inputs_sha256_lf": {
-    "assets/profile-explainers-input.json": "0f4997995c5b13e4e901e5cd683ae8dd763562744cce8ac089ddc9d43e3ab9f9",
+    "assets/profile-explainers-input.json": "58e5591fc62f50facd9f0a9d0afab1cb5effb35947a12cfaf59ce4bba0aa56f2",
     "assets/profile-figure-tokens.json": "771f4e631191c42775c6a458a56f996ac0a947b70feb523e1f7a0a62076fc047",
     "scripts/render_project_explainers.py": "fc251bb957f83a0a4ad778375734b824d28720b1569a7450c56dd6326e108b10",
     "scripts/profile_mechanisms.py": "9f77009ac5f8477da145676bd9e64ef35c599a256f62258ad5a8da374e0840f0",
     "requirements-figures.txt": "3bc78c01a3305d85d889b7ae16b9022a5dc38e5fd705ab1aec26b7cd00988024"
   },
   "outputs_sha256": {
-    "assets/explainers/runtime-obscur-wide.png": "43b911c8980502760e259ca2b14f7e12dc8f8eeae6aedeca4adc13ab8bc0cba6",
-    "assets/explainers/runtime-obscur-wide.svg": "17740aa9f31323642992900a2490464f11536c335ee9d05417c930ab4741f0dd",
-    "assets/explainers/runtime-obscur-narrow.png": "f2d4287cb6563e12b98eaa534f07648397da4916d3caa77a7c0f536ee48f35e9",
-    "assets/explainers/runtime-obscur-narrow.svg": "57cb542450aa8951fd05b5013837c9f97ddb6e88cb01ccd101677a8b20a5dd6e",
+    "assets/explainers/runtime-obscur-wide.png": "ca9cb3dfbc46b3e294f4dff81a640d247cf90b0571d8ac7a40b32e65a079ddc8",
+    "assets/explainers/runtime-obscur-wide.svg": "a100a1a7a7f586fe153a514f3338a4f45c8e5f60a30be2004d4aec035c06fd8d",
+    "assets/explainers/runtime-obscur-narrow.png": "2cc6b590b92fd2a18c7237b2bcaf68a091b5713f37fa5b2c91cfcb4378f40007",
+    "assets/explainers/runtime-obscur-narrow.svg": "31e4d6c55552a4696abbc87997ba6e0c270b35ecd3832ce506018d6f8eacdd85",
     "assets/explainers/ragged-obscur-wide.png": "326819856e97d9489970a70eb7625b270e0dd6847088945c51c4b2650dc183eb",
     "assets/explainers/ragged-obscur-wide.svg": "9b6189fb2b1717181fa68ffaa35925c0164d2fd4f13b9fecb9f42848428d1e95",
     "assets/explainers/ragged-obscur-narrow.png": "60265dca1630e7821cdee39f380a857e81f18cf91c7ebd1fa827c38edc4d8d8a",

@@ -6,7 +6,7 @@
       "id": "runtime",
       "title": "Heterogeneous Batch Runtime",
       "repository": "heterogeneous-batch-runtime",
-      "source_revision": "0037bbe721e7c778b502e553ba4be70e7bf959c7",
+      "source_revision": "538697c8f62a7c1568bfd91863a418625ce7518d",
       "source_paths": [
         "README.md",
         "docs/sycl-cuda-results.md"
