@@ -7,7 +7,7 @@
     {
       "section": "Heterogeneous Batch Runtime",
       "repository": "heterogeneous-batch-runtime",
-      "reviewed_head": "0d1e7d66ad3fcaa15878968289d19b77bc000d0b",
+      "reviewed_head": "0037bbe721e7c778b502e553ba4be70e7bf959c7",
       "paths": [
         "README.md",
         "docs/backend-discovery.md",
@@ -28,9 +28,9 @@
           "path": "docs/batching-results.md"
         },
         {
-          "url": "https://github.com/T92T1914/heterogeneous-batch-runtime/blob/0d1e7d66ad3fcaa15878968289d19b77bc000d0b/README.md",
+          "url": "https://github.com/T92T1914/heterogeneous-batch-runtime/blob/0037bbe721e7c778b502e553ba4be70e7bf959c7/README.md",
           "kind": "blob",
-          "ref": "0d1e7d66ad3fcaa15878968289d19b77bc000d0b",
+          "ref": "0037bbe721e7c778b502e553ba4be70e7bf959c7",
           "path": "README.md"
         },
         {
@@ -86,7 +86,7 @@
     {
       "section": "Ragged Pooling for PyTorch",
       "repository": "ragged-pool",
-      "reviewed_head": "496ffb6fea0f9ec40ee199b2f546fcb9546bc762",
+      "reviewed_head": "5dc129e50398b7edc47463542dc9d8689e17f225",
       "paths": [
         "README.md",
         "cuda/COMPLETE_CALL.md",
@@ -106,9 +106,9 @@
       ],
       "pins": [
         {
-          "url": "https://github.com/T92T1914/ragged-pool/blob/496ffb6fea0f9ec40ee199b2f546fcb9546bc762/README.md",
+          "url": "https://github.com/T92T1914/ragged-pool/blob/5dc129e50398b7edc47463542dc9d8689e17f225/README.md",
           "kind": "blob",
-          "ref": "496ffb6fea0f9ec40ee199b2f546fcb9546bc762",
+          "ref": "5dc129e50398b7edc47463542dc9d8689e17f225",
           "path": "README.md"
         },
         {
@@ -130,9 +130,9 @@
           "path": "docs/releases/v0.2.0.md"
         },
         {
-          "url": "https://github.com/T92T1914/ragged-pool/blob/496ffb6fea0f9ec40ee199b2f546fcb9546bc762/cuda/COMPLETE_CALL.md",
+          "url": "https://github.com/T92T1914/ragged-pool/blob/5dc129e50398b7edc47463542dc9d8689e17f225/cuda/COMPLETE_CALL.md",
           "kind": "blob",
-          "ref": "496ffb6fea0f9ec40ee199b2f546fcb9546bc762",
+          "ref": "5dc129e50398b7edc47463542dc9d8689e17f225",
           "path": "cuda/COMPLETE_CALL.md"
         },
         {
@@ -206,7 +206,7 @@
     {
       "section": "MCTS Combat Engine",
       "repository": "mcts-combat-engine",
-      "reviewed_head": "1e01e6a0f0426d2498116270a39e7abc4c37e47a",
+      "reviewed_head": "04f6f43fbeb98593c3cff5b0a88c9885a962594d",
       "paths": [
         "README.md",
         "docs/encounter-outcomes.md",
@@ -223,9 +223,9 @@
       ],
       "pins": [
         {
-          "url": "https://github.com/T92T1914/mcts-combat-engine/blob/1e01e6a0f0426d2498116270a39e7abc4c37e47a/README.md",
+          "url": "https://github.com/T92T1914/mcts-combat-engine/blob/04f6f43fbeb98593c3cff5b0a88c9885a962594d/README.md",
           "kind": "blob",
-          "ref": "1e01e6a0f0426d2498116270a39e7abc4c37e47a",
+          "ref": "04f6f43fbeb98593c3cff5b0a88c9885a962594d",
           "path": "README.md"
         },
         {
@@ -235,9 +235,9 @@
           "path": "docs/linux-managed-episode.md"
         },
         {
-          "url": "https://github.com/T92T1914/mcts-combat-engine/blob/1e01e6a0f0426d2498116270a39e7abc4c37e47a/docs/endgame-values.md",
+          "url": "https://github.com/T92T1914/mcts-combat-engine/blob/04f6f43fbeb98593c3cff5b0a88c9885a962594d/docs/endgame-values.md",
           "kind": "blob",
-          "ref": "1e01e6a0f0426d2498116270a39e7abc4c37e47a",
+          "ref": "04f6f43fbeb98593c3cff5b0a88c9885a962594d",
           "path": "docs/endgame-values.md"
         },
         {
@@ -299,7 +299,7 @@
     {
       "section": "Exact Blackjack Solver",
       "repository": "exact-blackjack-solver",
-      "reviewed_head": "30114915eabba96d1b352c4eba1dff5c7062f1d4",
+      "reviewed_head": "7b25bb57c871fac2fdb2c66a35dea62cb048025c",
       "paths": [
         "README.md",
         "docs/ace-terminal-reuse.md",
@@ -313,9 +313,9 @@
       ],
       "pins": [
         {
-          "url": "https://github.com/T92T1914/exact-blackjack-solver/blob/30114915eabba96d1b352c4eba1dff5c7062f1d4/README.md",
+          "url": "https://github.com/T92T1914/exact-blackjack-solver/blob/7b25bb57c871fac2fdb2c66a35dea62cb048025c/README.md",
           "kind": "blob",
-          "ref": "30114915eabba96d1b352c4eba1dff5c7062f1d4",
+          "ref": "7b25bb57c871fac2fdb2c66a35dea62cb048025c",
           "path": "README.md"
         },
         {
@@ -325,9 +325,9 @@
           "path": "docs/bounded-resplit-calculation.md"
         },
         {
-          "url": "https://github.com/T92T1914/exact-blackjack-solver/blob/30114915eabba96d1b352c4eba1dff5c7062f1d4/docs/compiled-core.md",
+          "url": "https://github.com/T92T1914/exact-blackjack-solver/blob/7b25bb57c871fac2fdb2c66a35dea62cb048025c/docs/compiled-core.md",
           "kind": "blob",
-          "ref": "30114915eabba96d1b352c4eba1dff5c7062f1d4",
+          "ref": "7b25bb57c871fac2fdb2c66a35dea62cb048025c",
           "path": "docs/compiled-core.md"
         },
         {
@@ -343,33 +343,33 @@
           "path": "docs/ace-terminal-reuse.md"
         },
         {
-          "url": "https://github.com/T92T1914/exact-blackjack-solver/blob/30114915eabba96d1b352c4eba1dff5c7062f1d4/docs/visual-example.md",
+          "url": "https://github.com/T92T1914/exact-blackjack-solver/blob/7b25bb57c871fac2fdb2c66a35dea62cb048025c/docs/visual-example.md",
           "kind": "blob",
-          "ref": "30114915eabba96d1b352c4eba1dff5c7062f1d4",
+          "ref": "7b25bb57c871fac2fdb2c66a35dea62cb048025c",
           "path": "docs/visual-example.md"
         },
         {
-          "url": "https://raw.githubusercontent.com/T92T1914/exact-blackjack-solver/30114915eabba96d1b352c4eba1dff5c7062f1d4/docs/blackjack-composition-obscur-wide.png",
+          "url": "https://raw.githubusercontent.com/T92T1914/exact-blackjack-solver/7b25bb57c871fac2fdb2c66a35dea62cb048025c/docs/blackjack-composition-obscur-wide.png",
           "kind": "raw",
-          "ref": "30114915eabba96d1b352c4eba1dff5c7062f1d4",
+          "ref": "7b25bb57c871fac2fdb2c66a35dea62cb048025c",
           "path": "docs/blackjack-composition-obscur-wide.png"
         },
         {
-          "url": "https://raw.githubusercontent.com/T92T1914/exact-blackjack-solver/30114915eabba96d1b352c4eba1dff5c7062f1d4/docs/blackjack-composition-clair-wide.png",
+          "url": "https://raw.githubusercontent.com/T92T1914/exact-blackjack-solver/7b25bb57c871fac2fdb2c66a35dea62cb048025c/docs/blackjack-composition-clair-wide.png",
           "kind": "raw",
-          "ref": "30114915eabba96d1b352c4eba1dff5c7062f1d4",
+          "ref": "7b25bb57c871fac2fdb2c66a35dea62cb048025c",
           "path": "docs/blackjack-composition-clair-wide.png"
         },
         {
-          "url": "https://raw.githubusercontent.com/T92T1914/exact-blackjack-solver/30114915eabba96d1b352c4eba1dff5c7062f1d4/docs/blackjack-composition-obscur.png",
+          "url": "https://raw.githubusercontent.com/T92T1914/exact-blackjack-solver/7b25bb57c871fac2fdb2c66a35dea62cb048025c/docs/blackjack-composition-obscur.png",
           "kind": "raw",
-          "ref": "30114915eabba96d1b352c4eba1dff5c7062f1d4",
+          "ref": "7b25bb57c871fac2fdb2c66a35dea62cb048025c",
           "path": "docs/blackjack-composition-obscur.png"
         },
         {
-          "url": "https://raw.githubusercontent.com/T92T1914/exact-blackjack-solver/30114915eabba96d1b352c4eba1dff5c7062f1d4/docs/blackjack-composition-clair.png",
+          "url": "https://raw.githubusercontent.com/T92T1914/exact-blackjack-solver/7b25bb57c871fac2fdb2c66a35dea62cb048025c/docs/blackjack-composition-clair.png",
           "kind": "raw",
-          "ref": "30114915eabba96d1b352c4eba1dff5c7062f1d4",
+          "ref": "7b25bb57c871fac2fdb2c66a35dea62cb048025c",
           "path": "docs/blackjack-composition-clair.png"
         }
       ]
