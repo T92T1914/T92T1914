@@ -212,6 +212,21 @@ def result_url(row, head):
     return f"https://github.com/{OWNER}/{row['repository']}/blob/{head}/{row['path']}"
 
 
+def full_sections(readme_text, repo):
+    """Return the headings of the project sections that link the repository."""
+    link = re.compile(rf"(?:github\.com/{OWNER}|{OWNER.lower()}\.github\.io)/"
+                      rf"{re.escape(repo)}(?![\w-])", re.IGNORECASE)
+    heading, found = None, []
+    for line in readme_text.splitlines():
+        if line.startswith("### "):
+            heading = line[4:].strip()
+        elif line.startswith(("# ", "## ")):
+            heading = None
+        if heading and link.search(line) and heading not in found:
+            found.append(heading)
+    return found
+
+
 def check_results(readme_text, results, manifest):
     """Return (bad, refused, checked) for the measured results table.
 
@@ -277,6 +292,12 @@ def check_results(readme_text, results, manifest):
                        + (absent[0] if absent else "(no evidence listed)"))
         elif len(bad) == already:
             checked.append(f"match  {label} against {row['path']} at {head[:7]}")
+    measured = {row["repository"] for row in results["rows"]}
+    for repo in results.get("line_only", []):
+        for section in full_sections(readme_text, repo):
+            if repo not in measured:
+                bad.append(f"README section {section} is a full section for {repo}, "
+                           "which has no measured result in the record")
     for line in table[2:]:
         if line not in expected:
             bad.append(f"The results table has a row the record does not list: {line}")

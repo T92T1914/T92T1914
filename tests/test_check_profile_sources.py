@@ -246,6 +246,22 @@ class ParseTests(unittest.TestCase):
         self.assertEqual(cps.cited_paths_changed(["docs"], {"docs2/a.md"}), [])
 
 
+class LineOnlyTests(unittest.TestCase):
+    RESULTS = {"heading": "Measured results", "rows": [], "line_only": ["new-thing"]}
+
+    def bad(self, readme):
+        return cps.check_results(readme, self.RESULTS, {"sections": []})[0]
+
+    def test_a_planted_full_section_fails(self):
+        readme = "### New thing\n\n[Code](https://github.com/T92T1914/new-thing)\n"
+        self.assertTrue(any("full section" in item for item in self.bad(readme)))
+
+    def test_one_line_outside_a_project_section_passes(self):
+        readme = ("### Other\n\ntext\n\n## Newer projects\n\n"
+                  "- [New](https://github.com/T92T1914/new-thing) is new.\n")
+        self.assertEqual(self.bad(readme), [])
+
+
 class ResultsTests(unittest.TestCase):
     HEAD = "c" * 40
     TEXT = "The median was 12.5 ms over 40 runs.\n"

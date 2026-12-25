@@ -1,6 +1,7 @@
 {
   "schema_version": 1,
   "heading": "Measured results",
+  "line_only": ["small-lm-study", "quantized-decode-kernels", "replay-order-book"],
   "rows": [
     {
       "project": "Heterogeneous Batch Runtime",

@@ -674,6 +674,12 @@ establish native installation, restart persistence or complete host compatibilit
 [Source and limits](PROFILE_EXPLAINERS.md) ·
 [Full size infographic](assets/explainers/themes-obscur-wide.png)
 
+## Newer projects
+
+- [Small Language Model Study](https://github.com/T92T1914/small-lm-study) plans five measured experiments on a GPT-2 124M shaped model trained from scratch on one RTX 4090. It has no training results yet. [Project README](https://github.com/T92T1914/small-lm-study/blob/93bd79213f932af32d2f4888578a6c01e4afa5a1/README.md)
+- [Quantized decode kernels](https://github.com/T92T1914/quantized-decode-kernels) holds 4 bit and 8 bit matrix kernels for the decode step of a small transformer model on one RTX 4090, each written in CUDA and in Triton and timed against predictions. [Project README](https://github.com/T92T1914/quantized-decode-kernels/blob/596bb98f26458d59c59f8259005e6be810dcdcd0/README.md)
+- [Replay order book](https://github.com/T92T1914/replay-order-book) builds a limit order book in C++20 from a replayed public market data feed. It reports no latency figure yet. [Project README](https://github.com/T92T1914/replay-order-book/blob/7092aa572ad3a17df78e14e215eb4b59c18acd36/README.md)
+
 ## How I approach the work
 
 I keep examples, tests, measurements and design notes close to the code because
