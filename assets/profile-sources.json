@@ -7,7 +7,7 @@
     {
       "section": "Heterogeneous Batch Runtime",
       "repository": "heterogeneous-batch-runtime",
-      "reviewed_head": "bd29ccd4e08adb55ff06f0d042f38a074b8d2185",
+      "reviewed_head": "0d1e7d66ad3fcaa15878968289d19b77bc000d0b",
       "paths": [
         "README.md",
         "docs/backend-discovery.md",
@@ -28,9 +28,9 @@
           "path": "docs/batching-results.md"
         },
         {
-          "url": "https://github.com/T92T1914/heterogeneous-batch-runtime/blob/fb1b5e4b130253cd7c7f6eebf4dc798ec0682bdc/README.md",
+          "url": "https://github.com/T92T1914/heterogeneous-batch-runtime/blob/0d1e7d66ad3fcaa15878968289d19b77bc000d0b/README.md",
           "kind": "blob",
-          "ref": "fb1b5e4b130253cd7c7f6eebf4dc798ec0682bdc",
+          "ref": "0d1e7d66ad3fcaa15878968289d19b77bc000d0b",
           "path": "README.md"
         },
         {
@@ -477,7 +477,7 @@
     {
       "section": "Freight Forecast",
       "repository": "freight-forecast",
-      "reviewed_head": "9bc8e84dad7b1a8d9f6b910f2fa81c001e98742e",
+      "reviewed_head": "88c935f9d5719ada0d81195fd6f5b9ff526cb812",
       "paths": [
         "README.md",
         "docs/forecast-comparison.md",
@@ -485,56 +485,63 @@
         "docs/freight-forecast-clair.png",
         "docs/freight-forecast-obscur-wide.png",
         "docs/freight-forecast-obscur.png",
+        "docs/horizon-evaluation.md",
         "docs/real-time-evaluation.md",
         "docs/visual-example.md"
       ],
       "pins": [
         {
-          "url": "https://github.com/T92T1914/freight-forecast/blob/9bc8e84dad7b1a8d9f6b910f2fa81c001e98742e/README.md",
+          "url": "https://github.com/T92T1914/freight-forecast/blob/88c935f9d5719ada0d81195fd6f5b9ff526cb812/README.md",
           "kind": "blob",
-          "ref": "9bc8e84dad7b1a8d9f6b910f2fa81c001e98742e",
+          "ref": "88c935f9d5719ada0d81195fd6f5b9ff526cb812",
           "path": "README.md"
         },
         {
-          "url": "https://github.com/T92T1914/freight-forecast/blob/9bc8e84dad7b1a8d9f6b910f2fa81c001e98742e/docs/forecast-comparison.md",
+          "url": "https://github.com/T92T1914/freight-forecast/blob/88c935f9d5719ada0d81195fd6f5b9ff526cb812/docs/forecast-comparison.md",
           "kind": "blob",
-          "ref": "9bc8e84dad7b1a8d9f6b910f2fa81c001e98742e",
+          "ref": "88c935f9d5719ada0d81195fd6f5b9ff526cb812",
           "path": "docs/forecast-comparison.md"
         },
         {
-          "url": "https://github.com/T92T1914/freight-forecast/blob/9bc8e84dad7b1a8d9f6b910f2fa81c001e98742e/docs/real-time-evaluation.md",
+          "url": "https://github.com/T92T1914/freight-forecast/blob/88c935f9d5719ada0d81195fd6f5b9ff526cb812/docs/horizon-evaluation.md",
           "kind": "blob",
-          "ref": "9bc8e84dad7b1a8d9f6b910f2fa81c001e98742e",
+          "ref": "88c935f9d5719ada0d81195fd6f5b9ff526cb812",
+          "path": "docs/horizon-evaluation.md"
+        },
+        {
+          "url": "https://github.com/T92T1914/freight-forecast/blob/88c935f9d5719ada0d81195fd6f5b9ff526cb812/docs/real-time-evaluation.md",
+          "kind": "blob",
+          "ref": "88c935f9d5719ada0d81195fd6f5b9ff526cb812",
           "path": "docs/real-time-evaluation.md"
         },
         {
-          "url": "https://github.com/T92T1914/freight-forecast/blob/c0fec6035e8b93609b422d692b6a4a975d0d6707/docs/visual-example.md",
+          "url": "https://github.com/T92T1914/freight-forecast/blob/88c935f9d5719ada0d81195fd6f5b9ff526cb812/docs/visual-example.md",
           "kind": "blob",
-          "ref": "c0fec6035e8b93609b422d692b6a4a975d0d6707",
+          "ref": "88c935f9d5719ada0d81195fd6f5b9ff526cb812",
           "path": "docs/visual-example.md"
         },
         {
-          "url": "https://raw.githubusercontent.com/T92T1914/freight-forecast/c0fec6035e8b93609b422d692b6a4a975d0d6707/docs/freight-forecast-obscur-wide.png",
+          "url": "https://raw.githubusercontent.com/T92T1914/freight-forecast/88c935f9d5719ada0d81195fd6f5b9ff526cb812/docs/freight-forecast-obscur-wide.png",
           "kind": "raw",
-          "ref": "c0fec6035e8b93609b422d692b6a4a975d0d6707",
+          "ref": "88c935f9d5719ada0d81195fd6f5b9ff526cb812",
           "path": "docs/freight-forecast-obscur-wide.png"
         },
         {
-          "url": "https://raw.githubusercontent.com/T92T1914/freight-forecast/c0fec6035e8b93609b422d692b6a4a975d0d6707/docs/freight-forecast-clair-wide.png",
+          "url": "https://raw.githubusercontent.com/T92T1914/freight-forecast/88c935f9d5719ada0d81195fd6f5b9ff526cb812/docs/freight-forecast-clair-wide.png",
           "kind": "raw",
-          "ref": "c0fec6035e8b93609b422d692b6a4a975d0d6707",
+          "ref": "88c935f9d5719ada0d81195fd6f5b9ff526cb812",
           "path": "docs/freight-forecast-clair-wide.png"
         },
         {
-          "url": "https://raw.githubusercontent.com/T92T1914/freight-forecast/c0fec6035e8b93609b422d692b6a4a975d0d6707/docs/freight-forecast-obscur.png",
+          "url": "https://raw.githubusercontent.com/T92T1914/freight-forecast/88c935f9d5719ada0d81195fd6f5b9ff526cb812/docs/freight-forecast-obscur.png",
           "kind": "raw",
-          "ref": "c0fec6035e8b93609b422d692b6a4a975d0d6707",
+          "ref": "88c935f9d5719ada0d81195fd6f5b9ff526cb812",
           "path": "docs/freight-forecast-obscur.png"
         },
         {
-          "url": "https://raw.githubusercontent.com/T92T1914/freight-forecast/c0fec6035e8b93609b422d692b6a4a975d0d6707/docs/freight-forecast-clair.png",
+          "url": "https://raw.githubusercontent.com/T92T1914/freight-forecast/88c935f9d5719ada0d81195fd6f5b9ff526cb812/docs/freight-forecast-clair.png",
           "kind": "raw",
-          "ref": "c0fec6035e8b93609b422d692b6a4a975d0d6707",
+          "ref": "88c935f9d5719ada0d81195fd6f5b9ff526cb812",
           "path": "docs/freight-forecast-clair.png"
         }
       ]
@@ -542,7 +549,7 @@
     {
       "section": "Adaptive Timing Engine",
       "repository": "adaptive-timing-engine",
-      "reviewed_head": "6a66138ab4ef3e0cf27b53df8e120937b2b44fd4",
+      "reviewed_head": "68f5815b09c7515d52cc1dbc4028a68878d8a8ec",
       "paths": [
         "README.md",
         "docs/adaptive-timing-clair-wide.png",
@@ -557,9 +564,9 @@
       ],
       "pins": [
         {
-          "url": "https://github.com/T92T1914/adaptive-timing-engine/blob/689fe2166e0e6f7fd0ced16f752341aed72c2db4/README.md",
+          "url": "https://github.com/T92T1914/adaptive-timing-engine/blob/68f5815b09c7515d52cc1dbc4028a68878d8a8ec/README.md",
           "kind": "blob",
-          "ref": "689fe2166e0e6f7fd0ced16f752341aed72c2db4",
+          "ref": "68f5815b09c7515d52cc1dbc4028a68878d8a8ec",
           "path": "README.md"
         },
         {
