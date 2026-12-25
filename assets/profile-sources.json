@@ -91,6 +91,7 @@
         "README.md",
         "cuda/COMPLETE_CALL.md",
         "cuda/README.md",
+        "cuda/TRITON_KERNEL.md",
         "cuda/evidence/compiled-windows-sm89-20261021.json",
         "cuda/evidence/windows-sm89-20261021.json",
         "docs/contract.md",
@@ -134,6 +135,12 @@
           "kind": "blob",
           "ref": "5dc129e50398b7edc47463542dc9d8689e17f225",
           "path": "cuda/COMPLETE_CALL.md"
+        },
+        {
+          "url": "https://github.com/T92T1914/ragged-pool/blob/5dc129e50398b7edc47463542dc9d8689e17f225/cuda/TRITON_KERNEL.md",
+          "kind": "blob",
+          "ref": "5dc129e50398b7edc47463542dc9d8689e17f225",
+          "path": "cuda/TRITON_KERNEL.md"
         },
         {
           "url": "https://github.com/T92T1914/ragged-pool/blob/f2031fe8297df24c407413ac76856fc5feabe53b/docs/contract.md",
