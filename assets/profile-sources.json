@@ -400,9 +400,10 @@
     {
       "section": "Shipment Exception Workspace",
       "repository": "shipment-exception-workspace",
-      "reviewed_head": "9e20ad5c8f53817b02b434d17beb6ba005a3e1d8",
+      "reviewed_head": "1d35f135b04ec3353671ddd2cdc45150ec044177",
       "paths": [
         "README.md",
+        "docs/ACCESSIBILITY.md",
         "docs/DESIGN.md",
         "docs/backup-and-restore.md",
         "docs/capacity-study.md",
@@ -413,9 +414,9 @@
       ],
       "pins": [
         {
-          "url": "https://github.com/T92T1914/shipment-exception-workspace/blob/9e20ad5c8f53817b02b434d17beb6ba005a3e1d8/README.md",
+          "url": "https://github.com/T92T1914/shipment-exception-workspace/blob/1d35f135b04ec3353671ddd2cdc45150ec044177/README.md",
           "kind": "blob",
-          "ref": "9e20ad5c8f53817b02b434d17beb6ba005a3e1d8",
+          "ref": "1d35f135b04ec3353671ddd2cdc45150ec044177",
           "path": "README.md"
         },
         {
@@ -425,15 +426,15 @@
           "path": "docs/dependency-outages.md"
         },
         {
-          "url": "https://github.com/T92T1914/shipment-exception-workspace/releases/tag/v0.9.1",
+          "url": "https://github.com/T92T1914/shipment-exception-workspace/releases/tag/v0.10.0",
           "kind": "releases/tag",
-          "ref": "v0.9.1",
+          "ref": "v0.10.0",
           "path": ""
         },
         {
-          "url": "https://github.com/T92T1914/shipment-exception-workspace/blob/d896ee50cac361a2e59a9d8abc09e0bd116c8ddb/docs/install.md",
+          "url": "https://github.com/T92T1914/shipment-exception-workspace/blob/1d35f135b04ec3353671ddd2cdc45150ec044177/docs/install.md",
           "kind": "blob",
-          "ref": "d896ee50cac361a2e59a9d8abc09e0bd116c8ddb",
+          "ref": "1d35f135b04ec3353671ddd2cdc45150ec044177",
           "path": "docs/install.md"
         },
         {
@@ -441,6 +442,12 @@
           "kind": "blob",
           "ref": "618aa4f18394064004318ea3619ae2412d609c8c",
           "path": "docs/operator-walkthrough.md"
+        },
+        {
+          "url": "https://github.com/T92T1914/shipment-exception-workspace/blob/1d35f135b04ec3353671ddd2cdc45150ec044177/docs/ACCESSIBILITY.md",
+          "kind": "blob",
+          "ref": "1d35f135b04ec3353671ddd2cdc45150ec044177",
+          "path": "docs/ACCESSIBILITY.md"
         },
         {
           "url": "https://github.com/T92T1914/shipment-exception-workspace/blob/d896ee50cac361a2e59a9d8abc09e0bd116c8ddb/docs/hosted-demo.md",
