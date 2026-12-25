@@ -266,7 +266,7 @@ The figure reuses saved evidence. It does not add a new experiment.</p>
 
 This solver computes blackjack action values from the cards left in the shoe, using binary floating point.
 Recomputed with exact fractions on five named small shoes, 16,734 values differed by at most 4.74e-16 units of the original wager, while the default split path remains an approximation.
-[Project README](https://github.com/T92T1914/exact-blackjack-solver/blob/7b25bb57c871fac2fdb2c66a35dea62cb048025c/README.md)
+[Project README](https://github.com/T92T1914/exact-blackjack-solver/blob/095b6699129c0975c0c9ad347f7eb370c5989975/README.md)
 
 The same hand total does not always mean the same decision when different cards
 remain. I wanted to follow that difference down to the cards left in the shoe,
@@ -308,10 +308,10 @@ dealer ten up, which that change does not affect, was too close to call. A
 native harness with no Python and no nanobind later timed single core calls. In
 its one saved run the median repeated call took 40 ns on the dealer and 50 ns on
 the hands, and the p99 was 90 ns or less on all six, clock reads included.
-[Compiled core and its timings](https://github.com/T92T1914/exact-blackjack-solver/blob/7b25bb57c871fac2fdb2c66a35dea62cb048025c/docs/compiled-core.md)
+[Compiled core and its timings](https://github.com/T92T1914/exact-blackjack-solver/blob/095b6699129c0975c0c9ad347f7eb370c5989975/docs/compiled-core.md)
 
 [Explore the models](https://t92t1914.github.io/exact-blackjack-solver/#model-route) ·
-[Calculate and replay the H17 request](https://github.com/T92T1914/exact-blackjack-solver/blob/7b25bb57c871fac2fdb2c66a35dea62cb048025c/README.md#a-complete-h17-ace-calculation) ·
+[Calculate and replay the H17 request](https://github.com/T92T1914/exact-blackjack-solver/blob/095b6699129c0975c0c9ad347f7eb370c5989975/README.md#a-complete-h17-ace-calculation) ·
 [Read the completion evidence](https://github.com/T92T1914/exact-blackjack-solver/blob/259aa8aedf84510887d8dbf3e5bf928c1447458a/docs/ace-terminal-reuse.md)
 
 <picture>
@@ -337,13 +337,13 @@ are separate from the original approximate split route.
   </picture>
 </a>
 
-<a href="https://github.com/T92T1914/exact-blackjack-solver/blob/7b25bb57c871fac2fdb2c66a35dea62cb048025c/docs/visual-example.md">
+<a href="https://github.com/T92T1914/exact-blackjack-solver/blob/095b6699129c0975c0c9ad347f7eb370c5989975/docs/visual-example.md">
   <picture>
-    <source media="(min-width: 1024px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/T92T1914/exact-blackjack-solver/7b25bb57c871fac2fdb2c66a35dea62cb048025c/docs/blackjack-composition-obscur-wide.png">
-    <source media="(min-width: 1024px) and (prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/T92T1914/exact-blackjack-solver/7b25bb57c871fac2fdb2c66a35dea62cb048025c/docs/blackjack-composition-clair-wide.png">
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/T92T1914/exact-blackjack-solver/7b25bb57c871fac2fdb2c66a35dea62cb048025c/docs/blackjack-composition-obscur.png">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/T92T1914/exact-blackjack-solver/7b25bb57c871fac2fdb2c66a35dea62cb048025c/docs/blackjack-composition-clair.png">
-    <img src="https://raw.githubusercontent.com/T92T1914/exact-blackjack-solver/7b25bb57c871fac2fdb2c66a35dea62cb048025c/docs/blackjack-composition-clair.png" alt="Two recorded hard 16 hands against a dealer ten. Ten and six prefers hit, while eight, five and three prefers stand. Both expected returns are negative. The exact hit and stand examples are separate from the original approximate split path." width="900">
+    <source media="(min-width: 1024px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/T92T1914/exact-blackjack-solver/095b6699129c0975c0c9ad347f7eb370c5989975/docs/blackjack-composition-obscur-wide.png">
+    <source media="(min-width: 1024px) and (prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/T92T1914/exact-blackjack-solver/095b6699129c0975c0c9ad347f7eb370c5989975/docs/blackjack-composition-clair-wide.png">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/T92T1914/exact-blackjack-solver/095b6699129c0975c0c9ad347f7eb370c5989975/docs/blackjack-composition-obscur.png">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/T92T1914/exact-blackjack-solver/095b6699129c0975c0c9ad347f7eb370c5989975/docs/blackjack-composition-clair.png">
+    <img src="https://raw.githubusercontent.com/T92T1914/exact-blackjack-solver/095b6699129c0975c0c9ad347f7eb370c5989975/docs/blackjack-composition-clair.png" alt="Two recorded hard 16 hands against a dealer ten. Ten and six prefers hit, while eight, five and three prefers stand. Both expected returns are negative. The exact hit and stand examples are separate from the original approximate split path." width="900">
   </picture>
 </a>
 
@@ -561,7 +561,7 @@ where the simpler last observation baseline won.
 
 [Adaptive Timing Engine](https://github.com/T92T1914/adaptive-timing-engine) records the completion of an older calculation whose input has changed, without letting it replace the current answer.
 In a gated worker experiment, 101 requests led to two calculations, with 99 waiting requests replaced and one obsolete result rejected.
-[Project README](https://github.com/T92T1914/adaptive-timing-engine/blob/68f5815b09c7515d52cc1dbc4028a68878d8a8ec/README.md)
+[Project README](https://github.com/T92T1914/adaptive-timing-engine/blob/ad4d2f2af5768da16af6f5ff1be971a6088fe36a/README.md)
 
 I use it to study what happens when new work arrives before the old calculation
 finishes.
