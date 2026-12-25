@@ -152,7 +152,7 @@ The [Linux CPU training examples](https://github.com/T92T1914/ragged-pool/blob/1
 
 <picture>
   <source media="(max-width: 680px)" srcset="assets/explainers/ragged-obscur-narrow.png">
-  <img src="assets/explainers/ragged-obscur-wide.png" alt="Unequal groups feed softmax weighted vector summaries. An empty group returns zeros, and the conceptual first order gradient arrow returns to values and scores." width="900">
+  <img src="assets/explainers/ragged-obscur-wide.png" alt="Unequal groups feed softmax weighted vector summaries. An empty group returns zeros, and the third card says gradients reach values and scores." width="900">
 </picture>
 
 In this conceptual example, weights `[0.25, 0.75]` combine `[2, 0]` and `[0, 4]`
@@ -480,7 +480,7 @@ February 2027 release.
 
 <picture>
   <source media="(max-width: 680px)" srcset="assets/explainers/freight-obscur-narrow.png">
-  <img src="assets/explainers/freight-obscur-wide.png" alt="Retained 24 month held out synthetic time series compares observations, model and seasonal baseline with a separate mean absolute error comparison. The BTS result is separate." width="900">
+  <img src="assets/explainers/freight-obscur-wide.png" alt="Retained 24 month held out synthetic time series compares observations, a Ridge model and the same month last year, with a mean absolute error of 226 against 327 moves a month. The BTS result is separate." width="900">
 </picture>
 
 Earlier observations supply the features and later months test the predictions.

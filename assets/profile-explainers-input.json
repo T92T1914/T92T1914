@@ -141,7 +141,7 @@
       "id": "ragged",
       "title": "Ragged Pooling for PyTorch",
       "repository": "ragged-pool",
-      "source_revision": "ddf8002cfd351723ff7a9e6c7471a966b8fe33db",
+      "source_revision": "496ffb6fea0f9ec40ee199b2f546fcb9546bc762",
       "source_paths": [
         "README.md",
         "docs/contract.md"
@@ -178,7 +178,7 @@
           "sha256": "263c300db009a846ad1250e30222de7fefc20b48466212316963631c9b73556d"
         }
       },
-      "alt": "Unequal groups feed softmax-weighted vector summaries. An empty group returns zeros, and the conceptual first-order gradient arrow returns to values and scores."
+      "alt": "Unequal groups feed softmax weighted vector summaries. An empty group returns zeros, and the third card says gradients reach values and scores."
     },
     {
       "id": "mcts",
@@ -227,7 +227,7 @@
       "id": "solver",
       "title": "Exact Blackjack Solver",
       "repository": "exact-blackjack-solver",
-      "source_revision": "4f2128eb9692bade742e6684ddc27919b2c63633",
+      "source_revision": "30114915eabba96d1b352c4eba1dff5c7062f1d4",
       "source_paths": [
         "docs/visual-example.md",
         "docs/visual-example-data.json"
@@ -241,27 +241,27 @@
       "reused_artifacts": {
         "wide.png": {
           "repository": "exact-blackjack-solver",
-          "revision": "7cd97b5d686089a429b7c31dd610b3f7a034ede5",
+          "revision": "30114915eabba96d1b352c4eba1dff5c7062f1d4",
           "path": "docs/blackjack-composition-obscur-wide.png",
-          "sha256": "9a46905986d8abede0e8f0b5c3c8cd72ad9358beb3ec4b4f8eaa31d5f84547ed"
+          "sha256": "a2467cbac69bca6554ad5c43e4e08c2c84d12e917c8fd65eae1eb4bd5c5ff54e"
         },
         "wide.svg": {
           "repository": "exact-blackjack-solver",
-          "revision": "7cd97b5d686089a429b7c31dd610b3f7a034ede5",
+          "revision": "30114915eabba96d1b352c4eba1dff5c7062f1d4",
           "path": "docs/blackjack-composition-obscur-wide.svg",
-          "sha256": "05dbb6d16793cd19ad5897e86c93088a92c1f26cb2bc286bea697a155721951b"
+          "sha256": "8615856256d4e032db7ef6216b8d37982c0617355168aa822d466cf16be5a720"
         },
         "narrow.png": {
           "repository": "exact-blackjack-solver",
-          "revision": "7cd97b5d686089a429b7c31dd610b3f7a034ede5",
+          "revision": "30114915eabba96d1b352c4eba1dff5c7062f1d4",
           "path": "docs/blackjack-composition-obscur.png",
-          "sha256": "74995f455490f7a3242c4a8fb9f792519b1c76442f42b0818998b5096066a4d2"
+          "sha256": "6b76ddc8cd135d5606465f7d96d5b31c059a8eb0e1cc76e7e8dd98919d839b3a"
         },
         "narrow.svg": {
           "repository": "exact-blackjack-solver",
-          "revision": "7cd97b5d686089a429b7c31dd610b3f7a034ede5",
+          "revision": "30114915eabba96d1b352c4eba1dff5c7062f1d4",
           "path": "docs/blackjack-composition-obscur.svg",
-          "sha256": "e2840848023d58bc71f811cc40be99e1c770cbe6b9431c05b921e26f54035696"
+          "sha256": "c45a1e6108d36f6e0201673c284ef2ce37f5437c8325125efceb4582176a5558"
         }
       },
       "alt": "Two hard-16 hands against a dealer ten have different remaining-card compositions and exact hit/stand expected returns. Hit 10 plus 6 and stand on 8 plus 5 plus 3; both returns remain negative."
@@ -270,7 +270,7 @@
       "id": "atlas",
       "title": "Tornado Atlas",
       "repository": "tornado-atlas",
-      "source_revision": "648b6bf70bdd25dc7f6a6c06a632aeffea7f775a",
+      "source_revision": "ce7bf5f2223b6fee541b68150d2406b1eb92d74f",
       "source_paths": [
         "README.md",
         "docs/event-replay-packages.md",
@@ -284,7 +284,7 @@
       "renderer": "project-specific",
       "figure_class": "conceptual mechanism",
       "data": {
-        "source": "README.md of tornado-atlas at 648b6bf, paragraphs on the atlas record count, the evidence dossiers and the seven accounts. docs/event-replay-packages.md and the README say Joplin has no reviewed replay, so the path replay is claimed for El Reno only.",
+        "source": "README.md of tornado-atlas at ce7bf5f, paragraphs on the atlas record count, the evidence dossiers and the seven accounts. docs/event-replay-packages.md and the README say Joplin has no reviewed replay, so the path replay is claimed for El Reno only.",
         "steps": [
           {
             "title": "1 Search the records",
@@ -328,7 +328,7 @@
       "id": "freight",
       "title": "Freight Forecast",
       "repository": "freight-forecast",
-      "source_revision": "146ecc8efafe172deb41fb067b51329c1c4e8b8d",
+      "source_revision": "88c935f9d5719ada0d81195fd6f5b9ff526cb812",
       "source_paths": [
         "README.md",
         "docs/visual-example.md"
@@ -342,30 +342,30 @@
       "reused_artifacts": {
         "wide.png": {
           "repository": "freight-forecast",
-          "revision": "146ecc8efafe172deb41fb067b51329c1c4e8b8d",
+          "revision": "88c935f9d5719ada0d81195fd6f5b9ff526cb812",
           "path": "docs/freight-forecast-obscur-wide.png",
-          "sha256": "9bb19c8ac5b3517dc7bb7d48ebc6959482d057bb6ccec2a5d0d8e43c473238be"
+          "sha256": "ba9d574dda4a96acf9ac93f86ee9561f4f2347d441f36c5678f48a781be33f38"
         },
         "wide.svg": {
           "repository": "freight-forecast",
-          "revision": "146ecc8efafe172deb41fb067b51329c1c4e8b8d",
+          "revision": "88c935f9d5719ada0d81195fd6f5b9ff526cb812",
           "path": "docs/freight-forecast-obscur-wide.svg",
-          "sha256": "fcbfb285d54e452e7d41b8d4c10a39374dd97f9f9f1071fe8bf0a1af83f4c4f5"
+          "sha256": "8b5c38c6a7c78549600d545c8e029b54a5ffbd7cbe28578da25dca71edb1ed6c"
         },
         "narrow.png": {
           "repository": "freight-forecast",
-          "revision": "146ecc8efafe172deb41fb067b51329c1c4e8b8d",
+          "revision": "88c935f9d5719ada0d81195fd6f5b9ff526cb812",
           "path": "docs/freight-forecast-obscur.png",
-          "sha256": "549814372e328363ab6e539cb2972e266d1aea75a35f9e41482f9c7d91489a27"
+          "sha256": "f03c7497592e2af61888070acd4dc63edee7bd6d240a447581d457645efa5759"
         },
         "narrow.svg": {
           "repository": "freight-forecast",
-          "revision": "146ecc8efafe172deb41fb067b51329c1c4e8b8d",
+          "revision": "88c935f9d5719ada0d81195fd6f5b9ff526cb812",
           "path": "docs/freight-forecast-obscur.svg",
-          "sha256": "c9dffaa95a84e3b1acfec1ef078bd3217e0b41fe06f8b3acff525e35981b07f3"
+          "sha256": "d365a9409ce2de9cf3c21b9eb12154745d748e05dbb8cf6bf9fdbdeed371bccd"
         }
       },
-      "alt": "Retained 24 month held out synthetic time series compares observations, model and seasonal baseline with a separate mean absolute error comparison. The BTS result is separate."
+      "alt": "Retained 24 month held out synthetic time series compares observations, a Ridge model and the same month last year, with a mean absolute error of 226 against 327 moves a month. The BTS result is separate."
     },
     {
       "id": "adaptive",
