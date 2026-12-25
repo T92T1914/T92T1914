@@ -1,0 +1,149 @@
+{
+  "schema_version": 1,
+  "heading": "Measured results",
+  "rows": [
+    {
+      "project": "Heterogeneous Batch Runtime",
+      "repository": "heterogeneous-batch-runtime",
+      "path": "docs/sycl-cuda-results.md",
+      "metric": "Median complete call, SYCL against CUDA, in nine conditions of two runs",
+      "value": "median 0.7 to 11.3 percent lower, yet slower in 34 to 60 of 120 pairs",
+      "hardware": "RTX 4090 under WSL, working desktop",
+      "baseline": "The CUDA complete call",
+      "evidence": [
+        "The gap was between 0.7 and 11.3 percent of the CUDA median.",
+        "all three workloads at all three image sizes",
+        "# SYCL and CUDA on one RTX 4090, measured on a working desktop",
+        "between 34 and 60 of the 120 back to back pairs had SYCL slower than CUDA",
+        "on one card under WSL"
+      ],
+      "binds": {
+        "value": [
+          "between {0} and {1} percent of the CUDA median",
+          "between {2} and {3} of the {4} back to back pairs had SYCL slower than CUDA"
+        ]
+      }
+    },
+    {
+      "project": "Ragged Pooling for PyTorch",
+      "repository": "ragged-pool",
+      "path": "cuda/COMPLETE_CALL.md",
+      "metric": "Predictions on timing, admission share and output numbers that held, committed before the run",
+      "value": "66 of 73",
+      "hardware": "RTX 4090",
+      "baseline": "None, a count of predictions",
+      "evidence": [
+        "The record counts 66 of the 73 predictions as held",
+        "The record names the RTX 4090"
+      ],
+      "binds": {
+        "value": [
+          "counts {0} of the {1} predictions as held"
+        ]
+      }
+    },
+    {
+      "project": "MCTS Combat Engine",
+      "repository": "mcts-combat-engine",
+      "path": "docs/root-allocation.md",
+      "metric": "Mean first action reference loss with optional sequential halving, 32 simulations, sixteen modeled states",
+      "value": "down 53.2184 percent",
+      "hardware": "Not a timing",
+      "baseline": "Standard UCT, which stays the default",
+      "evidence": [
+        "The observed reduction was 0.005848512601, or 53.2184%. The pooled benefit interval",
+        "rerun or independently prove the sixteen state deciding result.",
+        "passive inspector, comparison and one round reference. The ordinary UCT default,",
+        " ## Frozen deciding evidence The question was whether one root specific treatment could reduce first action reference loss at the same 32 completed simulations and transitions",
+        " The candidate is a budget aware sequential halving variant"
+      ],
+      "binds": {
+        "value": [
+          "reduction was 0.005848512601, or {0}%"
+        ]
+      }
+    },
+    {
+      "project": "Exact Blackjack Solver",
+      "repository": "exact-blackjack-solver",
+      "path": "docs/rational-cross-check.md",
+      "metric": "Largest floating point error over 16,734 values on five small shoes",
+      "value": "4.74e-16 wager units",
+      "hardware": "Not a timing",
+      "baseline": "Exact fractions",
+      "evidence": [
+        "That is 16,734 values, and every one is within 4.74e-16 of exact, in units of the",
+        "[`tools/rational_named_shoes.py`](../tools/rational_named_shoes.py) takes five",
+        "fractions.Fraction"
+      ],
+      "binds": {
+        "value": [
+          "every one is within {0} of exact"
+        ]
+      }
+    },
+    {
+      "project": "Shipment Exception Workspace",
+      "repository": "shipment-exception-workspace",
+      "path": "docs/capacity-study.md",
+      "metric": "Requests completed correctly across 24 replicates of a small local synthetic load",
+      "value": "5,400 of 5,400",
+      "hardware": "Ryzen 7 7800X3D, logical CPUs 0 and 1",
+      "baseline": "Larger fixture at 4 requests a second: 99% completion and p95 under a second",
+      "evidence": [
+        "On November 1, 2026, this finite local study completed all 5,400 measured",
+        "requests correctly across 24 fresh state replicates. Each larger fixture 4 RPS",
+        "The host was Windows NT build 26300 with an AMD Ryzen 7 7800X3D. The job admitted",
+        "logical CPU IDs 0 and 1, Python 3.13.3 and native PostgreSQL 18.1. Dependency pins",
+        "replicate met the declared 99% completion and subsecond aggregate p95 targets."
+      ],
+      "binds": {
+        "value": [
+          "completed all {0} measured",
+          "completed all {1} measured"
+        ],
+        "baseline": [
+          "larger fixture {0} RPS replicate met the declared {1}% completion and subsecond aggregate p{2} targets"
+        ]
+      }
+    },
+    {
+      "project": "Freight Forecast",
+      "repository": "freight-forecast",
+      "path": "README.md",
+      "metric": "Mean absolute error on 24 held out synthetic months",
+      "value": "226 moves a month",
+      "hardware": "Not a timing",
+      "baseline": "327, the same month last year",
+      "evidence": [
+        "226 vs 327 MAE on 24 held out months",
+        "| Seasonal naive, same month last year | 327 | 4.8% |"
+      ],
+      "binds": {
+        "value": [
+          "{0} vs 327 MAE on 24 held out months"
+        ],
+        "baseline": [
+          "Seasonal naive, same month last year | {0} |"
+        ]
+      }
+    },
+    {
+      "project": "Adaptive Timing Engine",
+      "repository": "adaptive-timing-engine",
+      "path": "README.md",
+      "metric": "Calculations run for 101 requests in a gated worker experiment",
+      "value": "2, with one result rejected as obsolete",
+      "hardware": "Not a timing",
+      "baseline": "None stated",
+      "evidence": [
+        "| Can queued planning grow without bound? | 101 requests → 2 calculations, with 99 queued requests replaced and 1 obsolete result rejected in a gated worker experiment. | One active calculation and one waiting request, and obsolete output cannot replace current work. |"
+      ],
+      "binds": {
+        "value": [
+          "101 requests → {0} calculations"
+        ]
+      }
+    }
+  ]
+}

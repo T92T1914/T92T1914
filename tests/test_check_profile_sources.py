@@ -3,6 +3,7 @@
 Run from the repository root with: python -m unittest discover -s tests
 """
 
+import base64
 import contextlib
 import io
 import json
@@ -243,6 +244,67 @@ class ParseTests(unittest.TestCase):
     def test_a_tree_link_matches_every_file_below_it(self):
         self.assertEqual(cps.cited_paths_changed(["docs/"], {"docs/a.md"}), ["docs/"])
         self.assertEqual(cps.cited_paths_changed(["docs"], {"docs2/a.md"}), [])
+
+
+class ResultsTests(unittest.TestCase):
+    HEAD = "c" * 40
+    TEXT = "The median was 12.5 ms over 40 runs.\n"
+
+    def run_results(self, *, value="12.5 ms", shown=None, evidence=None, api=None,
+                    binds=None, extra=""):
+        row = {"project": "Demo", "repository": "demo", "path": "docs/results.md",
+               "metric": "Median of 40 runs", "value": value, "hardware": "One machine",
+               "baseline": "None",
+               "binds": {"value": ["median was {0} ms"]} if binds is None else binds,
+               "evidence": ["median was 12.5 ms over 40 runs"] if evidence is None else evidence}
+        cells = ["Demo", row["metric"], shown or value, "One machine", "None"]
+        readme = ("## Measured results\n\n| a | b | c | d | e | f |\n| - | - | - | - | - | - |\n| "
+                  + " | ".join(cells) + f" | [file]({cps.result_url(row, self.HEAD)}) |\n" + extra)
+        manifest = {"sections": [{"section": "Measured results", "repository": "demo",
+                                  "reviewed_head": self.HEAD}]}
+        content = base64.b64encode(self.TEXT.encode()).decode()
+        with mock.patch.object(cps, "http_get", api or (lambda path: {"content": content})):
+            return cps.check_results(readme, {"heading": "Measured results", "rows": [row]},
+                                     manifest)
+
+    def test_a_row_the_file_supports_passes(self):
+        bad, refused, checked = self.run_results()
+        self.assertEqual((bad, refused, len(checked)), ([], [], 1))
+
+    def test_a_planted_value_in_the_readme_fails(self):
+        bad, _, _ = self.run_results(shown="9.5 ms")
+        self.assertTrue(any("differs" in item for item in bad), bad)
+
+    def test_a_planted_value_in_readme_and_record_fails(self):
+        bad, _, _ = self.run_results(value="9.5 ms")
+        self.assertTrue(any("9.5" in item for item in bad), bad)
+
+    def test_evidence_the_file_does_not_hold_fails(self):
+        bad, _, _ = self.run_results(value="9.5 ms", evidence=["median was 9.5 ms over 40 runs"])
+        self.assertTrue(any("does not say" in item for item in bad), bad)
+
+    def test_another_number_from_the_same_quote_fails(self):
+        bad, _, _ = self.run_results(value="40 ms")
+        self.assertTrue(any("does not say" in item for item in bad), bad)
+
+    def test_a_value_number_tied_to_no_quote_fails(self):
+        bad, _, _ = self.run_results(binds={})
+        self.assertTrue(any("not tied" in item for item in bad), bad)
+
+    def test_an_indented_extra_row_fails(self):
+        bad, _, _ = self.run_results(extra=" | Demo | x | 9 ms | y | z | w |\n")
+        self.assertTrue(any("does not list" in item for item in bad), bad)
+
+    def test_a_table_without_its_record_fails(self):
+        manifest = {"sections": [], "explainers": []}
+        code, lines = cps.check("## Measured results\n", {"projects": []}, manifest)
+        self.assertEqual(code, cps.STALE, lines)
+
+    def test_a_refused_read_is_reported_as_refused(self):
+        def api(path):
+            raise cps.Refused("429")
+        _, refused, checked = self.run_results(api=api)
+        self.assertEqual((len(refused), checked), (1, []))
 
 
 if __name__ == "__main__":

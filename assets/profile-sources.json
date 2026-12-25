@@ -5,6 +5,123 @@
   "inputs": "assets/profile-explainers-input.json",
   "sections": [
     {
+      "section": "Measured results",
+      "repository": "heterogeneous-batch-runtime",
+      "reviewed_head": "538697c8f62a7c1568bfd91863a418625ce7518d",
+      "paths": [
+        "README.md",
+        "docs/sycl-cuda-results.md"
+      ],
+      "pins": [
+        {
+          "url": "https://github.com/T92T1914/heterogeneous-batch-runtime/blob/538697c8f62a7c1568bfd91863a418625ce7518d/docs/sycl-cuda-results.md",
+          "kind": "blob",
+          "ref": "538697c8f62a7c1568bfd91863a418625ce7518d",
+          "path": "docs/sycl-cuda-results.md"
+        }
+      ]
+    },
+    {
+      "section": "Measured results",
+      "repository": "ragged-pool",
+      "reviewed_head": "5dc129e50398b7edc47463542dc9d8689e17f225",
+      "paths": [
+        "README.md",
+        "cuda/COMPLETE_CALL.md"
+      ],
+      "pins": [
+        {
+          "url": "https://github.com/T92T1914/ragged-pool/blob/5dc129e50398b7edc47463542dc9d8689e17f225/cuda/COMPLETE_CALL.md",
+          "kind": "blob",
+          "ref": "5dc129e50398b7edc47463542dc9d8689e17f225",
+          "path": "cuda/COMPLETE_CALL.md"
+        }
+      ]
+    },
+    {
+      "section": "Measured results",
+      "repository": "mcts-combat-engine",
+      "reviewed_head": "04f6f43fbeb98593c3cff5b0a88c9885a962594d",
+      "paths": [
+        "README.md",
+        "docs/root-allocation.md"
+      ],
+      "pins": [
+        {
+          "url": "https://github.com/T92T1914/mcts-combat-engine/blob/04f6f43fbeb98593c3cff5b0a88c9885a962594d/docs/root-allocation.md",
+          "kind": "blob",
+          "ref": "04f6f43fbeb98593c3cff5b0a88c9885a962594d",
+          "path": "docs/root-allocation.md"
+        }
+      ]
+    },
+    {
+      "section": "Measured results",
+      "repository": "exact-blackjack-solver",
+      "reviewed_head": "095b6699129c0975c0c9ad347f7eb370c5989975",
+      "paths": [
+        "README.md",
+        "docs/rational-cross-check.md"
+      ],
+      "pins": [
+        {
+          "url": "https://github.com/T92T1914/exact-blackjack-solver/blob/095b6699129c0975c0c9ad347f7eb370c5989975/docs/rational-cross-check.md",
+          "kind": "blob",
+          "ref": "095b6699129c0975c0c9ad347f7eb370c5989975",
+          "path": "docs/rational-cross-check.md"
+        }
+      ]
+    },
+    {
+      "section": "Measured results",
+      "repository": "shipment-exception-workspace",
+      "reviewed_head": "4926dbc01d19ac2c1144c102bca3d5884b964e4e",
+      "paths": [
+        "README.md",
+        "docs/capacity-study.md"
+      ],
+      "pins": [
+        {
+          "url": "https://github.com/T92T1914/shipment-exception-workspace/blob/4926dbc01d19ac2c1144c102bca3d5884b964e4e/docs/capacity-study.md",
+          "kind": "blob",
+          "ref": "4926dbc01d19ac2c1144c102bca3d5884b964e4e",
+          "path": "docs/capacity-study.md"
+        }
+      ]
+    },
+    {
+      "section": "Measured results",
+      "repository": "freight-forecast",
+      "reviewed_head": "3c91521a3a4586b8a7e735052843e0ad1b484ed7",
+      "paths": [
+        "README.md"
+      ],
+      "pins": [
+        {
+          "url": "https://github.com/T92T1914/freight-forecast/blob/3c91521a3a4586b8a7e735052843e0ad1b484ed7/README.md",
+          "kind": "blob",
+          "ref": "3c91521a3a4586b8a7e735052843e0ad1b484ed7",
+          "path": "README.md"
+        }
+      ]
+    },
+    {
+      "section": "Measured results",
+      "repository": "adaptive-timing-engine",
+      "reviewed_head": "ad4d2f2af5768da16af6f5ff1be971a6088fe36a",
+      "paths": [
+        "README.md"
+      ],
+      "pins": [
+        {
+          "url": "https://github.com/T92T1914/adaptive-timing-engine/blob/ad4d2f2af5768da16af6f5ff1be971a6088fe36a/README.md",
+          "kind": "blob",
+          "ref": "ad4d2f2af5768da16af6f5ff1be971a6088fe36a",
+          "path": "README.md"
+        }
+      ]
+    },
+    {
       "section": "Heterogeneous Batch Runtime",
       "repository": "heterogeneous-batch-runtime",
       "reviewed_head": "538697c8f62a7c1568bfd91863a418625ce7518d",

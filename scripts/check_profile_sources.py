@@ -9,6 +9,9 @@ changed after the reviewed head.
 
 A pinned link always resolves, so a link checker cannot see this kind of drift.
 
+The measured results table is checked against assets/profile-results.json: each row
+must show what its record says, and the record must quote the results file.
+
 --check     read the manifest, the README and the explainer inputs, then compare
 --generate  write the manifest from the README and the explainer inputs. A section's
             reviewed head is the newest commit it cites today.
@@ -21,6 +24,7 @@ could not finish.
 """
 
 import argparse
+import base64
 import json
 import os
 from pathlib import Path
@@ -34,6 +38,10 @@ ROOT = Path(__file__).resolve().parents[1]
 README = "README.md"
 INPUTS = "assets/profile-explainers-input.json"
 MANIFEST = "assets/profile-sources.json"
+RESULTS = "assets/profile-results.json"
+CELLS = ("project", "metric", "value", "hardware", "baseline")
+SLOT = re.compile(r"\{(\d)\}")
+NUMBER = re.compile(r"\d+(?:[,.]\d+)*(?:e-?\d+)?")
 OWNER = "T92T1914"
 API = "https://api.github.com"
 OK, STALE, REFUSED = 0, 1, 2
@@ -200,7 +208,82 @@ def cited_paths_changed(paths, names):
     return hits
 
 
-def check(readme_text, inputs, manifest):
+def result_url(row, head):
+    return f"https://github.com/{OWNER}/{row['repository']}/blob/{head}/{row['path']}"
+
+
+def check_results(readme_text, results, manifest):
+    """Return (bad, refused, checked) for the measured results table.
+
+    A row passes when the README shows it cell for cell, every number in its cells
+    appears in its quoted evidence, and the evidence is in the results file at the
+    reviewed head. Each number in the value and the baseline is also put into a slot
+    of a quote from that file, and the filled quote has to be there, so a swapped or
+    changed number fails. The words around the numbers are not checked.
+    """
+    bad, refused, checked = [], [], []
+    heading = results["heading"]
+    heads = {e["repository"]: e["reviewed_head"] for e in manifest["sections"]
+             if e["section"] == heading}
+    table, inside = [], False
+    for line in readme_text.splitlines():
+        if line.startswith("## "):
+            inside = line[3:].strip() == heading
+        elif inside and "|" in line:
+            table.append(line.strip())
+    expected = []
+    for row in results["rows"]:
+        label, already = f"Result {row['project']}", len(bad)
+        head = heads.get(row["repository"])
+        if head is None:
+            bad.append(f"{label}: the manifest has no reviewed head for it under {heading}")
+            continue
+        cells = [row[name] for name in CELLS]
+        expected.append("| " + " | ".join(cells) + f" | [file]({result_url(row, head)}) |")
+        if expected[-1] not in table:
+            bad.append(f"{label}: the README row differs from the record")
+        quoted = set(NUMBER.findall(" ".join(row["evidence"])))
+        templates = []
+        for name in ("value", "baseline"):
+            numbers = NUMBER.findall(row[name])
+            slots = set()
+            for template in row.get("binds", {}).get(name, []):
+                for index in map(int, SLOT.findall(template)):
+                    slots.add(index)
+                if slots and max(slots) >= len(numbers):
+                    bad.append(f"{label}: a {name} quote has more slots than the cell has numbers")
+                    break
+                templates.append(SLOT.sub(lambda m: numbers[int(m.group(1))], template))
+            loose = [n for index, n in enumerate(numbers) if index not in slots]
+            if loose:
+                bad.append(f"{label}: the {name} number {', '.join(loose)} is not tied to a quote")
+        unsupported = [n for cell in cells for n in NUMBER.findall(cell) if n not in quoted]
+        if unsupported:
+            bad.append(f"{label}: no quoted evidence holds " + ", ".join(unsupported))
+        try:
+            data = http_get(f"/repos/{OWNER}/{row['repository']}/contents/"
+                            f"{urllib.parse.quote(row['path'])}?ref={head}")
+            text = " ".join(base64.b64decode(data["content"]).decode("utf-8").split())
+        except Missing:
+            bad.append(f"{label}: {row['path']} is not in the reviewed head")
+            continue
+        except (Refused, KeyError, TypeError, ValueError) as error:
+            refused.append(f"{label}: read refused or unreadable ({error!r})")
+            continue
+        absent = [quote for quote in row["evidence"] + templates
+                  if " ".join(quote.split()) not in text]
+        if absent or not row["evidence"]:
+            bad.append(f"{label}: {row['path']} at {head[:7]} does not say: "
+                       + (absent[0] if absent else "(no evidence listed)"))
+        elif len(bad) == already:
+            checked.append(f"match  {label} against {row['path']} at {head[:7]}")
+    for line in table[2:]:
+        if line not in expected:
+            bad.append(f"The results table has a row the record does not list: {line}")
+    return bad, refused, checked
+
+
+def check(readme_text, inputs, manifest, results=None):
     """Return (exit code, report lines)."""
     lines, stale, refused, bad = [], [], [], []
     listed = {(entry["section"], pin["url"]) for entry in manifest["sections"]
@@ -254,6 +337,15 @@ def check(readme_text, inputs, manifest):
                          + ", ".join(hits))
         else:
             lines.append(f"fresh  {label} ({repo}) at {entry['reviewed_head'][:7]}")
+    if results is None:
+        if (re.search(r"(?m)^## Measured results\s*$", readme_text)
+                or any(e["section"] == "Measured results" for e in manifest["sections"])):
+            bad.append(f"The README has a results table and {RESULTS} is missing")
+    else:
+        result_bad, result_refused, checked = check_results(readme_text, results, manifest)
+        lines += checked
+        bad += result_bad
+        refused += result_refused
     for item in stale:
         lines.append("STALE  " + item)
     for item in bad:
@@ -285,7 +377,10 @@ def main(argv=None):
                   f"{len(manifest['explainers'])} explainers")
             return OK
         manifest = json.loads((root / MANIFEST).read_text(encoding="utf-8"))
-        code, lines = check(readme_text, inputs, manifest)
+        results_path = root / RESULTS
+        results = (json.loads(results_path.read_text(encoding="utf-8"))
+                   if results_path.exists() else None)
+        code, lines = check(readme_text, inputs, manifest, results)
     except (Refused, Missing) as error:
         print("REFUSED " + str(error))
         return REFUSED
