@@ -337,7 +337,7 @@ are separate from the original approximate split route.
 
 Tornado Atlas is an interactive museum of historical tornadoes built around source records, documented paths, footage and the questions those records leave open.
 It holds 80,318 NOAA source records for US years 1950 through 2025 with a first detailed exhibit on El Reno, while historically registered 3D storm reconstructions are still ahead.
-[Project README](https://github.com/T92T1914/tornado-atlas/blob/ce7bf5f2223b6fee541b68150d2406b1eb92d74f/README.md)
+[Project README](https://github.com/T92T1914/tornado-atlas/blob/ace00af04e5665f4f7dfac50a0abc785e04d93cf/README.md)
 
 I have always been interested in tornadoes. I wanted a place where I could look
 up a storm, follow where it went, see the evidence behind its history, and
@@ -360,6 +360,12 @@ is labeled an estimate, not a picture of what the funnel looked like. The
 [design note](https://github.com/T92T1914/tornado-atlas/blob/648b6bf/docs/el-reno-funnel-estimate.md)
 gives each assumption.
 
+A [second replay](https://t92t1914.github.io/tornado-atlas/reconstruction.html?event=bridge-creek-moore-1999)
+covers Bridge Creek and Moore on May 3, 1999. It places the 15 times that
+Speheger, Doswell and Stumpf (2002) print along the path, 13 pinned to a midline
+computed from the published damage outline and 2 carried as stretches of it.
+Every position is labeled an estimate, and it draws no funnel, width or wind.
+
 Reported times, camera observations and illustrative models remain separate.
 The local research desk exports reviewed publication candidates without private
 notes. The museum is usable now. Registered changing appearance and calibrated
@@ -374,7 +380,7 @@ historical damage remain unfinished research goals.
   <img src="assets/explainers/atlas-obscur-wide.png" alt="Three steps in the Tornado Atlas museum. Search 80,318 NOAA source records from 1950 through 2025. Follow one of seven storm accounts, with a path replay for El Reno. Check the evidence dossiers, where each photograph or video links to its source, and an unknown camera position stays marked as unknown." width="900">
 </picture>
 
-Only El Reno has a replay of its path so far. Illustrations in the Atlas are labeled as illustrations.
+Two storms have a replay so far, El Reno and Bridge Creek and Moore. Illustrations in the Atlas are labeled as illustrations.
 [Explore the project](https://t92t1914.github.io/tornado-atlas/) ·
 [Source and limits](PROFILE_EXPLAINERS.md) ·
 [Full size infographic](assets/explainers/atlas-obscur-wide.png)
