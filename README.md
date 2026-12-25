@@ -258,7 +258,7 @@ The figure reuses saved evidence. It does not add a new experiment.</p>
 
 This solver computes blackjack action values from the cards left in the shoe, using binary floating point.
 Recomputed with exact fractions on five named small shoes, 16,734 values differed by at most 4.74e-16 units of the original wager, while the default split path remains an approximation.
-[Project README](https://github.com/T92T1914/exact-blackjack-solver/blob/0cfd5047ef4816d6eac7c9bc509c7e3f4a347b6a/README.md)
+[Project README](https://github.com/T92T1914/exact-blackjack-solver/blob/30114915eabba96d1b352c4eba1dff5c7062f1d4/README.md)
 
 The same hand total does not always mean the same decision when different cards
 remain. This solver follows that distinction through explicit finite shoe models
@@ -286,14 +286,16 @@ checked its arguments. In later runs with the checks removed from both sides of
 the timing, Python took 3.3 to 3.4 times as long as the core's own function on the
 repeated hands, while that function took 1.5 to 1.6 times as long as Python's on
 the repeated dealer requests. The checks have since been made cheaper for shoes
-given as plain int counts. In the latest runs the core still took longer on all
-six repeated requests. Python took 0.74 to 0.78 times as long as the core on the
-dealer and 0.54 to 0.58 times as long on the hands, where again only the core's
-route checked its arguments.
-[Compiled core and its timings](https://github.com/T92T1914/exact-blackjack-solver/blob/0cfd5047ef4816d6eac7c9bc509c7e3f4a347b6a/docs/compiled-core.md)
+given as plain int counts. In the December 17 runs after that change the core
+still took longer on all six repeated requests. Python took 0.74 to 0.78 times as
+long as the core on the dealer and 0.54 to 0.58 times as long on the hands, where
+again only the core's route checked its arguments. In the December 24 runs, after
+a later change to the rank lookup, the core took longer on five of the six. The
+dealer ten up, which that change does not affect, was too close to call.
+[Compiled core and its timings](https://github.com/T92T1914/exact-blackjack-solver/blob/30114915eabba96d1b352c4eba1dff5c7062f1d4/docs/compiled-core.md)
 
 [Explore the models](https://t92t1914.github.io/exact-blackjack-solver/#model-route) ·
-[Calculate and replay the H17 request](https://github.com/T92T1914/exact-blackjack-solver/blob/0cfd5047ef4816d6eac7c9bc509c7e3f4a347b6a/README.md#a-complete-h17-ace-calculation) ·
+[Calculate and replay the H17 request](https://github.com/T92T1914/exact-blackjack-solver/blob/30114915eabba96d1b352c4eba1dff5c7062f1d4/README.md#a-complete-h17-ace-calculation) ·
 [Read the completion evidence](https://github.com/T92T1914/exact-blackjack-solver/blob/259aa8aedf84510887d8dbf3e5bf928c1447458a/docs/ace-terminal-reuse.md)
 
 <picture>
@@ -319,13 +321,13 @@ are separate from the original approximate split route.
   </picture>
 </a>
 
-<a href="https://github.com/T92T1914/exact-blackjack-solver/blob/0cfd5047ef4816d6eac7c9bc509c7e3f4a347b6a/docs/visual-example.md">
+<a href="https://github.com/T92T1914/exact-blackjack-solver/blob/30114915eabba96d1b352c4eba1dff5c7062f1d4/docs/visual-example.md">
   <picture>
-    <source media="(min-width: 1024px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/T92T1914/exact-blackjack-solver/0cfd5047ef4816d6eac7c9bc509c7e3f4a347b6a/docs/blackjack-composition-obscur-wide.png">
-    <source media="(min-width: 1024px) and (prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/T92T1914/exact-blackjack-solver/0cfd5047ef4816d6eac7c9bc509c7e3f4a347b6a/docs/blackjack-composition-clair-wide.png">
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/T92T1914/exact-blackjack-solver/0cfd5047ef4816d6eac7c9bc509c7e3f4a347b6a/docs/blackjack-composition-obscur.png">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/T92T1914/exact-blackjack-solver/0cfd5047ef4816d6eac7c9bc509c7e3f4a347b6a/docs/blackjack-composition-clair.png">
-    <img src="https://raw.githubusercontent.com/T92T1914/exact-blackjack-solver/0cfd5047ef4816d6eac7c9bc509c7e3f4a347b6a/docs/blackjack-composition-clair.png" alt="Two recorded hard 16 hands against a dealer ten. Ten and six prefers hit, while eight, five and three prefers stand. Both expected returns are negative. The exact hit and stand examples are separate from the original approximate split path." width="900">
+    <source media="(min-width: 1024px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/T92T1914/exact-blackjack-solver/30114915eabba96d1b352c4eba1dff5c7062f1d4/docs/blackjack-composition-obscur-wide.png">
+    <source media="(min-width: 1024px) and (prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/T92T1914/exact-blackjack-solver/30114915eabba96d1b352c4eba1dff5c7062f1d4/docs/blackjack-composition-clair-wide.png">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/T92T1914/exact-blackjack-solver/30114915eabba96d1b352c4eba1dff5c7062f1d4/docs/blackjack-composition-obscur.png">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/T92T1914/exact-blackjack-solver/30114915eabba96d1b352c4eba1dff5c7062f1d4/docs/blackjack-composition-clair.png">
+    <img src="https://raw.githubusercontent.com/T92T1914/exact-blackjack-solver/30114915eabba96d1b352c4eba1dff5c7062f1d4/docs/blackjack-composition-clair.png" alt="Two recorded hard 16 hands against a dealer ten. Ten and six prefers hit, while eight, five and three prefers stand. Both expected returns are negative. The exact hit and stand examples are separate from the original approximate split path." width="900">
   </picture>
 </a>
 
