@@ -494,7 +494,7 @@ version 4. This conceptual explanation follows the installed walkthrough.
 
 My logistics background is the starting point for [Freight Forecast](https://github.com/T92T1914/freight-forecast), which forecasts monthly shipment volume on seeded synthetic data and serves the forecasts as a containerized API.
 On 24 held out synthetic months the model's mean absolute error is 226 moves per month against 327 for the same month last year, while a separate study on real index data favors the last observation over the fitted model.
-[Project README](https://github.com/T92T1914/freight-forecast/blob/88c935f9d5719ada0d81195fd6f5b9ff526cb812/README.md)
+[Project README](https://github.com/T92T1914/freight-forecast/blob/3c91521a3a4586b8a7e735052843e0ad1b484ed7/README.md)
 
 The project connects
 chronological evaluation to a FastAPI service, containers and monitoring.
@@ -509,17 +509,20 @@ slightly kinder to the model than real time would be. All 72 starting versions a
 month being forecast had ended, so this is not a month of notice. In 8 of them
 the target month was already there, and the replay dropped it before
 forecasting. A later
-[comparison](https://github.com/T92T1914/freight-forecast/blob/88c935f9d5719ada0d81195fd6f5b9ff526cb812/docs/forecast-comparison.md),
+[comparison](https://github.com/T92T1914/freight-forecast/blob/3c91521a3a4586b8a7e735052843e0ad1b484ed7/docs/forecast-comparison.md),
 planned after I knew the average errors, could not clearly tell that first
 release gap apart from noise. Only one of its two paired tests flagged it on
 absolute error and neither did on squared error, although a second method in the
 same report kept only the last observation under both, and only narrowly.
 Against the latest values both paired tests flagged the gap under both measures.
-The forecast ledger separates issuance, source revisions and corrections. Its
-public example contains no real issued forecast. I issued the first real record
-on November 16, 2026, for December 2026, and a second, targeting January 2027,
-on December 16. Nothing is scored until the February 2027 release.
-A [three step report](https://github.com/T92T1914/freight-forecast/blob/88c935f9d5719ada0d81195fd6f5b9ff526cb812/docs/horizon-evaluation.md)
+The forecast ledger separates issuance, source revisions and corrections. The
+saved example on its public view contains no real issued forecast, and the view
+lists the real records separately as awaiting release. I issued the first real
+record on November 16, 2026, for December 2026, and a second, targeting January
+2027, on December 16. Neither has an outcome yet. The December record can first
+be scored with the BTS release scheduled for February 10, 2027, and the January
+record with the one scheduled for March 10.
+A [three step report](https://github.com/T92T1914/freight-forecast/blob/3c91521a3a4586b8a7e735052843e0ad1b484ed7/docs/horizon-evaluation.md)
 tests the outlook at the horizon the ledger publishes. Over 72 months from 2020
 through 2025, scored on first releases, the last observation's mean absolute
 error is 2.282 index points at three steps against 1.551 at one. Neither the
@@ -534,20 +537,20 @@ Earlier observations supply the features and later months test the predictions.
 This conceptual route keeps the synthetic series separate from the BTS index,
 where the simpler last observation baseline won.
 [Explore the project](https://t92t1914.github.io/freight-forecast/) ·
-[Read the real time replay](https://github.com/T92T1914/freight-forecast/blob/88c935f9d5719ada0d81195fd6f5b9ff526cb812/docs/real-time-evaluation.md) ·
+[Read the real time replay](https://github.com/T92T1914/freight-forecast/blob/3c91521a3a4586b8a7e735052843e0ad1b484ed7/docs/real-time-evaluation.md) ·
 [Source and limits](PROFILE_EXPLAINERS.md) ·
 [Full size infographic](assets/explainers/freight-obscur-wide.png)
 
 <details>
 <summary>Open the retained synthetic forecast figure and appearance alternatives</summary>
 
-<a href="https://github.com/T92T1914/freight-forecast/blob/88c935f9d5719ada0d81195fd6f5b9ff526cb812/docs/visual-example.md">
+<a href="https://github.com/T92T1914/freight-forecast/blob/3c91521a3a4586b8a7e735052843e0ad1b484ed7/docs/visual-example.md">
   <picture>
-    <source media="(min-width: 1024px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/T92T1914/freight-forecast/88c935f9d5719ada0d81195fd6f5b9ff526cb812/docs/freight-forecast-obscur-wide.png">
-    <source media="(min-width: 1024px) and (prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/T92T1914/freight-forecast/88c935f9d5719ada0d81195fd6f5b9ff526cb812/docs/freight-forecast-clair-wide.png">
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/T92T1914/freight-forecast/88c935f9d5719ada0d81195fd6f5b9ff526cb812/docs/freight-forecast-obscur.png">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/T92T1914/freight-forecast/88c935f9d5719ada0d81195fd6f5b9ff526cb812/docs/freight-forecast-clair.png">
-    <img src="https://raw.githubusercontent.com/T92T1914/freight-forecast/88c935f9d5719ada0d81195fd6f5b9ff526cb812/docs/freight-forecast-clair.png" alt="Recorded synthetic shipments over 24 test months. Model mean absolute error is 226 moves per month versus 327 for the same month last year. Each prediction uses prior observations." width="900">
+    <source media="(min-width: 1024px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/T92T1914/freight-forecast/3c91521a3a4586b8a7e735052843e0ad1b484ed7/docs/freight-forecast-obscur-wide.png">
+    <source media="(min-width: 1024px) and (prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/T92T1914/freight-forecast/3c91521a3a4586b8a7e735052843e0ad1b484ed7/docs/freight-forecast-clair-wide.png">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/T92T1914/freight-forecast/3c91521a3a4586b8a7e735052843e0ad1b484ed7/docs/freight-forecast-obscur.png">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/T92T1914/freight-forecast/3c91521a3a4586b8a7e735052843e0ad1b484ed7/docs/freight-forecast-clair.png">
+    <img src="https://raw.githubusercontent.com/T92T1914/freight-forecast/3c91521a3a4586b8a7e735052843e0ad1b484ed7/docs/freight-forecast-clair.png" alt="Recorded synthetic shipments over 24 test months. Model mean absolute error is 226 moves per month versus 327 for the same month last year. Each prediction uses prior observations." width="900">
   </picture>
 </a>
 
