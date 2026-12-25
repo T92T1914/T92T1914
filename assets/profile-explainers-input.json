@@ -6,7 +6,7 @@
       "id": "runtime",
       "title": "Heterogeneous Batch Runtime",
       "repository": "heterogeneous-batch-runtime",
-      "source_revision": "7e408869df15bccceac4c87d91a0a15dbeda5860",
+      "source_revision": "538697c8f62a7c1568bfd91863a418625ce7518d",
       "source_paths": [
         "README.md",
         "docs/sycl-cuda-results.md"
@@ -141,7 +141,7 @@
       "id": "ragged",
       "title": "Ragged Pooling for PyTorch",
       "repository": "ragged-pool",
-      "source_revision": "496ffb6fea0f9ec40ee199b2f546fcb9546bc762",
+      "source_revision": "5dc129e50398b7edc47463542dc9d8689e17f225",
       "source_paths": [
         "README.md",
         "docs/contract.md"
@@ -227,7 +227,7 @@
       "id": "solver",
       "title": "Exact Blackjack Solver",
       "repository": "exact-blackjack-solver",
-      "source_revision": "30114915eabba96d1b352c4eba1dff5c7062f1d4",
+      "source_revision": "7b25bb57c871fac2fdb2c66a35dea62cb048025c",
       "source_paths": [
         "docs/visual-example.md",
         "docs/visual-example-data.json"
@@ -241,27 +241,27 @@
       "reused_artifacts": {
         "wide.png": {
           "repository": "exact-blackjack-solver",
-          "revision": "30114915eabba96d1b352c4eba1dff5c7062f1d4",
+          "revision": "7b25bb57c871fac2fdb2c66a35dea62cb048025c",
           "path": "docs/blackjack-composition-obscur-wide.png",
-          "sha256": "a2467cbac69bca6554ad5c43e4e08c2c84d12e917c8fd65eae1eb4bd5c5ff54e"
+          "sha256": "3e1152fa2dc51da72db614294d4d1bead92b93ecbb4be972ec9796c9ef5fc0b0"
         },
         "wide.svg": {
           "repository": "exact-blackjack-solver",
-          "revision": "30114915eabba96d1b352c4eba1dff5c7062f1d4",
+          "revision": "7b25bb57c871fac2fdb2c66a35dea62cb048025c",
           "path": "docs/blackjack-composition-obscur-wide.svg",
-          "sha256": "8615856256d4e032db7ef6216b8d37982c0617355168aa822d466cf16be5a720"
+          "sha256": "2b169502fa82b6e58ed8fee00751451d8057e39c49f6b485eaa547c70612e4d7"
         },
         "narrow.png": {
           "repository": "exact-blackjack-solver",
-          "revision": "30114915eabba96d1b352c4eba1dff5c7062f1d4",
+          "revision": "7b25bb57c871fac2fdb2c66a35dea62cb048025c",
           "path": "docs/blackjack-composition-obscur.png",
-          "sha256": "6b76ddc8cd135d5606465f7d96d5b31c059a8eb0e1cc76e7e8dd98919d839b3a"
+          "sha256": "7bc284375965334c61e353a71ea2aa27fd593a5b8e8c98379960fbd196b49063"
         },
         "narrow.svg": {
           "repository": "exact-blackjack-solver",
-          "revision": "30114915eabba96d1b352c4eba1dff5c7062f1d4",
+          "revision": "7b25bb57c871fac2fdb2c66a35dea62cb048025c",
           "path": "docs/blackjack-composition-obscur.svg",
-          "sha256": "c45a1e6108d36f6e0201673c284ef2ce37f5437c8325125efceb4582176a5558"
+          "sha256": "6410fc52647532729664585867b30be0a5174ab0c5ac4b9ea0812938b8942960"
         }
       },
       "alt": "Two hard-16 hands against a dealer ten have different remaining-card compositions and exact hit/stand expected returns. Hit 10 plus 6 and stand on 8 plus 5 plus 3; both returns remain negative."
@@ -270,7 +270,7 @@
       "id": "atlas",
       "title": "Tornado Atlas",
       "repository": "tornado-atlas",
-      "source_revision": "ce7bf5f2223b6fee541b68150d2406b1eb92d74f",
+      "source_revision": "ace00af04e5665f4f7dfac50a0abc785e04d93cf",
       "source_paths": [
         "README.md",
         "docs/event-replay-packages.md",
@@ -284,7 +284,7 @@
       "renderer": "project-specific",
       "figure_class": "conceptual mechanism",
       "data": {
-        "source": "README.md of tornado-atlas at ce7bf5f, paragraphs on the atlas record count, the evidence dossiers and the seven accounts. docs/event-replay-packages.md and the README say Joplin has no reviewed replay, so the path replay is claimed for El Reno only.",
+        "source": "README.md of tornado-atlas at ace00af, paragraphs on the atlas record count, the evidence dossiers and the seven accounts. docs/event-replay-packages.md and the README say Joplin has no reviewed replay, so among the seven accounts the path replay is claimed for El Reno only. The Bridge Creek and Moore replay belongs to a storm outside the seven.",
         "steps": [
           {
             "title": "1 Search the records",
@@ -309,7 +309,7 @@
       "id": "shipment",
       "title": "Shipment Exception Workspace",
       "repository": "shipment-exception-workspace",
-      "source_revision": "9bcdb1f8660968cf28926632f2d157591eb9f962",
+      "source_revision": "56541866da5bc3ec44a53705877805f68e0fbd27",
       "source_paths": [
         "README.md",
         "docs/operator-walkthrough.md",
@@ -390,7 +390,7 @@
       "id": "themes",
       "title": "Clair and Obscur",
       "repository": "clair-obscur-themes",
-      "source_revision": "25d367cd50f3413ad4e97132710dce5873e88f6b",
+      "source_revision": "59c8e54cd2de986fab64f0db565d947af6c13fd4",
       "source_paths": [
         "README.md",
         "docs/acceptance.md",
@@ -404,7 +404,7 @@
       "renderer": "project-specific",
       "figure_class": "conceptual mechanism",
       "data": {
-        "source": "tokens-monochrome.json version 1.0.0 and the README of clair-obscur-themes at 25d367c, application table and opening paragraph.",
+        "source": "tokens-monochrome.json version 1.0.0 and the README of clair-obscur-themes at 59c8e54, application table and opening paragraph.",
         "rows": [
           [
             "Background",

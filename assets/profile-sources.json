@@ -687,7 +687,7 @@
     {
       "id": "runtime",
       "repository": "heterogeneous-batch-runtime",
-      "reviewed_head": "7e408869df15bccceac4c87d91a0a15dbeda5860",
+      "reviewed_head": "538697c8f62a7c1568bfd91863a418625ce7518d",
       "paths": [
         "README.md",
         "docs/sycl-cuda-results.md"
@@ -696,7 +696,7 @@
     {
       "id": "ragged",
       "repository": "ragged-pool",
-      "reviewed_head": "496ffb6fea0f9ec40ee199b2f546fcb9546bc762",
+      "reviewed_head": "5dc129e50398b7edc47463542dc9d8689e17f225",
       "paths": [
         "README.md",
         "docs/contract.md"
@@ -714,7 +714,7 @@
     {
       "id": "solver",
       "repository": "exact-blackjack-solver",
-      "reviewed_head": "30114915eabba96d1b352c4eba1dff5c7062f1d4",
+      "reviewed_head": "7b25bb57c871fac2fdb2c66a35dea62cb048025c",
       "paths": [
         "docs/visual-example.md",
         "docs/visual-example-data.json"
@@ -723,7 +723,7 @@
     {
       "id": "atlas",
       "repository": "tornado-atlas",
-      "reviewed_head": "ce7bf5f2223b6fee541b68150d2406b1eb92d74f",
+      "reviewed_head": "ace00af04e5665f4f7dfac50a0abc785e04d93cf",
       "paths": [
         "README.md",
         "docs/event-replay-packages.md",
@@ -733,7 +733,7 @@
     {
       "id": "shipment",
       "repository": "shipment-exception-workspace",
-      "reviewed_head": "9bcdb1f8660968cf28926632f2d157591eb9f962",
+      "reviewed_head": "56541866da5bc3ec44a53705877805f68e0fbd27",
       "paths": [
         "README.md",
         "docs/operator-walkthrough.md",
@@ -762,7 +762,7 @@
     {
       "id": "themes",
       "repository": "clair-obscur-themes",
-      "reviewed_head": "25d367cd50f3413ad4e97132710dce5873e88f6b",
+      "reviewed_head": "59c8e54cd2de986fab64f0db565d947af6c13fd4",
       "paths": [
         "README.md",
         "docs/acceptance.md",
