@@ -31,7 +31,7 @@ opportunities, especially work involving C++, Python, research tools and softwar
 
 My main systems project is a C++20 runtime that compares three numerical workloads across CPU and GPU execution.
 In its optional image classifier, [batching](https://github.com/T92T1914/heterogeneous-batch-runtime/blob/5d51afd321fc56e1e316ec3ce202d03cd6279146/docs/batching-results.md) reduced complete request cost for two and eight images within each provider, but the CPU stayed faster in every tested batch and the one image CPU result was inconclusive.
-[Project README](https://github.com/T92T1914/heterogeneous-batch-runtime/blob/0037bbe721e7c778b502e553ba4be70e7bf959c7/README.md)
+[Project README](https://github.com/T92T1914/heterogeneous-batch-runtime/blob/538697c8f62a7c1568bfd91863a418625ce7518d/README.md)
 
 The runtime has scalar, optimized CPU and optional
 CUDA paths. Installed consumers can discover compiled backends without confusing

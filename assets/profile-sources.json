@@ -7,7 +7,7 @@
     {
       "section": "Heterogeneous Batch Runtime",
       "repository": "heterogeneous-batch-runtime",
-      "reviewed_head": "0037bbe721e7c778b502e553ba4be70e7bf959c7",
+      "reviewed_head": "538697c8f62a7c1568bfd91863a418625ce7518d",
       "paths": [
         "README.md",
         "docs/backend-discovery.md",
@@ -28,9 +28,9 @@
           "path": "docs/batching-results.md"
         },
         {
-          "url": "https://github.com/T92T1914/heterogeneous-batch-runtime/blob/0037bbe721e7c778b502e553ba4be70e7bf959c7/README.md",
+          "url": "https://github.com/T92T1914/heterogeneous-batch-runtime/blob/538697c8f62a7c1568bfd91863a418625ce7518d/README.md",
           "kind": "blob",
-          "ref": "0037bbe721e7c778b502e553ba4be70e7bf959c7",
+          "ref": "538697c8f62a7c1568bfd91863a418625ce7518d",
           "path": "README.md"
         },
         {
