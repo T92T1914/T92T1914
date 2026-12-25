@@ -31,7 +31,7 @@ opportunities, especially work involving C++, Python, research tools and softwar
 
 My main systems project is a C++20 runtime that compares three numerical workloads across CPU and GPU execution.
 In its optional image classifier, [batching](https://github.com/T92T1914/heterogeneous-batch-runtime/blob/5d51afd321fc56e1e316ec3ce202d03cd6279146/docs/batching-results.md) reduced complete request cost for two and eight images within each provider, but the CPU stayed faster in every tested batch and the one image CPU result was inconclusive.
-[Project README](https://github.com/T92T1914/heterogeneous-batch-runtime/blob/0d1e7d66ad3fcaa15878968289d19b77bc000d0b/README.md)
+[Project README](https://github.com/T92T1914/heterogeneous-batch-runtime/blob/538697c8f62a7c1568bfd91863a418625ce7518d/README.md)
 
 The runtime has scalar, optimized CPU and optional
 CUDA paths. Installed consumers can discover compiled backends without confusing
@@ -89,7 +89,7 @@ It was made from that page's tables of medians and adds no new timing.
 
 This small PyTorch component combines each group of items, whatever its length, into one vector using softmax weights.
 Ordinary PyTorch composition already expresses the operation, and the project claims no new algorithm and no general performance advantage.
-[Project README](https://github.com/T92T1914/ragged-pool/blob/496ffb6fea0f9ec40ee199b2f546fcb9546bc762/README.md)
+[Project README](https://github.com/T92T1914/ragged-pool/blob/5dc129e50398b7edc47463542dc9d8689e17f225/README.md)
 
 C++ handles the CPU
 forward and backward operations, and Python connects them to training. The package
@@ -117,7 +117,7 @@ new sanitizer result.
 
 The companion's forward kernel, admission check and backward kernel now run in
 parallel by default, in place of the earlier versions, which stay
-selectable. The [complete call note](https://github.com/T92T1914/ragged-pool/blob/496ffb6fea0f9ec40ee199b2f546fcb9546bc762/cuda/COMPLETE_CALL.md)
+selectable. The [complete call note](https://github.com/T92T1914/ragged-pool/blob/5dc129e50398b7edc47463542dc9d8689e17f225/cuda/COMPLETE_CALL.md)
 records its predictions, committed before that card was timed. The study held 66
 of its 73 predictions, and in its forward plus backward step the eager PyTorch
 composition still finished first on one of the fourteen shapes, Skewed full
@@ -127,7 +127,11 @@ batch. Compute Sanitizer ran on the build with those defaults. On December 16,
 tool in the first run, because the PyTorch profiler they read could not start its
 CUDA tracing beside a sanitizer tool. The second run left those three out and
 passed the other 504. The counts cover the launches those tests make on one card.
-[Sanitizer runs and their limits](https://github.com/T92T1914/ragged-pool/blob/496ffb6fea0f9ec40ee199b2f546fcb9546bc762/cuda/COMPLETE_CALL.md#compute-sanitizer)
+[Sanitizer runs and their limits](https://github.com/T92T1914/ragged-pool/blob/5dc129e50398b7edc47463542dc9d8689e17f225/cuda/COMPLETE_CALL.md#compute-sanitizer)
+A third forward kernel, written in Triton, is an option and not the default. In
+its [study](https://github.com/T92T1914/ragged-pool/blob/5dc129e50398b7edc47463542dc9d8689e17f225/cuda/TRITON_KERNEL.md#results)
+19 of 29 predictions held, it took less kernel time than the default on two of
+the fourteen shapes, and no Compute Sanitizer run covers it.
 The project makes no general speed claim.
 
 Separate bounded CUDA routes now cover padded inputs, dynamic training, trusted
@@ -174,9 +178,10 @@ training mechanism, while the supported derivative boundaries remain above.
 
 This project uses Monte Carlo tree search to choose actions in a small combat simulator.
 On sixteen controlled modeled states at 32 simulations and a one round horizon, an optional root allocation treatment reduced mean first action reference loss by about 53.2 percent, but the later encounter comparison was inconclusive about which policy wins more often and the standard search policy remains the default.
-[Project README](https://github.com/T92T1914/mcts-combat-engine/blob/1e01e6a0f0426d2498116270a39e7abc4c37e47a/README.md)
+[Project README](https://github.com/T92T1914/mcts-combat-engine/blob/04f6f43fbeb98593c3cff5b0a88c9885a962594d/README.md)
 
-The search samples possible futures in a compact turn based model. The Python engine stays separate from the companion that
+I built this to explore how a search chooses an action when the outcome can
+change. The search samples possible futures in a compact turn based model. The Python engine stays separate from the companion that
 records decisions and encounters, replays matching records without search and
 inspects saved evidence.
 
@@ -199,8 +204,11 @@ accounting limited to its owned container and descendants.
 
 I also counted whether an exact solver could check the search at full depth. Of
 425 saved states, 6 fit under a cap of 1,000,000 branches, so I did not build
-the solver. The [counting record](https://github.com/T92T1914/mcts-combat-engine/blob/1e01e6a0f0426d2498116270a39e7abc4c37e47a/docs/endgame-values.md)
+the solver. The [counting record](https://github.com/T92T1914/mcts-combat-engine/blob/04f6f43fbeb98593c3cff5b0a88c9885a962594d/docs/endgame-values.md)
 keeps every count and states what the pass did not test.
+
+The useful part for me is being able to trace a choice back to its samples, its
+assumptions and the benchmark that tested it.
 
 [Explore the decisions](https://t92t1914.github.io/mcts-combat-engine/) ·
 [Read the encounter finding](https://github.com/T92T1914/mcts-combat-engine/blob/2a8d2ac354415d765542d61b195dd01baf9c475c/docs/encounter-outcomes.md) ·
@@ -258,13 +266,18 @@ The figure reuses saved evidence. It does not add a new experiment.</p>
 
 This solver computes blackjack action values from the cards left in the shoe, using binary floating point.
 Recomputed with exact fractions on five named small shoes, 16,734 values differed by at most 4.74e-16 units of the original wager, while the default split path remains an approximation.
-[Project README](https://github.com/T92T1914/exact-blackjack-solver/blob/30114915eabba96d1b352c4eba1dff5c7062f1d4/README.md)
+[Project README](https://github.com/T92T1914/exact-blackjack-solver/blob/7b25bb57c871fac2fdb2c66a35dea62cb048025c/README.md)
 
 The same hand total does not always mean the same decision when different cards
-remain. This solver follows that distinction through explicit finite shoe models
-and hidden dealer information. Separate
+remain. I wanted to follow that difference down to the cards left in the shoe,
+then check the calculations with an independent simulation. The solver does this
+through explicit finite shoe models and hidden dealer information. Separate
 bounded common shoe models preserve shared depletion and combined settlement,
 with their own information and wager conventions.
+
+This project gives me a concrete way to work on dynamic programming, state
+representation and independent verification. I want someone to be able to
+inspect a result, reproduce it and see where the supported model stops.
 
 One H17 ace request, where the dealer hits soft 17, returns all four original
 action values at 82,780 states under the unchanged 100,000 state cap. This is one
@@ -291,11 +304,14 @@ still took longer on all six repeated requests. Python took 0.74 to 0.78 times a
 long as the core on the dealer and 0.54 to 0.58 times as long on the hands, where
 again only the core's route checked its arguments. In the December 24 runs, after
 a later change to the rank lookup, the core took longer on five of the six. The
-dealer ten up, which that change does not affect, was too close to call.
-[Compiled core and its timings](https://github.com/T92T1914/exact-blackjack-solver/blob/30114915eabba96d1b352c4eba1dff5c7062f1d4/docs/compiled-core.md)
+dealer ten up, which that change does not affect, was too close to call. A
+native harness with no Python and no nanobind later timed single core calls. In
+its one saved run the median repeated call took 40 ns on the dealer and 50 ns on
+the hands, and the p99 was 90 ns or less on all six, clock reads included.
+[Compiled core and its timings](https://github.com/T92T1914/exact-blackjack-solver/blob/7b25bb57c871fac2fdb2c66a35dea62cb048025c/docs/compiled-core.md)
 
 [Explore the models](https://t92t1914.github.io/exact-blackjack-solver/#model-route) ·
-[Calculate and replay the H17 request](https://github.com/T92T1914/exact-blackjack-solver/blob/30114915eabba96d1b352c4eba1dff5c7062f1d4/README.md#a-complete-h17-ace-calculation) ·
+[Calculate and replay the H17 request](https://github.com/T92T1914/exact-blackjack-solver/blob/7b25bb57c871fac2fdb2c66a35dea62cb048025c/README.md#a-complete-h17-ace-calculation) ·
 [Read the completion evidence](https://github.com/T92T1914/exact-blackjack-solver/blob/259aa8aedf84510887d8dbf3e5bf928c1447458a/docs/ace-terminal-reuse.md)
 
 <picture>
@@ -321,13 +337,13 @@ are separate from the original approximate split route.
   </picture>
 </a>
 
-<a href="https://github.com/T92T1914/exact-blackjack-solver/blob/30114915eabba96d1b352c4eba1dff5c7062f1d4/docs/visual-example.md">
+<a href="https://github.com/T92T1914/exact-blackjack-solver/blob/7b25bb57c871fac2fdb2c66a35dea62cb048025c/docs/visual-example.md">
   <picture>
-    <source media="(min-width: 1024px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/T92T1914/exact-blackjack-solver/30114915eabba96d1b352c4eba1dff5c7062f1d4/docs/blackjack-composition-obscur-wide.png">
-    <source media="(min-width: 1024px) and (prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/T92T1914/exact-blackjack-solver/30114915eabba96d1b352c4eba1dff5c7062f1d4/docs/blackjack-composition-clair-wide.png">
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/T92T1914/exact-blackjack-solver/30114915eabba96d1b352c4eba1dff5c7062f1d4/docs/blackjack-composition-obscur.png">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/T92T1914/exact-blackjack-solver/30114915eabba96d1b352c4eba1dff5c7062f1d4/docs/blackjack-composition-clair.png">
-    <img src="https://raw.githubusercontent.com/T92T1914/exact-blackjack-solver/30114915eabba96d1b352c4eba1dff5c7062f1d4/docs/blackjack-composition-clair.png" alt="Two recorded hard 16 hands against a dealer ten. Ten and six prefers hit, while eight, five and three prefers stand. Both expected returns are negative. The exact hit and stand examples are separate from the original approximate split path." width="900">
+    <source media="(min-width: 1024px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/T92T1914/exact-blackjack-solver/7b25bb57c871fac2fdb2c66a35dea62cb048025c/docs/blackjack-composition-obscur-wide.png">
+    <source media="(min-width: 1024px) and (prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/T92T1914/exact-blackjack-solver/7b25bb57c871fac2fdb2c66a35dea62cb048025c/docs/blackjack-composition-clair-wide.png">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/T92T1914/exact-blackjack-solver/7b25bb57c871fac2fdb2c66a35dea62cb048025c/docs/blackjack-composition-obscur.png">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/T92T1914/exact-blackjack-solver/7b25bb57c871fac2fdb2c66a35dea62cb048025c/docs/blackjack-composition-clair.png">
+    <img src="https://raw.githubusercontent.com/T92T1914/exact-blackjack-solver/7b25bb57c871fac2fdb2c66a35dea62cb048025c/docs/blackjack-composition-clair.png" alt="Two recorded hard 16 hands against a dealer ten. Ten and six prefers hit, while eight, five and three prefers stand. Both expected returns are negative. The exact hit and stand examples are separate from the original approximate split path." width="900">
   </picture>
 </a>
 
