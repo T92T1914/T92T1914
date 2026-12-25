@@ -403,6 +403,7 @@
       "reviewed_head": "56541866da5bc3ec44a53705877805f68e0fbd27",
       "paths": [
         "README.md",
+        "docs/ACCESSIBILITY.md",
         "docs/DESIGN.md",
         "docs/backup-and-restore.md",
         "docs/capacity-study.md",
@@ -425,15 +426,15 @@
           "path": "docs/dependency-outages.md"
         },
         {
-          "url": "https://github.com/T92T1914/shipment-exception-workspace/releases/tag/v0.9.1",
+          "url": "https://github.com/T92T1914/shipment-exception-workspace/releases/tag/v0.10.0",
           "kind": "releases/tag",
-          "ref": "v0.9.1",
+          "ref": "v0.10.0",
           "path": ""
         },
         {
-          "url": "https://github.com/T92T1914/shipment-exception-workspace/blob/d896ee50cac361a2e59a9d8abc09e0bd116c8ddb/docs/install.md",
+          "url": "https://github.com/T92T1914/shipment-exception-workspace/blob/56541866da5bc3ec44a53705877805f68e0fbd27/docs/install.md",
           "kind": "blob",
-          "ref": "d896ee50cac361a2e59a9d8abc09e0bd116c8ddb",
+          "ref": "56541866da5bc3ec44a53705877805f68e0fbd27",
           "path": "docs/install.md"
         },
         {
@@ -441,6 +442,12 @@
           "kind": "blob",
           "ref": "618aa4f18394064004318ea3619ae2412d609c8c",
           "path": "docs/operator-walkthrough.md"
+        },
+        {
+          "url": "https://github.com/T92T1914/shipment-exception-workspace/blob/56541866da5bc3ec44a53705877805f68e0fbd27/docs/ACCESSIBILITY.md",
+          "kind": "blob",
+          "ref": "56541866da5bc3ec44a53705877805f68e0fbd27",
+          "path": "docs/ACCESSIBILITY.md"
         },
         {
           "url": "https://github.com/T92T1914/shipment-exception-workspace/blob/d896ee50cac361a2e59a9d8abc09e0bd116c8ddb/docs/hosted-demo.md",
