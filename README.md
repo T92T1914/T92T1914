@@ -594,14 +594,15 @@ calculation has stopped. The retained worker example computes payloads `0` and
 
 [Clair and Obscur](https://t92t1914.github.io/clair-obscur-themes/) are two appearances built around black and white, covering application themes, phone icons and a Garmin watch face candidate.
 All downloads are labeled as previews while native acceptance remains open.
-[Project README](https://github.com/T92T1914/clair-obscur-themes/blob/d7d3fb4d4f181dd1842c0d032684eec920d270c0/README.md)
+[Project README](https://github.com/T92T1914/clair-obscur-themes/blob/59c8e54cd2de986fab64f0db565d947af6c13fd4/README.md)
 
 The shared visual theme family has downloadable packages and previews, installation guidance
 and recovery instructions. Package and browser preview checks remain separate from complete
 native compatibility, restart persistence, signing and store approval. The shared
-palette also supplies a [Garmin watch face candidate](https://github.com/T92T1914/clair-obscur-themes/blob/d7d3fb4d4f181dd1842c0d032684eec920d270c0/docs/garmin-watchface.md)
-and [phone icons](https://github.com/T92T1914/clair-obscur-themes/blob/d7d3fb4d4f181dd1842c0d032684eec920d270c0/docs/samsung-icons.md).
-The current watch source is 0.14.0, a simulator checked candidate.
+palette also supplies a [Garmin watch face candidate](https://github.com/T92T1914/clair-obscur-themes/blob/59c8e54cd2de986fab64f0db565d947af6c13fd4/docs/garmin-watchface.md)
+and [phone icons](https://github.com/T92T1914/clair-obscur-themes/blob/59c8e54cd2de986fab64f0db565d947af6c13fd4/docs/samsung-icons.md).
+The current watch source is 0.15.0, a simulator checked candidate that offers
+Clair and Obscur as two styles in the face editor on the watch.
 The 0.12.0 watch face, the version recorded on the watch, has simulator results
 for its active views and a bounded simulator check of its corrected always on
 cycle. It was transferred once to the target watch on November 4, 2026, with an
