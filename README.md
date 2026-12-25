@@ -385,7 +385,7 @@ Only El Reno has a replay of its path so far. Illustrations in the Atlas are lab
 
 [Shipment Exception Workspace](https://github.com/T92T1914/shipment-exception-workspace) is a small React and Python application for creating, finding, inspecting, assigning and resolving synthetic shipment exceptions.
 On one declared synthetic local Windows and PostgreSQL workload, all 5,400 measured requests completed correctly across 24 fresh state replicates.
-[Project README](https://github.com/T92T1914/shipment-exception-workspace/blob/56541866da5bc3ec44a53705877805f68e0fbd27/README.md)
+[Project README](https://github.com/T92T1914/shipment-exception-workspace/blob/1d35f135b04ec3353671ddd2cdc45150ec044177/README.md)
 
 The application is built with React and TypeScript, FastAPI and
 PostgreSQL. Operators in the seeded organizations can create exceptions, search
@@ -407,7 +407,7 @@ may already be saved. Recovery does not automatically repeat uncertain writes.
 The [v0.10.0 release](https://github.com/T92T1914/shipment-exception-workspace/releases/tag/v0.10.0)
 is the current download. It
 provides the installable application with its built frontend, and the
-[installation guide](https://github.com/T92T1914/shipment-exception-workspace/blob/56541866da5bc3ec44a53705877805f68e0fbd27/docs/install.md)
+[installation guide](https://github.com/T92T1914/shipment-exception-workspace/blob/1d35f135b04ec3353671ddd2cdc45150ec044177/docs/install.md)
 describes the supported local PostgreSQL route for that package. Version 0.10.0
 keeps schema 4, so an existing schema 4 local workspace needs no migration. The
 [operator walkthrough](https://github.com/T92T1914/shipment-exception-workspace/blob/618aa4f18394064004318ea3619ae2412d609c8c/docs/operator-walkthrough.md)
@@ -415,7 +415,7 @@ was recorded on an installed v0.9.0 candidate. It shows creation, a competing
 edit, stale version refusal and recovery after a deliberately interrupted
 committed response.
 
-The [accessibility record](https://github.com/T92T1914/shipment-exception-workspace/blob/56541866da5bc3ec44a53705877805f68e0fbd27/docs/ACCESSIBILITY.md)
+The [accessibility record](https://github.com/T92T1914/shipment-exception-workspace/blob/1d35f135b04ec3353671ddd2cdc45150ec044177/docs/ACCESSIBILITY.md)
 shows which tests of the federal ICT Testing Baseline have a partial automated
 check. No manual test has run, and it is not a conformance claim.
 
