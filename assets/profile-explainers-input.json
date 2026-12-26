@@ -141,7 +141,7 @@
       "id": "ragged",
       "title": "Ragged Pooling for PyTorch",
       "repository": "ragged-pool",
-      "source_revision": "13f34332e1c0ed099c9b84bdc4421d2676b38d84",
+      "source_revision": "838a52343eedd33889f5b6c155c8b2fcdde2c1bf",
       "source_paths": [
         "README.md",
         "docs/contract.md"

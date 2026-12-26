@@ -24,16 +24,16 @@
     {
       "section": "Measured results",
       "repository": "ragged-pool",
-      "reviewed_head": "13f34332e1c0ed099c9b84bdc4421d2676b38d84",
+      "reviewed_head": "838a52343eedd33889f5b6c155c8b2fcdde2c1bf",
       "paths": [
         "README.md",
         "cuda/COMPLETE_CALL.md"
       ],
       "pins": [
         {
-          "url": "https://github.com/T92T1914/ragged-pool/blob/13f34332e1c0ed099c9b84bdc4421d2676b38d84/cuda/COMPLETE_CALL.md",
+          "url": "https://github.com/T92T1914/ragged-pool/blob/838a52343eedd33889f5b6c155c8b2fcdde2c1bf/cuda/COMPLETE_CALL.md",
           "kind": "blob",
-          "ref": "13f34332e1c0ed099c9b84bdc4421d2676b38d84",
+          "ref": "838a52343eedd33889f5b6c155c8b2fcdde2c1bf",
           "path": "cuda/COMPLETE_CALL.md"
         }
       ]
@@ -203,10 +203,11 @@
     {
       "section": "Ragged Pooling for PyTorch",
       "repository": "ragged-pool",
-      "reviewed_head": "13f34332e1c0ed099c9b84bdc4421d2676b38d84",
+      "reviewed_head": "838a52343eedd33889f5b6c155c8b2fcdde2c1bf",
       "paths": [
         "README.md",
         "cuda/COMPLETE_CALL.md",
+        "cuda/CUDA_GRAPH.md",
         "cuda/README.md",
         "cuda/TRITON_KERNEL.md",
         "cuda/evidence/compiled-windows-sm89-20261021.json",
@@ -224,9 +225,9 @@
       ],
       "pins": [
         {
-          "url": "https://github.com/T92T1914/ragged-pool/blob/13f34332e1c0ed099c9b84bdc4421d2676b38d84/README.md",
+          "url": "https://github.com/T92T1914/ragged-pool/blob/838a52343eedd33889f5b6c155c8b2fcdde2c1bf/README.md",
           "kind": "blob",
-          "ref": "13f34332e1c0ed099c9b84bdc4421d2676b38d84",
+          "ref": "838a52343eedd33889f5b6c155c8b2fcdde2c1bf",
           "path": "README.md"
         },
         {
@@ -248,16 +249,22 @@
           "path": "docs/releases/v0.2.0.md"
         },
         {
-          "url": "https://github.com/T92T1914/ragged-pool/blob/13f34332e1c0ed099c9b84bdc4421d2676b38d84/cuda/COMPLETE_CALL.md",
+          "url": "https://github.com/T92T1914/ragged-pool/blob/838a52343eedd33889f5b6c155c8b2fcdde2c1bf/cuda/COMPLETE_CALL.md",
           "kind": "blob",
-          "ref": "13f34332e1c0ed099c9b84bdc4421d2676b38d84",
+          "ref": "838a52343eedd33889f5b6c155c8b2fcdde2c1bf",
           "path": "cuda/COMPLETE_CALL.md"
         },
         {
-          "url": "https://github.com/T92T1914/ragged-pool/blob/13f34332e1c0ed099c9b84bdc4421d2676b38d84/cuda/TRITON_KERNEL.md",
+          "url": "https://github.com/T92T1914/ragged-pool/blob/838a52343eedd33889f5b6c155c8b2fcdde2c1bf/cuda/TRITON_KERNEL.md",
           "kind": "blob",
-          "ref": "13f34332e1c0ed099c9b84bdc4421d2676b38d84",
+          "ref": "838a52343eedd33889f5b6c155c8b2fcdde2c1bf",
           "path": "cuda/TRITON_KERNEL.md"
+        },
+        {
+          "url": "https://github.com/T92T1914/ragged-pool/blob/838a52343eedd33889f5b6c155c8b2fcdde2c1bf/cuda/CUDA_GRAPH.md",
+          "kind": "blob",
+          "ref": "838a52343eedd33889f5b6c155c8b2fcdde2c1bf",
+          "path": "cuda/CUDA_GRAPH.md"
         },
         {
           "url": "https://github.com/T92T1914/ragged-pool/blob/f2031fe8297df24c407413ac76856fc5feabe53b/docs/contract.md",
@@ -861,7 +868,7 @@
     {
       "id": "ragged",
       "repository": "ragged-pool",
-      "reviewed_head": "13f34332e1c0ed099c9b84bdc4421d2676b38d84",
+      "reviewed_head": "838a52343eedd33889f5b6c155c8b2fcdde2c1bf",
       "paths": [
         "README.md",
         "docs/contract.md"
