@@ -216,12 +216,15 @@ def full_sections(readme_text, repo):
     """Return the headings of the project sections that link the repository."""
     link = re.compile(rf"(?:github\.com/{OWNER}|{OWNER.lower()}\.github\.io)/"
                       rf"{re.escape(repo)}(?![\w-])", re.IGNORECASE)
-    heading, found = None, []
+    heading, found, fenced = None, [], False
     for line in readme_text.splitlines():
-        if line.startswith("### "):
+        if line.lstrip().startswith(("```", "~~~")):
+            fenced = not fenced
+        elif not fenced and line.startswith("### "):
             heading = line[4:].strip()
-        elif line.startswith(("# ", "## ")):
-            heading = None
+        elif not fenced and line.startswith(("# ", "## ")):
+            title = line.lstrip("#").strip()
+            heading = title if title.lower().replace(" ", "-") == repo else None
         if heading and link.search(line) and heading not in found:
             found.append(heading)
     return found

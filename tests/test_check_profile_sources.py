@@ -256,6 +256,15 @@ class LineOnlyTests(unittest.TestCase):
         readme = "### New thing\n\n[Code](https://github.com/T92T1914/new-thing)\n"
         self.assertTrue(any("full section" in item for item in self.bad(readme)))
 
+    def test_a_comment_in_a_code_block_does_not_end_the_section(self):
+        readme = ("### New thing\n\n```\n# run it\n```\n\n"
+                  "[Code](https://github.com/T92T1914/new-thing)\n")
+        self.assertTrue(any("full section" in item for item in self.bad(readme)))
+
+    def test_a_section_one_level_up_named_for_the_project_fails(self):
+        readme = "## New thing\n\n[Code](https://github.com/T92T1914/new-thing)\n"
+        self.assertTrue(any("full section" in item for item in self.bad(readme)))
+
     def test_one_line_outside_a_project_section_passes(self):
         readme = ("### Other\n\ntext\n\n## Newer projects\n\n"
                   "- [New](https://github.com/T92T1914/new-thing) is new.\n")
