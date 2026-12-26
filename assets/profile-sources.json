@@ -802,15 +802,15 @@
     {
       "section": "Newer projects",
       "repository": "small-lm-study",
-      "reviewed_head": "93bd79213f932af32d2f4888578a6c01e4afa5a1",
+      "reviewed_head": "9c01d719f41f9eeb96f84a7116c28f5e72e66e3b",
       "paths": [
         "README.md"
       ],
       "pins": [
         {
-          "url": "https://github.com/T92T1914/small-lm-study/blob/93bd79213f932af32d2f4888578a6c01e4afa5a1/README.md",
+          "url": "https://github.com/T92T1914/small-lm-study/blob/9c01d719f41f9eeb96f84a7116c28f5e72e66e3b/README.md",
           "kind": "blob",
-          "ref": "93bd79213f932af32d2f4888578a6c01e4afa5a1",
+          "ref": "9c01d719f41f9eeb96f84a7116c28f5e72e66e3b",
           "path": "README.md"
         }
       ]
@@ -818,15 +818,15 @@
     {
       "section": "Newer projects",
       "repository": "quantized-decode-kernels",
-      "reviewed_head": "596bb98f26458d59c59f8259005e6be810dcdcd0",
+      "reviewed_head": "6eeebeed2966c78aa80ca9bd8e0a85acdfadf64c",
       "paths": [
         "README.md"
       ],
       "pins": [
         {
-          "url": "https://github.com/T92T1914/quantized-decode-kernels/blob/596bb98f26458d59c59f8259005e6be810dcdcd0/README.md",
+          "url": "https://github.com/T92T1914/quantized-decode-kernels/blob/6eeebeed2966c78aa80ca9bd8e0a85acdfadf64c/README.md",
           "kind": "blob",
-          "ref": "596bb98f26458d59c59f8259005e6be810dcdcd0",
+          "ref": "6eeebeed2966c78aa80ca9bd8e0a85acdfadf64c",
           "path": "README.md"
         }
       ]

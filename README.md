@@ -676,8 +676,8 @@ establish native installation, restart persistence or complete host compatibilit
 
 ## Newer projects
 
-- [Small Language Model Study](https://github.com/T92T1914/small-lm-study) plans five measured experiments on a GPT-2 124M shaped model trained from scratch on one RTX 4090. It has no training results yet. [Project README](https://github.com/T92T1914/small-lm-study/blob/93bd79213f932af32d2f4888578a6c01e4afa5a1/README.md)
-- [Quantized decode kernels](https://github.com/T92T1914/quantized-decode-kernels) holds 4 bit and 8 bit matrix kernels for the decode step of a small transformer model on one RTX 4090, each written in CUDA and in Triton and timed against predictions. [Project README](https://github.com/T92T1914/quantized-decode-kernels/blob/596bb98f26458d59c59f8259005e6be810dcdcd0/README.md)
+- [Small Language Model Study](https://github.com/T92T1914/small-lm-study) plans five measured experiments on a GPT-2 124M shaped model trained from scratch on one RTX 4090. The first two of six scaling sweep runs, both at 30.3 million parameters, ended with a validation loss of 4.8607 nats per token after 0.607 billion tokens and 4.0325 after 2.427 billion, each from one seed with no interval. No test set has been scored. [Project README](https://github.com/T92T1914/small-lm-study/blob/9c01d719f41f9eeb96f84a7116c28f5e72e66e3b/README.md)
+- [Quantized decode kernels](https://github.com/T92T1914/quantized-decode-kernels) holds 4 bit and 8 bit matrix kernels for the decode step of a small transformer model on one RTX 4090, each written in CUDA and in Triton and timed against predictions. [Project README](https://github.com/T92T1914/quantized-decode-kernels/blob/6eeebeed2966c78aa80ca9bd8e0a85acdfadf64c/README.md)
 - [Replay order book](https://github.com/T92T1914/replay-order-book) builds a limit order book in C++20 from a replayed public market data feed. It reports no latency figure yet. [Project README](https://github.com/T92T1914/replay-order-book/blob/7092aa572ad3a17df78e14e215eb4b59c18acd36/README.md)
 
 ## How I approach the work
