@@ -331,7 +331,7 @@
         "id": "freight",
         "title": "Freight Forecast",
         "repository": "freight-forecast",
-        "source_revision": "88c935f9d5719ada0d81195fd6f5b9ff526cb812",
+        "source_revision": "3c91521a3a4586b8a7e735052843e0ad1b484ed7",
         "source_paths": [
           "README.md",
           "docs/visual-example.md"
@@ -345,27 +345,27 @@
         "reused_artifacts": {
           "wide.png": {
             "repository": "freight-forecast",
-            "revision": "88c935f9d5719ada0d81195fd6f5b9ff526cb812",
+            "revision": "3c91521a3a4586b8a7e735052843e0ad1b484ed7",
             "path": "docs/freight-forecast-obscur-wide.png",
-            "sha256": "ba9d574dda4a96acf9ac93f86ee9561f4f2347d441f36c5678f48a781be33f38"
+            "sha256": "15111db8141d50c98ec692d89953ad0e31fb97ab7115319d95ded84328f43f80"
           },
           "wide.svg": {
             "repository": "freight-forecast",
-            "revision": "88c935f9d5719ada0d81195fd6f5b9ff526cb812",
+            "revision": "3c91521a3a4586b8a7e735052843e0ad1b484ed7",
             "path": "docs/freight-forecast-obscur-wide.svg",
-            "sha256": "8b5c38c6a7c78549600d545c8e029b54a5ffbd7cbe28578da25dca71edb1ed6c"
+            "sha256": "adf8b397525f19695388c6e633b5abe1d320cbc4fb8f3bbb5a7ee1fe282a20d2"
           },
           "narrow.png": {
             "repository": "freight-forecast",
-            "revision": "88c935f9d5719ada0d81195fd6f5b9ff526cb812",
+            "revision": "3c91521a3a4586b8a7e735052843e0ad1b484ed7",
             "path": "docs/freight-forecast-obscur.png",
-            "sha256": "f03c7497592e2af61888070acd4dc63edee7bd6d240a447581d457645efa5759"
+            "sha256": "de584c63fc1c0f6b75a8b7d71b8d11680d3432c02b9f151c47960bebde2f3080"
           },
           "narrow.svg": {
             "repository": "freight-forecast",
-            "revision": "88c935f9d5719ada0d81195fd6f5b9ff526cb812",
+            "revision": "3c91521a3a4586b8a7e735052843e0ad1b484ed7",
             "path": "docs/freight-forecast-obscur.svg",
-            "sha256": "d365a9409ce2de9cf3c21b9eb12154745d748e05dbb8cf6bf9fdbdeed371bccd"
+            "sha256": "94144e0f81ffa47fe46f1a3312f4f7e189296cdfc7d4361007295d03b23b8a8e"
           }
         },
         "alt": "Retained 24 month held out synthetic time series compares observations, a Ridge model and the same month last year, with a mean absolute error of 226 against 327 moves a month. The BTS result is separate."
@@ -2103,15 +2103,15 @@
         "provenance": {
           "wide.png": {
             "repository": "freight-forecast",
-            "revision": "88c935f9d5719ada0d81195fd6f5b9ff526cb812",
+            "revision": "3c91521a3a4586b8a7e735052843e0ad1b484ed7",
             "path": "docs/freight-forecast-obscur-wide.png",
-            "sha256": "ba9d574dda4a96acf9ac93f86ee9561f4f2347d441f36c5678f48a781be33f38"
+            "sha256": "15111db8141d50c98ec692d89953ad0e31fb97ab7115319d95ded84328f43f80"
           },
           "wide.svg": {
             "repository": "freight-forecast",
-            "revision": "88c935f9d5719ada0d81195fd6f5b9ff526cb812",
+            "revision": "3c91521a3a4586b8a7e735052843e0ad1b484ed7",
             "path": "docs/freight-forecast-obscur-wide.svg",
-            "sha256": "8b5c38c6a7c78549600d545c8e029b54a5ffbd7cbe28578da25dca71edb1ed6c"
+            "sha256": "adf8b397525f19695388c6e633b5abe1d320cbc4fb8f3bbb5a7ee1fe282a20d2"
           }
         }
       },
@@ -2124,15 +2124,15 @@
         "provenance": {
           "narrow.png": {
             "repository": "freight-forecast",
-            "revision": "88c935f9d5719ada0d81195fd6f5b9ff526cb812",
+            "revision": "3c91521a3a4586b8a7e735052843e0ad1b484ed7",
             "path": "docs/freight-forecast-obscur.png",
-            "sha256": "f03c7497592e2af61888070acd4dc63edee7bd6d240a447581d457645efa5759"
+            "sha256": "de584c63fc1c0f6b75a8b7d71b8d11680d3432c02b9f151c47960bebde2f3080"
           },
           "narrow.svg": {
             "repository": "freight-forecast",
-            "revision": "88c935f9d5719ada0d81195fd6f5b9ff526cb812",
+            "revision": "3c91521a3a4586b8a7e735052843e0ad1b484ed7",
             "path": "docs/freight-forecast-obscur.svg",
-            "sha256": "d365a9409ce2de9cf3c21b9eb12154745d748e05dbb8cf6bf9fdbdeed371bccd"
+            "sha256": "94144e0f81ffa47fe46f1a3312f4f7e189296cdfc7d4361007295d03b23b8a8e"
           }
         }
       }
@@ -3762,7 +3762,7 @@
     "fonttools": "4.63.0"
   },
   "inputs_sha256_lf": {
-    "assets/profile-explainers-input.json": "58e5591fc62f50facd9f0a9d0afab1cb5effb35947a12cfaf59ce4bba0aa56f2",
+    "assets/profile-explainers-input.json": "ca3c4b516ce43daea6275aef00902aa21466ddafa3ba1ff457a33e0746e8d7dc",
     "assets/profile-figure-tokens.json": "771f4e631191c42775c6a458a56f996ac0a947b70feb523e1f7a0a62076fc047",
     "scripts/render_project_explainers.py": "fc251bb957f83a0a4ad778375734b824d28720b1569a7450c56dd6326e108b10",
     "scripts/profile_mechanisms.py": "9f77009ac5f8477da145676bd9e64ef35c599a256f62258ad5a8da374e0840f0",
@@ -3793,10 +3793,10 @@
     "assets/explainers/shipment-obscur-wide.svg": "87ba20fdf6fe5d76490e177808a31d1a661024cc02bdb664fb3ed7a30ccac258",
     "assets/explainers/shipment-obscur-narrow.png": "fd4fc08fc9217a136799cb9ba4efbc6b01962792f69f4e0508b3b4f41e9a4cfc",
     "assets/explainers/shipment-obscur-narrow.svg": "0c90f21703ebea6139046b24823c6034a1a9e9e5bf2d3dab0754f24678a1e25d",
-    "assets/explainers/freight-obscur-wide.png": "ba9d574dda4a96acf9ac93f86ee9561f4f2347d441f36c5678f48a781be33f38",
-    "assets/explainers/freight-obscur-wide.svg": "8b5c38c6a7c78549600d545c8e029b54a5ffbd7cbe28578da25dca71edb1ed6c",
-    "assets/explainers/freight-obscur-narrow.png": "f03c7497592e2af61888070acd4dc63edee7bd6d240a447581d457645efa5759",
-    "assets/explainers/freight-obscur-narrow.svg": "d365a9409ce2de9cf3c21b9eb12154745d748e05dbb8cf6bf9fdbdeed371bccd",
+    "assets/explainers/freight-obscur-wide.png": "15111db8141d50c98ec692d89953ad0e31fb97ab7115319d95ded84328f43f80",
+    "assets/explainers/freight-obscur-wide.svg": "adf8b397525f19695388c6e633b5abe1d320cbc4fb8f3bbb5a7ee1fe282a20d2",
+    "assets/explainers/freight-obscur-narrow.png": "de584c63fc1c0f6b75a8b7d71b8d11680d3432c02b9f151c47960bebde2f3080",
+    "assets/explainers/freight-obscur-narrow.svg": "94144e0f81ffa47fe46f1a3312f4f7e189296cdfc7d4361007295d03b23b8a8e",
     "assets/explainers/adaptive-obscur-wide.png": "abb79a6e1f8ebb63c758cec91fbe4f0c31a518c3cb67e7b44220fa9780dc27da",
     "assets/explainers/adaptive-obscur-wide.svg": "4c79e9d825f85d0239e9441c82c2856ad3d560f175aa11a9a2c226e760ddee28",
     "assets/explainers/adaptive-obscur-narrow.png": "2bd20f5822b7d2aa4c62abe8324f2472db257d878b0d36e929a04ae3bcd07d36",
