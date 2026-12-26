@@ -798,6 +798,54 @@
           "path": "docs/clone-hero.md"
         }
       ]
+    },
+    {
+      "section": "Newer projects",
+      "repository": "small-lm-study",
+      "reviewed_head": "9c01d719f41f9eeb96f84a7116c28f5e72e66e3b",
+      "paths": [
+        "README.md"
+      ],
+      "pins": [
+        {
+          "url": "https://github.com/T92T1914/small-lm-study/blob/9c01d719f41f9eeb96f84a7116c28f5e72e66e3b/README.md",
+          "kind": "blob",
+          "ref": "9c01d719f41f9eeb96f84a7116c28f5e72e66e3b",
+          "path": "README.md"
+        }
+      ]
+    },
+    {
+      "section": "Newer projects",
+      "repository": "quantized-decode-kernels",
+      "reviewed_head": "6eeebeed2966c78aa80ca9bd8e0a85acdfadf64c",
+      "paths": [
+        "README.md"
+      ],
+      "pins": [
+        {
+          "url": "https://github.com/T92T1914/quantized-decode-kernels/blob/6eeebeed2966c78aa80ca9bd8e0a85acdfadf64c/README.md",
+          "kind": "blob",
+          "ref": "6eeebeed2966c78aa80ca9bd8e0a85acdfadf64c",
+          "path": "README.md"
+        }
+      ]
+    },
+    {
+      "section": "Newer projects",
+      "repository": "replay-order-book",
+      "reviewed_head": "7092aa572ad3a17df78e14e215eb4b59c18acd36",
+      "paths": [
+        "README.md"
+      ],
+      "pins": [
+        {
+          "url": "https://github.com/T92T1914/replay-order-book/blob/7092aa572ad3a17df78e14e215eb4b59c18acd36/README.md",
+          "kind": "blob",
+          "ref": "7092aa572ad3a17df78e14e215eb4b59c18acd36",
+          "path": "README.md"
+        }
+      ]
     }
   ],
   "explainers": [
