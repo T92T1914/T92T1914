@@ -134,7 +134,7 @@ new sanitizer result.
 The companion's forward kernel, admission check and backward kernel now run in
 parallel by default, in place of the earlier versions, which stay
 selectable. The [complete call note](https://github.com/T92T1914/ragged-pool/blob/95dbbc68126f5f8c94c68aaf74b3d59109dede26/cuda/COMPLETE_CALL.md)
-records its predictions, committed before that card was timed. The study held 66
+records its predictions, committed before any timing run of that work. The study held 66
 of its 73 predictions, and in its forward plus backward step the eager PyTorch
 composition still finished first on one of the fourteen shapes, Skewed full
 batch. Compute Sanitizer ran on the build with those defaults. On December 16,
@@ -151,8 +151,9 @@ A third forward kernel, written in Triton, is an option and not the default. In
 its [study](https://github.com/T92T1914/ragged-pool/blob/95dbbc68126f5f8c94c68aaf74b3d59109dede26/cuda/TRITON_KERNEL.md#results)
 19 of 29 predictions held, it took less kernel time than the default on two of
 the fourteen shapes, and no Compute Sanitizer run covers it. That study used the
-default kernel from before the rewrite, and the two have not been timed together
-since.
+default kernel from before the rewrite. In a later separate timing the rewritten
+default took less time on those two shapes than the Triton kernel had taken, and
+the two have not been timed together since.
 The project makes no general speed claim.
 
 Separate bounded CUDA routes now cover padded inputs, dynamic training, trusted
@@ -162,8 +163,8 @@ can be captured in a CUDA graph. In its
 [study](https://github.com/T92T1914/ragged-pool/blob/95dbbc68126f5f8c94c68aaf74b3d59109dede26/cuda/CUDA_GRAPH.md#results)
 22 of 48 predictions held, and the captured call with its copies and its status
 read took longer than the default call on twelve of the fourteen shapes. The
-route has not been timed since that loop was rewritten, and no Compute Sanitizer
-run covers it yet. Broader device portability remains
+loop of its kernel that adds the weighted rows has since been rewritten, the
+route has not been timed again, and no Compute Sanitizer run covers it yet. Broader device portability remains
 outside the qualified scope.
 
 The Linux CPU examples use two responsive ranks for unequal batches, accumulated
@@ -171,7 +172,7 @@ updates, continuation, clipping and shared numerical admission. These fixed
 synthetic consumers do not establish GPU distributed training or general crash
 recovery.
 
-The studies use synthetic data and declared CPU environments. They do not establish
+The CPU training studies use synthetic data and declared CPU environments. They do not establish
 a general performance advantage or real world model accuracy. Third derivatives
 remain outside the accepted routes.
 
