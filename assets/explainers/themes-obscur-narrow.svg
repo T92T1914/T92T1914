@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="utf-8" standalone="no"?>
 <!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
   "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
-<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="691.2pt" height="2048.4pt" viewBox="0 0 691.2 2048.4" xmlns="http://www.w3.org/2000/svg" version="1.1">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="691.2pt" height="2095.92pt" viewBox="0 0 691.2 2095.92" xmlns="http://www.w3.org/2000/svg" version="1.1">
  <metadata>
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:description>{"kind": "conceptual mechanism", "new_project_execution": false, "project": {"alt": "Two palettes drawn as swatches with their hex values. Clair is light, with a white canvas and black text. Obscur is dark, with a black canvas and white text. Below, the hosts the family has packages and previews for: Chrome, Edge, Brave, Firefox, Vivaldi, Opera GX, Equibop, Vencord, BetterDiscord, phone icons and a Garmin watch face candidate.", "composition": "Clair and Obscur palettes and the platforms they ship to", "data": {"captions": {"Clair": "light", "Obscur": "dark"}, "palettes": {"Clair": {"border": "#666666", "canvas": "#ffffff", "control": "#f0f0f0", "muted": "#444444", "text": "#000000"}, "Obscur": {"border": "#999999", "canvas": "#000000", "control": "#151515", "muted": "#cccccc", "text": "#ffffff"}}, "platforms": [{"body": "Chrome, Edge, Brave, Firefox, Vivaldi and Opera GX.", "head": "Browsers"}, {"body": "Equibop, Vencord and BetterDiscord.", "head": "Discord"}, {"body": "Phone icons and a Garmin watch face candidate.", "head": "Also"}], "rows": [["Background", "canvas"], ["Lettering", "text"], ["Secondary", "muted"], ["Panel", "control"], ["Outline", "border"]], "source": "tokens-monochrome.json version 1.0.0 and the README of clair-obscur-themes at 59c8e54, application table and opening paragraph."}, "essential_text": "Clair is a white background with black lettering and Obscur reverses it, with neutral gray for secondary text. Packages and previews cover Chrome, Edge, Brave, Firefox, Vivaldi, Opera GX, Equibop, Vencord and BetterDiscord, with phone icons and a Garmin watch face candidate. All downloads are previews.", "figure_class": "conceptual mechanism", "footer": "Each application still needs its own check.", "id": "themes", "page": "https://t92t1914.github.io/clair-obscur-themes/", "renderer": "project-specific", "repository": "clair-obscur-themes", "source_paths": ["README.md", "docs/acceptance.md", "tokens-monochrome.json"], "source_revision": "59c8e54cd2de986fab64f0db565d947af6c13fd4", "subtitle": "Two black and white appearances for applications, phone icons and a watch face.", "title": "Clair and Obscur"}}</dc:description>
+    <dc:description>{"kind": "conceptual mechanism", "new_project_execution": false, "project": {"alt": "Two palettes drawn as swatches with their hex values. Clair is light, with a white canvas and black text. Obscur is dark, with a black canvas and white text. Below, the hosts the family has packages and previews for: Chrome, Edge, Brave, Firefox, Vivaldi, Opera GX, Equibop, Vencord, BetterDiscord, phone icons and a Garmin watch face candidate. The browser and Discord downloads still use the earlier colored palette.", "composition": "Clair and Obscur palettes and the platforms they ship to", "data": {"captions": {"Clair": "light", "Obscur": "dark"}, "palettes": {"Clair": {"border": "#666666", "canvas": "#ffffff", "control": "#f0f0f0", "muted": "#444444", "text": "#000000"}, "Obscur": {"border": "#999999", "canvas": "#000000", "control": "#151515", "muted": "#cccccc", "text": "#ffffff"}}, "platforms": [{"body": "Chrome, Edge, Brave, Firefox, Vivaldi and Opera GX.", "head": "Browsers"}, {"body": "Equibop, Vencord and BetterDiscord.", "head": "Discord"}, {"body": "Phone icons and a Garmin watch face candidate.", "head": "Also"}], "rows": [["Background", "canvas"], ["Lettering", "text"], ["Secondary", "muted"], ["Panel", "control"], ["Outline", "border"]], "source": "tokens-monochrome.json version 1.0.0 and the README of clair-obscur-themes at 07216e6, application table and opening paragraph."}, "essential_text": "Clair is a white background with black lettering and Obscur reverses it, with neutral gray for secondary text. Packages and previews cover Chrome, Edge, Brave, Firefox, Vivaldi, Opera GX, Equibop, Vencord and BetterDiscord, with phone icons and a Garmin watch face candidate. The browser and Discord downloads still use the earlier colored palette. All downloads are previews.", "figure_class": "conceptual mechanism", "footer": "Browser and Discord downloads still use the earlier colored palette.", "id": "themes", "page": "https://t92t1914.github.io/clair-obscur-themes/", "renderer": "project-specific", "repository": "clair-obscur-themes", "source_paths": ["README.md", "docs/acceptance.md", "tokens-monochrome.json"], "source_revision": "07216e6477aa28bd0b4d356623cf762b16fb2ed5", "subtitle": "Two black and white appearances for applications, phone icons and a watch face.", "title": "Clair and Obscur"}}</dc:description>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -21,8 +21,8 @@
  </defs>
  <g id="figure_1">
   <g id="patch_1">
-   <path d="M 0 2048.4 
-L 691.2 2048.4 
+   <path d="M 0 2095.92 
+L 691.2 2095.92 
 L 691.2 0 
 L 0 0 
 z
@@ -40,7 +40,7 @@ Q 43.2 839.719266 43.2 826.759266
 L 43.2 309.079266 
 Q 43.2 296.119266 56.16 296.119266 
 z
-" clip-path="url(#p9c724cf7c2)" style="fill: #ffffff; stroke: #999999; stroke-width: 2; stroke-linejoin: miter"/>
+" clip-path="url(#p5f86ae9835)" style="fill: #ffffff; stroke: #999999; stroke-width: 2; stroke-linejoin: miter"/>
    </g>
    <g id="patch_3">
     <path d="M 56.16 882.919266 
@@ -53,7 +53,7 @@ Q 43.2 1426.519266 43.2 1413.559266
 L 43.2 895.879266 
 Q 43.2 882.919266 56.16 882.919266 
 z
-" clip-path="url(#p9c724cf7c2)" style="stroke: #999999; stroke-width: 2; stroke-linejoin: miter"/>
+" clip-path="url(#p5f86ae9835)" style="stroke: #999999; stroke-width: 2; stroke-linejoin: miter"/>
    </g>
    <g id="patch_4">
     <path d="M 72 389.719266 
@@ -66,7 +66,7 @@ Q 64.8 454.519266 64.8 447.319266
 L 64.8 396.919266 
 Q 64.8 389.719266 72 389.719266 
 z
-" clip-path="url(#p9c724cf7c2)" style="fill: #ffffff; stroke: #999999; stroke-width: 2; stroke-linejoin: miter"/>
+" clip-path="url(#p5f86ae9835)" style="fill: #ffffff; stroke: #999999; stroke-width: 2; stroke-linejoin: miter"/>
    </g>
    <g id="patch_5">
     <path d="M 72 479.719266 
@@ -79,7 +79,7 @@ Q 64.8 544.519266 64.8 537.319266
 L 64.8 486.919266 
 Q 64.8 479.719266 72 479.719266 
 z
-" clip-path="url(#p9c724cf7c2)" style="stroke: #444444; stroke-width: 2; stroke-linejoin: miter"/>
+" clip-path="url(#p5f86ae9835)" style="stroke: #444444; stroke-width: 2; stroke-linejoin: miter"/>
    </g>
    <g id="patch_6">
     <path d="M 72 569.719266 
@@ -92,7 +92,7 @@ Q 64.8 634.519266 64.8 627.319266
 L 64.8 576.919266 
 Q 64.8 569.719266 72 569.719266 
 z
-" clip-path="url(#p9c724cf7c2)" style="fill: #444444; stroke: #444444; stroke-width: 2; stroke-linejoin: miter"/>
+" clip-path="url(#p5f86ae9835)" style="fill: #444444; stroke: #444444; stroke-width: 2; stroke-linejoin: miter"/>
    </g>
    <g id="patch_7">
     <path d="M 72 659.719266 
@@ -105,7 +105,7 @@ Q 64.8 724.519266 64.8 717.319266
 L 64.8 666.919266 
 Q 64.8 659.719266 72 659.719266 
 z
-" clip-path="url(#p9c724cf7c2)" style="fill: #f0f0f0; stroke: #444444; stroke-width: 2; stroke-linejoin: miter"/>
+" clip-path="url(#p5f86ae9835)" style="fill: #f0f0f0; stroke: #444444; stroke-width: 2; stroke-linejoin: miter"/>
    </g>
    <g id="patch_8">
     <path d="M 72 749.719266 
@@ -118,7 +118,7 @@ Q 64.8 814.519266 64.8 807.319266
 L 64.8 756.919266 
 Q 64.8 749.719266 72 749.719266 
 z
-" clip-path="url(#p9c724cf7c2)" style="fill: #666666; stroke: #444444; stroke-width: 2; stroke-linejoin: miter"/>
+" clip-path="url(#p5f86ae9835)" style="fill: #666666; stroke: #444444; stroke-width: 2; stroke-linejoin: miter"/>
    </g>
    <g id="patch_9">
     <path d="M 72 976.519266 
@@ -131,7 +131,7 @@ Q 64.8 1041.319266 64.8 1034.119266
 L 64.8 983.719266 
 Q 64.8 976.519266 72 976.519266 
 z
-" clip-path="url(#p9c724cf7c2)" style="stroke: #999999; stroke-width: 2; stroke-linejoin: miter"/>
+" clip-path="url(#p5f86ae9835)" style="stroke: #999999; stroke-width: 2; stroke-linejoin: miter"/>
    </g>
    <g id="patch_10">
     <path d="M 72 1066.519266 
@@ -144,7 +144,7 @@ Q 64.8 1131.319266 64.8 1124.119266
 L 64.8 1073.719266 
 Q 64.8 1066.519266 72 1066.519266 
 z
-" clip-path="url(#p9c724cf7c2)" style="fill: #ffffff; stroke: #cccccc; stroke-width: 2; stroke-linejoin: miter"/>
+" clip-path="url(#p5f86ae9835)" style="fill: #ffffff; stroke: #cccccc; stroke-width: 2; stroke-linejoin: miter"/>
    </g>
    <g id="patch_11">
     <path d="M 72 1156.519266 
@@ -157,7 +157,7 @@ Q 64.8 1221.319266 64.8 1214.119266
 L 64.8 1163.719266 
 Q 64.8 1156.519266 72 1156.519266 
 z
-" clip-path="url(#p9c724cf7c2)" style="fill: #cccccc; stroke: #cccccc; stroke-width: 2; stroke-linejoin: miter"/>
+" clip-path="url(#p5f86ae9835)" style="fill: #cccccc; stroke: #cccccc; stroke-width: 2; stroke-linejoin: miter"/>
    </g>
    <g id="patch_12">
     <path d="M 72 1246.519266 
@@ -170,7 +170,7 @@ Q 64.8 1311.319266 64.8 1304.119266
 L 64.8 1253.719266 
 Q 64.8 1246.519266 72 1246.519266 
 z
-" clip-path="url(#p9c724cf7c2)" style="fill: #151515; stroke: #cccccc; stroke-width: 2; stroke-linejoin: miter"/>
+" clip-path="url(#p5f86ae9835)" style="fill: #151515; stroke: #cccccc; stroke-width: 2; stroke-linejoin: miter"/>
    </g>
    <g id="patch_13">
     <path d="M 72 1336.519266 
@@ -183,7 +183,7 @@ Q 64.8 1401.319266 64.8 1394.119266
 L 64.8 1343.719266 
 Q 64.8 1336.519266 72 1336.519266 
 z
-" clip-path="url(#p9c724cf7c2)" style="fill: #999999; stroke: #cccccc; stroke-width: 2; stroke-linejoin: miter"/>
+" clip-path="url(#p5f86ae9835)" style="fill: #999999; stroke: #cccccc; stroke-width: 2; stroke-linejoin: miter"/>
    </g>
    <g id="text_1">
     <!-- Clair and Obscur -->
@@ -2728,58 +2728,85 @@ z
     </g>
    </g>
    <g id="text_33">
-    <!-- Each application still needs its own check. -->
-    <g style="fill: #cccccc" transform="translate(43.2 2003.896252) scale(0.3024 -0.3024)">
-     <use xlink:href="#Inter-Regular-5f"/>
-     <use xlink:href="#Inter-Regular-1fb" transform="translate(60.109375 0)"/>
-     <use xlink:href="#Inter-Regular-24a" transform="translate(116.265625 0)"/>
-     <use xlink:href="#Inter-Regular-29e" transform="translate(173.390625 0)"/>
-     <use xlink:href="#Inter-Regular-6f1" transform="translate(232.515625 0)"/>
-     <use xlink:href="#Inter-Regular-1fb" transform="translate(260.640625 0)"/>
-     <use xlink:href="#Inter-Regular-34b" transform="translate(316.796875 0)"/>
-     <use xlink:href="#Inter-Regular-34b" transform="translate(378.03125 0)"/>
-     <use xlink:href="#Inter-Regular-2e0" transform="translate(439.265625 0)"/>
-     <use xlink:href="#Inter-Regular-2b1" transform="translate(463.484375 0)"/>
-     <use xlink:href="#Inter-Regular-24a" transform="translate(487.703125 0)"/>
-     <use xlink:href="#Inter-Regular-1fb" transform="translate(545.8125 0)"/>
-     <use xlink:href="#Inter-Regular-379" transform="translate(601.96875 0)"/>
-     <use xlink:href="#Inter-Regular-2b1" transform="translate(634.6875 0)"/>
-     <use xlink:href="#Inter-Regular-316" transform="translate(658.90625 0)"/>
-     <use xlink:href="#Inter-Regular-305" transform="translate(718.875 0)"/>
-     <use xlink:href="#Inter-Regular-6f1" transform="translate(777.953125 0)"/>
-     <use xlink:href="#Inter-Regular-367" transform="translate(806.078125 0)"/>
-     <use xlink:href="#Inter-Regular-379" transform="translate(858.859375 0)"/>
-     <use xlink:href="#Inter-Regular-2b1" transform="translate(891.578125 0)"/>
-     <use xlink:href="#Inter-Regular-2e0" transform="translate(915.796875 0)"/>
-     <use xlink:href="#Inter-Regular-2e0" transform="translate(940.015625 0)"/>
-     <use xlink:href="#Inter-Regular-6f1" transform="translate(964.234375 0)"/>
-     <use xlink:href="#Inter-Regular-305" transform="translate(992.359375 0)"/>
-     <use xlink:href="#Inter-Regular-266" transform="translate(1051.4375 0)"/>
-     <use xlink:href="#Inter-Regular-266" transform="translate(1109.734375 0)"/>
-     <use xlink:href="#Inter-Regular-255" transform="translate(1168.03125 0)"/>
-     <use xlink:href="#Inter-Regular-367" transform="translate(1229.265625 0)"/>
-     <use xlink:href="#Inter-Regular-6f1" transform="translate(1282.046875 0)"/>
-     <use xlink:href="#Inter-Regular-2b1" transform="translate(1310.171875 0)"/>
-     <use xlink:href="#Inter-Regular-379" transform="translate(1334.390625 0)"/>
-     <use xlink:href="#Inter-Regular-367" transform="translate(1366.140625 0)"/>
-     <use xlink:href="#Inter-Regular-6f1" transform="translate(1418.921875 0)"/>
-     <use xlink:href="#Inter-Regular-316" transform="translate(1447.046875 0)"/>
-     <use xlink:href="#Inter-Regular-3d8" transform="translate(1505.203125 0)"/>
-     <use xlink:href="#Inter-Regular-305" transform="translate(1587.046875 0)"/>
-     <use xlink:href="#Inter-Regular-6f1" transform="translate(1646.125 0)"/>
-     <use xlink:href="#Inter-Regular-24a" transform="translate(1674.25 0)"/>
-     <use xlink:href="#Inter-Regular-29e" transform="translate(1731.375 0)"/>
-     <use xlink:href="#Inter-Regular-266" transform="translate(1790.5 0)"/>
-     <use xlink:href="#Inter-Regular-24a" transform="translate(1848.796875 0)"/>
-     <use xlink:href="#Inter-Regular-2d7" transform="translate(1905.921875 0)"/>
-     <use xlink:href="#Inter-Regular-5de" transform="translate(1960.8125 0)"/>
+    <!-- Browser and Discord downloads still use -->
+    <g style="fill: #cccccc" transform="translate(43.2 2006.790314) scale(0.3024 -0.3024)">
+     <use xlink:href="#Inter-Regular-41"/>
+     <use xlink:href="#Inter-Regular-354" transform="translate(65.4375 0)"/>
+     <use xlink:href="#Inter-Regular-316" transform="translate(101.421875 0)"/>
+     <use xlink:href="#Inter-Regular-3d8" transform="translate(159.578125 0)"/>
+     <use xlink:href="#Inter-Regular-367" transform="translate(241.421875 0)"/>
+     <use xlink:href="#Inter-Regular-266" transform="translate(294.203125 0)"/>
+     <use xlink:href="#Inter-Regular-354" transform="translate(352.5 0)"/>
+     <use xlink:href="#Inter-Regular-6f1" transform="translate(390.140625 0)"/>
+     <use xlink:href="#Inter-Regular-1fb" transform="translate(418.265625 0)"/>
+     <use xlink:href="#Inter-Regular-305" transform="translate(474.421875 0)"/>
+     <use xlink:href="#Inter-Regular-255" transform="translate(533.5 0)"/>
+     <use xlink:href="#Inter-Regular-6f1" transform="translate(594.734375 0)"/>
+     <use xlink:href="#Inter-Regular-54" transform="translate(622.859375 0)"/>
+     <use xlink:href="#Inter-Regular-2b1" transform="translate(695.03125 0)"/>
+     <use xlink:href="#Inter-Regular-367" transform="translate(719.25 0)"/>
+     <use xlink:href="#Inter-Regular-24a" transform="translate(772.03125 0)"/>
+     <use xlink:href="#Inter-Regular-316" transform="translate(829.15625 0)"/>
+     <use xlink:href="#Inter-Regular-354" transform="translate(889.125 0)"/>
+     <use xlink:href="#Inter-Regular-255" transform="translate(925.109375 0)"/>
+     <use xlink:href="#Inter-Regular-6f1" transform="translate(986.34375 0)"/>
+     <use xlink:href="#Inter-Regular-255" transform="translate(1014.46875 0)"/>
+     <use xlink:href="#Inter-Regular-316" transform="translate(1075.703125 0)"/>
+     <use xlink:href="#Inter-Regular-3d8" transform="translate(1133.859375 0)"/>
+     <use xlink:href="#Inter-Regular-305" transform="translate(1215.703125 0)"/>
+     <use xlink:href="#Inter-Regular-2e0" transform="translate(1274.78125 0)"/>
+     <use xlink:href="#Inter-Regular-316" transform="translate(1299 0)"/>
+     <use xlink:href="#Inter-Regular-1fb" transform="translate(1359.953125 0)"/>
+     <use xlink:href="#Inter-Regular-255" transform="translate(1416.109375 0)"/>
+     <use xlink:href="#Inter-Regular-367" transform="translate(1477.34375 0)"/>
+     <use xlink:href="#Inter-Regular-6f1" transform="translate(1530.125 0)"/>
+     <use xlink:href="#Inter-Regular-367" transform="translate(1558.25 0)"/>
+     <use xlink:href="#Inter-Regular-379" transform="translate(1611.03125 0)"/>
+     <use xlink:href="#Inter-Regular-2b1" transform="translate(1643.75 0)"/>
+     <use xlink:href="#Inter-Regular-2e0" transform="translate(1667.96875 0)"/>
+     <use xlink:href="#Inter-Regular-2e0" transform="translate(1692.1875 0)"/>
+     <use xlink:href="#Inter-Regular-6f1" transform="translate(1716.40625 0)"/>
+     <use xlink:href="#Inter-Regular-393" transform="translate(1744.53125 0)"/>
+     <use xlink:href="#Inter-Regular-367" transform="translate(1803.65625 0)"/>
+     <use xlink:href="#Inter-Regular-266" transform="translate(1856.4375 0)"/>
+    </g>
+    <!-- the earlier colored palette. -->
+    <g style="fill: #cccccc" transform="translate(43.2 2051.462236) scale(0.3024 -0.3024)">
+     <use xlink:href="#Inter-Regular-379"/>
+     <use xlink:href="#Inter-Regular-29e" transform="translate(32.71875 0)"/>
+     <use xlink:href="#Inter-Regular-266" transform="translate(91.84375 0)"/>
+     <use xlink:href="#Inter-Regular-6f1" transform="translate(150.140625 0)"/>
+     <use xlink:href="#Inter-Regular-266" transform="translate(178.265625 0)"/>
+     <use xlink:href="#Inter-Regular-1fb" transform="translate(237.546875 0)"/>
+     <use xlink:href="#Inter-Regular-354" transform="translate(293.703125 0)"/>
+     <use xlink:href="#Inter-Regular-2e0" transform="translate(332.90625 0)"/>
+     <use xlink:href="#Inter-Regular-2b1" transform="translate(357.125 0)"/>
+     <use xlink:href="#Inter-Regular-266" transform="translate(381.34375 0)"/>
+     <use xlink:href="#Inter-Regular-354" transform="translate(439.640625 0)"/>
+     <use xlink:href="#Inter-Regular-6f1" transform="translate(477.28125 0)"/>
+     <use xlink:href="#Inter-Regular-24a" transform="translate(505.40625 0)"/>
+     <use xlink:href="#Inter-Regular-316" transform="translate(562.53125 0)"/>
+     <use xlink:href="#Inter-Regular-2e0" transform="translate(622.5 0)"/>
+     <use xlink:href="#Inter-Regular-316" transform="translate(646.71875 0)"/>
+     <use xlink:href="#Inter-Regular-354" transform="translate(706.6875 0)"/>
+     <use xlink:href="#Inter-Regular-266" transform="translate(742.671875 0)"/>
+     <use xlink:href="#Inter-Regular-255" transform="translate(800.96875 0)"/>
+     <use xlink:href="#Inter-Regular-6f1" transform="translate(862.203125 0)"/>
+     <use xlink:href="#Inter-Regular-34b" transform="translate(890.328125 0)"/>
+     <use xlink:href="#Inter-Regular-1fb" transform="translate(952.546875 0)"/>
+     <use xlink:href="#Inter-Regular-2e0" transform="translate(1008.703125 0)"/>
+     <use xlink:href="#Inter-Regular-266" transform="translate(1032.921875 0)"/>
+     <use xlink:href="#Inter-Regular-379" transform="translate(1091.21875 0)"/>
+     <use xlink:href="#Inter-Regular-379" transform="translate(1123.9375 0)"/>
+     <use xlink:href="#Inter-Regular-266" transform="translate(1155.6875 0)"/>
+     <use xlink:href="#Inter-Regular-5de" transform="translate(1213.984375 0)"/>
     </g>
    </g>
   </g>
  </g>
  <defs>
-  <clipPath id="p9c724cf7c2">
-   <rect x="0" y="0" width="691.2" height="2048.4"/>
+  <clipPath id="p5f86ae9835">
+   <rect x="0" y="0" width="691.2" height="2095.92"/>
   </clipPath>
  </defs>
 </svg>

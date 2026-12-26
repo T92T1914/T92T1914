@@ -390,21 +390,21 @@
       "id": "themes",
       "title": "Clair and Obscur",
       "repository": "clair-obscur-themes",
-      "source_revision": "59c8e54cd2de986fab64f0db565d947af6c13fd4",
+      "source_revision": "07216e6477aa28bd0b4d356623cf762b16fb2ed5",
       "source_paths": [
         "README.md",
         "docs/acceptance.md",
         "tokens-monochrome.json"
       ],
       "subtitle": "Two black and white appearances for applications, phone icons and a watch face.",
-      "footer": "Each application still needs its own check.",
-      "essential_text": "Clair is a white background with black lettering and Obscur reverses it, with neutral gray for secondary text. Packages and previews cover Chrome, Edge, Brave, Firefox, Vivaldi, Opera GX, Equibop, Vencord and BetterDiscord, with phone icons and a Garmin watch face candidate. All downloads are previews.",
+      "footer": "Browser and Discord downloads still use the earlier colored palette.",
+      "essential_text": "Clair is a white background with black lettering and Obscur reverses it, with neutral gray for secondary text. Packages and previews cover Chrome, Edge, Brave, Firefox, Vivaldi, Opera GX, Equibop, Vencord and BetterDiscord, with phone icons and a Garmin watch face candidate. The browser and Discord downloads still use the earlier colored palette. All downloads are previews.",
       "page": "https://t92t1914.github.io/clair-obscur-themes/",
       "composition": "Clair and Obscur palettes and the platforms they ship to",
       "renderer": "project-specific",
       "figure_class": "conceptual mechanism",
       "data": {
-        "source": "tokens-monochrome.json version 1.0.0 and the README of clair-obscur-themes at 59c8e54, application table and opening paragraph.",
+        "source": "tokens-monochrome.json version 1.0.0 and the README of clair-obscur-themes at 07216e6, application table and opening paragraph.",
         "rows": [
           [
             "Background",
@@ -462,7 +462,7 @@
           }
         ]
       },
-      "alt": "Two palettes drawn as swatches with their hex values. Clair is light, with a white canvas and black text. Obscur is dark, with a black canvas and white text. Below, the hosts the family has packages and previews for: Chrome, Edge, Brave, Firefox, Vivaldi, Opera GX, Equibop, Vencord, BetterDiscord, phone icons and a Garmin watch face candidate."
+      "alt": "Two palettes drawn as swatches with their hex values. Clair is light, with a white canvas and black text. Obscur is dark, with a black canvas and white text. Below, the hosts the family has packages and previews for: Chrome, Edge, Brave, Firefox, Vivaldi, Opera GX, Equibop, Vencord, BetterDiscord, phone icons and a Garmin watch face candidate. The browser and Discord downloads still use the earlier colored palette."
     },
     {
       "id": "calendar",
