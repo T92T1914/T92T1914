@@ -6,7 +6,7 @@
       "id": "runtime",
       "title": "Heterogeneous Batch Runtime",
       "repository": "heterogeneous-batch-runtime",
-      "source_revision": "538697c8f62a7c1568bfd91863a418625ce7518d",
+      "source_revision": "44ffac5bbc03b4550b65a7f38f80d1b12a273bb3",
       "source_paths": [
         "README.md",
         "docs/sycl-cuda-results.md"
@@ -390,7 +390,7 @@
       "id": "themes",
       "title": "Clair and Obscur",
       "repository": "clair-obscur-themes",
-      "source_revision": "07216e6477aa28bd0b4d356623cf762b16fb2ed5",
+      "source_revision": "a7b799916c7ec4381b550edb491a7f999eca173d",
       "source_paths": [
         "README.md",
         "docs/acceptance.md",
@@ -404,7 +404,7 @@
       "renderer": "project-specific",
       "figure_class": "conceptual mechanism",
       "data": {
-        "source": "tokens-monochrome.json version 1.0.0 and the README of clair-obscur-themes at 07216e6, application table, opening paragraph and How it is built.",
+        "source": "tokens-monochrome.json version 1.0.0 and the README of clair-obscur-themes at a7b7999, application table, opening paragraph and How it is built.",
         "rows": [
           [
             "Background",

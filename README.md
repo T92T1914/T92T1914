@@ -24,13 +24,13 @@ differ. Each project section says more about its result.
 
 | Project | Metric | Value | Hardware | Baseline | Results |
 | --- | --- | --- | --- | --- | --- |
-| Heterogeneous Batch Runtime | Median complete call, SYCL against CUDA, in nine conditions of two runs | median 0.7 to 11.3 percent lower, yet slower in 34 to 60 of 120 pairs | RTX 4090 under WSL, working desktop | The CUDA complete call | [file](https://github.com/T92T1914/heterogeneous-batch-runtime/blob/538697c8f62a7c1568bfd91863a418625ce7518d/docs/sycl-cuda-results.md) |
+| Heterogeneous Batch Runtime | Median complete call, SYCL against CUDA, in nine conditions of two runs | median 0.7 to 11.3 percent lower, yet slower in 34 to 60 of 120 pairs | RTX 4090 under WSL, working desktop | The CUDA complete call | [file](https://github.com/T92T1914/heterogeneous-batch-runtime/blob/44ffac5bbc03b4550b65a7f38f80d1b12a273bb3/docs/sycl-cuda-results.md) |
 | Ragged Pooling for PyTorch | Predictions on timing, admission share and output numbers that held, committed before the run | 66 of 73 | RTX 4090 | None, a count of predictions | [file](https://github.com/T92T1914/ragged-pool/blob/13f34332e1c0ed099c9b84bdc4421d2676b38d84/cuda/COMPLETE_CALL.md) |
 | MCTS Combat Engine | Mean first action reference loss with optional sequential halving, 32 simulations, sixteen modeled states | down 53.2184 percent | Not a timing | Standard UCT, which stays the default | [file](https://github.com/T92T1914/mcts-combat-engine/blob/04f6f43fbeb98593c3cff5b0a88c9885a962594d/docs/root-allocation.md) |
 | Exact Blackjack Solver | Largest floating point error over 16,734 values on five small shoes | 4.74e-16 wager units | Not a timing | Exact fractions | [file](https://github.com/T92T1914/exact-blackjack-solver/blob/b429288b9327cbb6bd9d609d67b04a20b977c87a/docs/rational-cross-check.md) |
 | Shipment Exception Workspace | Requests completed correctly across 24 replicates of a small local synthetic load | 5,400 of 5,400 | Ryzen 7 7800X3D, logical CPUs 0 and 1 | Larger fixture at 4 requests a second: 99% completion and p95 under a second | [file](https://github.com/T92T1914/shipment-exception-workspace/blob/4926dbc01d19ac2c1144c102bca3d5884b964e4e/docs/capacity-study.md) |
 | Freight Forecast | Mean absolute error on 24 held out synthetic months | 226 moves a month | Not a timing | 327, the same month last year | [file](https://github.com/T92T1914/freight-forecast/blob/78ae26deddedf7babf9734f5178598e327b2c053/README.md) |
-| Adaptive Timing Engine | Calculations run for 101 requests in a gated worker experiment | 2, with one result rejected as obsolete | Not a timing | None stated | [file](https://github.com/T92T1914/adaptive-timing-engine/blob/123537b5d2719ae1ac0cabbbf98215e19189538c/README.md) |
+| Adaptive Timing Engine | Calculations run for 101 requests in a gated worker experiment | 2, with one result rejected as obsolete | Not a timing | None stated | [file](https://github.com/T92T1914/adaptive-timing-engine/blob/5c56c000ced1c85503daa8f60db38cee0b483860/README.md) |
 
 ## Start with the work
 
@@ -47,7 +47,7 @@ differ. Each project section says more about its result.
 
 My main systems project is a C++20 runtime that compares three numerical workloads across CPU and GPU execution.
 In its optional image classifier, [batching](https://github.com/T92T1914/heterogeneous-batch-runtime/blob/5d51afd321fc56e1e316ec3ce202d03cd6279146/docs/batching-results.md) reduced complete request cost for two and eight images within each provider, but the CPU stayed faster in every tested batch and the one image CPU result was inconclusive.
-[Project README](https://github.com/T92T1914/heterogeneous-batch-runtime/blob/538697c8f62a7c1568bfd91863a418625ce7518d/README.md)
+[Project README](https://github.com/T92T1914/heterogeneous-batch-runtime/blob/44ffac5bbc03b4550b65a7f38f80d1b12a273bb3/README.md)
 
 The runtime has scalar, optimized CPU and optional
 CUDA paths. Installed consumers can discover compiled backends without confusing
@@ -578,7 +578,7 @@ where the simpler last observation baseline won.
 
 [Adaptive Timing Engine](https://github.com/T92T1914/adaptive-timing-engine) records the completion of an older calculation whose input has changed, without letting it replace the current answer.
 In a gated worker experiment, 101 requests led to two calculations, with 99 waiting requests replaced and one obsolete result rejected.
-[Project README](https://github.com/T92T1914/adaptive-timing-engine/blob/123537b5d2719ae1ac0cabbbf98215e19189538c/README.md)
+[Project README](https://github.com/T92T1914/adaptive-timing-engine/blob/5c56c000ced1c85503daa8f60db38cee0b483860/README.md)
 
 I use it to study what happens when new work arrives before the old calculation
 finishes.
@@ -643,13 +643,13 @@ calculation has stopped. The retained worker example computes payloads `0` and
 [Clair and Obscur](https://t92t1914.github.io/clair-obscur-themes/) are two appearances built around black and white, covering application themes, phone icons and a Garmin watch face candidate.
 All downloads are labeled as previews while native acceptance remains open.
 The browser and Discord downloads still use the earlier colored palette, not the black and white one.
-[Project README](https://github.com/T92T1914/clair-obscur-themes/blob/07216e6477aa28bd0b4d356623cf762b16fb2ed5/README.md)
+[Project README](https://github.com/T92T1914/clair-obscur-themes/blob/a7b799916c7ec4381b550edb491a7f999eca173d/README.md)
 
 The shared visual theme family has downloadable packages and previews, installation guidance
 and recovery instructions. Package and browser preview checks remain separate from complete
 native compatibility, restart persistence, signing and store approval. The shared
-palette also supplies a [Garmin watch face candidate](https://github.com/T92T1914/clair-obscur-themes/blob/07216e6477aa28bd0b4d356623cf762b16fb2ed5/docs/garmin-watchface.md)
-and [phone icons](https://github.com/T92T1914/clair-obscur-themes/blob/07216e6477aa28bd0b4d356623cf762b16fb2ed5/docs/samsung-icons.md).
+palette also supplies a [Garmin watch face candidate](https://github.com/T92T1914/clair-obscur-themes/blob/a7b799916c7ec4381b550edb491a7f999eca173d/docs/garmin-watchface.md)
+and [phone icons](https://github.com/T92T1914/clair-obscur-themes/blob/a7b799916c7ec4381b550edb491a7f999eca173d/docs/samsung-icons.md).
 The current watch source is 0.15.0, a simulator checked candidate that offers
 Clair and Obscur as two styles in the face editor on the watch.
 The 0.12.0 watch face, the version recorded on the watch, has simulator results
@@ -679,8 +679,8 @@ establish native installation, restart persistence or complete host compatibilit
 ## Newer projects
 
 - [Small Language Model Study](https://github.com/T92T1914/small-lm-study) plans five measured experiments on a GPT-2 124M shaped model to be trained from scratch on one RTX 4090. The first two of six scaling sweep runs, both at 30.3 million parameters, ended with a validation loss of 4.8607 nats per token after 0.607 billion tokens and 4.0325 after 2.427 billion, each from one seed with no interval. No test set has been scored. [Project README](https://github.com/T92T1914/small-lm-study/blob/9c01d719f41f9eeb96f84a7116c28f5e72e66e3b/README.md)
-- [Quantized decode kernels](https://github.com/T92T1914/quantized-decode-kernels) holds weight only 4 bit and 8 bit matrix kernels for the decode step of a small transformer model on one RTX 4090, each written in CUDA and in Triton and timed against predictions. [Project README](https://github.com/T92T1914/quantized-decode-kernels/blob/6eeebeed2966c78aa80ca9bd8e0a85acdfadf64c/README.md)
-- [Replay order book](https://github.com/T92T1914/replay-order-book) builds a limit order book in C++20 from a replayed public market data feed. It reports no latency figure yet. [Project README](https://github.com/T92T1914/replay-order-book/blob/7092aa572ad3a17df78e14e215eb4b59c18acd36/README.md)
+- [Quantized decode kernels](https://github.com/T92T1914/quantized-decode-kernels) holds weight only 4 bit and 8 bit matrix kernels for the decode step of a small transformer model on one RTX 4090, each written in CUDA and in Triton and timed against predictions. [Project README](https://github.com/T92T1914/quantized-decode-kernels/blob/ea42aba28fa89e03901754a7ce9131cd849a3422/README.md)
+- [Replay order book](https://github.com/T92T1914/replay-order-book) builds a limit order book in C++20 from a replayed public market data feed. It reports no latency figure yet. [Project README](https://github.com/T92T1914/replay-order-book/blob/c68c341b81bb7a1d024be268f6f691565c174999/README.md)
 
 ## How I approach the work
 

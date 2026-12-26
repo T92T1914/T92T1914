@@ -7,16 +7,16 @@
     {
       "section": "Measured results",
       "repository": "heterogeneous-batch-runtime",
-      "reviewed_head": "538697c8f62a7c1568bfd91863a418625ce7518d",
+      "reviewed_head": "44ffac5bbc03b4550b65a7f38f80d1b12a273bb3",
       "paths": [
         "README.md",
         "docs/sycl-cuda-results.md"
       ],
       "pins": [
         {
-          "url": "https://github.com/T92T1914/heterogeneous-batch-runtime/blob/538697c8f62a7c1568bfd91863a418625ce7518d/docs/sycl-cuda-results.md",
+          "url": "https://github.com/T92T1914/heterogeneous-batch-runtime/blob/44ffac5bbc03b4550b65a7f38f80d1b12a273bb3/docs/sycl-cuda-results.md",
           "kind": "blob",
-          "ref": "538697c8f62a7c1568bfd91863a418625ce7518d",
+          "ref": "44ffac5bbc03b4550b65a7f38f80d1b12a273bb3",
           "path": "docs/sycl-cuda-results.md"
         }
       ]
@@ -108,15 +108,15 @@
     {
       "section": "Measured results",
       "repository": "adaptive-timing-engine",
-      "reviewed_head": "123537b5d2719ae1ac0cabbbf98215e19189538c",
+      "reviewed_head": "5c56c000ced1c85503daa8f60db38cee0b483860",
       "paths": [
         "README.md"
       ],
       "pins": [
         {
-          "url": "https://github.com/T92T1914/adaptive-timing-engine/blob/123537b5d2719ae1ac0cabbbf98215e19189538c/README.md",
+          "url": "https://github.com/T92T1914/adaptive-timing-engine/blob/5c56c000ced1c85503daa8f60db38cee0b483860/README.md",
           "kind": "blob",
-          "ref": "123537b5d2719ae1ac0cabbbf98215e19189538c",
+          "ref": "5c56c000ced1c85503daa8f60db38cee0b483860",
           "path": "README.md"
         }
       ]
@@ -124,7 +124,7 @@
     {
       "section": "Heterogeneous Batch Runtime",
       "repository": "heterogeneous-batch-runtime",
-      "reviewed_head": "538697c8f62a7c1568bfd91863a418625ce7518d",
+      "reviewed_head": "44ffac5bbc03b4550b65a7f38f80d1b12a273bb3",
       "paths": [
         "README.md",
         "docs/backend-discovery.md",
@@ -145,9 +145,9 @@
           "path": "docs/batching-results.md"
         },
         {
-          "url": "https://github.com/T92T1914/heterogeneous-batch-runtime/blob/538697c8f62a7c1568bfd91863a418625ce7518d/README.md",
+          "url": "https://github.com/T92T1914/heterogeneous-batch-runtime/blob/44ffac5bbc03b4550b65a7f38f80d1b12a273bb3/README.md",
           "kind": "blob",
-          "ref": "538697c8f62a7c1568bfd91863a418625ce7518d",
+          "ref": "44ffac5bbc03b4550b65a7f38f80d1b12a273bb3",
           "path": "README.md"
         },
         {
@@ -680,7 +680,7 @@
     {
       "section": "Adaptive Timing Engine",
       "repository": "adaptive-timing-engine",
-      "reviewed_head": "123537b5d2719ae1ac0cabbbf98215e19189538c",
+      "reviewed_head": "5c56c000ced1c85503daa8f60db38cee0b483860",
       "paths": [
         "README.md",
         "docs/adaptive-timing-clair-wide.png",
@@ -695,9 +695,9 @@
       ],
       "pins": [
         {
-          "url": "https://github.com/T92T1914/adaptive-timing-engine/blob/123537b5d2719ae1ac0cabbbf98215e19189538c/README.md",
+          "url": "https://github.com/T92T1914/adaptive-timing-engine/blob/5c56c000ced1c85503daa8f60db38cee0b483860/README.md",
           "kind": "blob",
-          "ref": "123537b5d2719ae1ac0cabbbf98215e19189538c",
+          "ref": "5c56c000ced1c85503daa8f60db38cee0b483860",
           "path": "README.md"
         },
         {
@@ -765,7 +765,7 @@
     {
       "section": "Clair and Obscur",
       "repository": "clair-obscur-themes",
-      "reviewed_head": "07216e6477aa28bd0b4d356623cf762b16fb2ed5",
+      "reviewed_head": "a7b799916c7ec4381b550edb491a7f999eca173d",
       "paths": [
         "README.md",
         "docs/clone-hero.md",
@@ -774,21 +774,21 @@
       ],
       "pins": [
         {
-          "url": "https://github.com/T92T1914/clair-obscur-themes/blob/07216e6477aa28bd0b4d356623cf762b16fb2ed5/README.md",
+          "url": "https://github.com/T92T1914/clair-obscur-themes/blob/a7b799916c7ec4381b550edb491a7f999eca173d/README.md",
           "kind": "blob",
-          "ref": "07216e6477aa28bd0b4d356623cf762b16fb2ed5",
+          "ref": "a7b799916c7ec4381b550edb491a7f999eca173d",
           "path": "README.md"
         },
         {
-          "url": "https://github.com/T92T1914/clair-obscur-themes/blob/07216e6477aa28bd0b4d356623cf762b16fb2ed5/docs/garmin-watchface.md",
+          "url": "https://github.com/T92T1914/clair-obscur-themes/blob/a7b799916c7ec4381b550edb491a7f999eca173d/docs/garmin-watchface.md",
           "kind": "blob",
-          "ref": "07216e6477aa28bd0b4d356623cf762b16fb2ed5",
+          "ref": "a7b799916c7ec4381b550edb491a7f999eca173d",
           "path": "docs/garmin-watchface.md"
         },
         {
-          "url": "https://github.com/T92T1914/clair-obscur-themes/blob/07216e6477aa28bd0b4d356623cf762b16fb2ed5/docs/samsung-icons.md",
+          "url": "https://github.com/T92T1914/clair-obscur-themes/blob/a7b799916c7ec4381b550edb491a7f999eca173d/docs/samsung-icons.md",
           "kind": "blob",
-          "ref": "07216e6477aa28bd0b4d356623cf762b16fb2ed5",
+          "ref": "a7b799916c7ec4381b550edb491a7f999eca173d",
           "path": "docs/samsung-icons.md"
         },
         {
@@ -818,15 +818,15 @@
     {
       "section": "Newer projects",
       "repository": "quantized-decode-kernels",
-      "reviewed_head": "6eeebeed2966c78aa80ca9bd8e0a85acdfadf64c",
+      "reviewed_head": "ea42aba28fa89e03901754a7ce9131cd849a3422",
       "paths": [
         "README.md"
       ],
       "pins": [
         {
-          "url": "https://github.com/T92T1914/quantized-decode-kernels/blob/6eeebeed2966c78aa80ca9bd8e0a85acdfadf64c/README.md",
+          "url": "https://github.com/T92T1914/quantized-decode-kernels/blob/ea42aba28fa89e03901754a7ce9131cd849a3422/README.md",
           "kind": "blob",
-          "ref": "6eeebeed2966c78aa80ca9bd8e0a85acdfadf64c",
+          "ref": "ea42aba28fa89e03901754a7ce9131cd849a3422",
           "path": "README.md"
         }
       ]
@@ -834,15 +834,15 @@
     {
       "section": "Newer projects",
       "repository": "replay-order-book",
-      "reviewed_head": "7092aa572ad3a17df78e14e215eb4b59c18acd36",
+      "reviewed_head": "c68c341b81bb7a1d024be268f6f691565c174999",
       "paths": [
         "README.md"
       ],
       "pins": [
         {
-          "url": "https://github.com/T92T1914/replay-order-book/blob/7092aa572ad3a17df78e14e215eb4b59c18acd36/README.md",
+          "url": "https://github.com/T92T1914/replay-order-book/blob/c68c341b81bb7a1d024be268f6f691565c174999/README.md",
           "kind": "blob",
-          "ref": "7092aa572ad3a17df78e14e215eb4b59c18acd36",
+          "ref": "c68c341b81bb7a1d024be268f6f691565c174999",
           "path": "README.md"
         }
       ]
@@ -852,7 +852,7 @@
     {
       "id": "runtime",
       "repository": "heterogeneous-batch-runtime",
-      "reviewed_head": "538697c8f62a7c1568bfd91863a418625ce7518d",
+      "reviewed_head": "44ffac5bbc03b4550b65a7f38f80d1b12a273bb3",
       "paths": [
         "README.md",
         "docs/sycl-cuda-results.md"
@@ -927,7 +927,7 @@
     {
       "id": "themes",
       "repository": "clair-obscur-themes",
-      "reviewed_head": "07216e6477aa28bd0b4d356623cf762b16fb2ed5",
+      "reviewed_head": "a7b799916c7ec4381b550edb491a7f999eca173d",
       "paths": [
         "README.md",
         "docs/acceptance.md",
