@@ -309,7 +309,7 @@
       "id": "shipment",
       "title": "Shipment Exception Workspace",
       "repository": "shipment-exception-workspace",
-      "source_revision": "56541866da5bc3ec44a53705877805f68e0fbd27",
+      "source_revision": "4926dbc01d19ac2c1144c102bca3d5884b964e4e",
       "source_paths": [
         "README.md",
         "docs/operator-walkthrough.md",

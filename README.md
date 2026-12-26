@@ -407,7 +407,7 @@ Two storms have a replay so far, El Reno and Bridge Creek and Moore. Illustratio
 
 [Shipment Exception Workspace](https://github.com/T92T1914/shipment-exception-workspace) is a small React and Python application for creating, finding, inspecting, assigning and resolving synthetic shipment exceptions.
 On one declared synthetic local Windows and PostgreSQL workload, all 5,400 measured requests completed correctly across 24 fresh state replicates.
-[Project README](https://github.com/T92T1914/shipment-exception-workspace/blob/1d35f135b04ec3353671ddd2cdc45150ec044177/README.md)
+[Project README](https://github.com/T92T1914/shipment-exception-workspace/blob/4926dbc01d19ac2c1144c102bca3d5884b964e4e/README.md)
 
 The application is built with React and TypeScript, FastAPI and
 PostgreSQL. Operators in the seeded organizations can create exceptions, search
@@ -429,7 +429,7 @@ may already be saved. Recovery does not automatically repeat uncertain writes.
 The [v0.10.0 release](https://github.com/T92T1914/shipment-exception-workspace/releases/tag/v0.10.0)
 is the current download. It
 provides the installable application with its built frontend, and the
-[installation guide](https://github.com/T92T1914/shipment-exception-workspace/blob/1d35f135b04ec3353671ddd2cdc45150ec044177/docs/install.md)
+[installation guide](https://github.com/T92T1914/shipment-exception-workspace/blob/4926dbc01d19ac2c1144c102bca3d5884b964e4e/docs/install.md)
 describes the supported local PostgreSQL route for that package. Version 0.10.0
 keeps schema 4, so an existing schema 4 local workspace needs no migration. The
 [operator walkthrough](https://github.com/T92T1914/shipment-exception-workspace/blob/618aa4f18394064004318ea3619ae2412d609c8c/docs/operator-walkthrough.md)
@@ -444,11 +444,12 @@ check. No manual test has run, and it is not a conformance claim.
 A separate public reviewer mode refuses business writes and receipt replay on
 the server. The [hosted synthetic demo](https://shipment-employer-demo.onrender.com/)
 passed HTTPS, reviewer access and provider restart checks on October 27, 2026,
-while it ran v0.9.0. The project records its later upgrade to v0.9.1
-separately, in the release notes. The
-[acceptance record](https://github.com/T92T1914/shipment-exception-workspace/blob/d896ee50cac361a2e59a9d8abc09e0bd116c8ddb/docs/hosted-demo.md)
-keeps the original results separate from the installed operator walkthrough
-and its limits.
+while it ran v0.9.0. On December 25, 2026 it was upgraded to v0.10.0, and four
+headless browser journeys passed against it. The project does not count that as a
+new acceptance. The
+[hosted record](https://github.com/T92T1914/shipment-exception-workspace/blob/4926dbc01d19ac2c1144c102bca3d5884b964e4e/docs/hosted-demo.md)
+says what the December check covered and what it left out, and keeps the October
+results apart from the installed operator walkthrough.
 
 The [local capacity and recovery study](https://github.com/T92T1914/shipment-exception-workspace/blob/8cb3de10985287187aa743271bb7e43a28d13eff/docs/capacity-study.md)
 measured growing synthetic queues on Windows and PostgreSQL. The declared

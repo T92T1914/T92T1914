@@ -312,7 +312,7 @@
         "id": "shipment",
         "title": "Shipment Exception Workspace",
         "repository": "shipment-exception-workspace",
-        "source_revision": "56541866da5bc3ec44a53705877805f68e0fbd27",
+        "source_revision": "4926dbc01d19ac2c1144c102bca3d5884b964e4e",
         "source_paths": [
           "README.md",
           "docs/operator-walkthrough.md",
@@ -3762,7 +3762,7 @@
     "fonttools": "4.63.0"
   },
   "inputs_sha256_lf": {
-    "assets/profile-explainers-input.json": "ca3c4b516ce43daea6275aef00902aa21466ddafa3ba1ff457a33e0746e8d7dc",
+    "assets/profile-explainers-input.json": "17f40999c2aa9f8e93edb5ccabcf93cccd031153af665870effada5ec416dc9b",
     "assets/profile-figure-tokens.json": "771f4e631191c42775c6a458a56f996ac0a947b70feb523e1f7a0a62076fc047",
     "scripts/render_project_explainers.py": "fc251bb957f83a0a4ad778375734b824d28720b1569a7450c56dd6326e108b10",
     "scripts/profile_mechanisms.py": "9f77009ac5f8477da145676bd9e64ef35c599a256f62258ad5a8da374e0840f0",
@@ -3789,10 +3789,10 @@
     "assets/explainers/atlas-obscur-wide.svg": "b915fe590b4d347da7f5f20574d903f62f1dcc0b1b43d23341702cb475707bdc",
     "assets/explainers/atlas-obscur-narrow.png": "34860ba522001f873cfececda5a66d0f57be46f139ebfcfb887815988413a031",
     "assets/explainers/atlas-obscur-narrow.svg": "dc328539523ab89b1890d3dc3728397718671fd2222a0d1ff114f3c57551b215",
-    "assets/explainers/shipment-obscur-wide.png": "f171ef48f7b387ddca7db140a5ef320158153f8d7db48ba9ad695629e8cd16b7",
-    "assets/explainers/shipment-obscur-wide.svg": "87ba20fdf6fe5d76490e177808a31d1a661024cc02bdb664fb3ed7a30ccac258",
-    "assets/explainers/shipment-obscur-narrow.png": "fd4fc08fc9217a136799cb9ba4efbc6b01962792f69f4e0508b3b4f41e9a4cfc",
-    "assets/explainers/shipment-obscur-narrow.svg": "0c90f21703ebea6139046b24823c6034a1a9e9e5bf2d3dab0754f24678a1e25d",
+    "assets/explainers/shipment-obscur-wide.png": "75167ce745280115db8ad35353b17a4aaf8afdcecfb31139b986bcb18cb5dfea",
+    "assets/explainers/shipment-obscur-wide.svg": "e0a418b8e8239de35121076c6d9f66a51adf28c207e6e18d366482aac8110b45",
+    "assets/explainers/shipment-obscur-narrow.png": "719cbf9e7d6b5c4a0972561dc6ee3b8886d64358dc12245deda355145f11e7e4",
+    "assets/explainers/shipment-obscur-narrow.svg": "afc0334b612bf34d7b84a8f23be67969908c99f8f28c2ea75899f5e6b0a6eb96",
     "assets/explainers/freight-obscur-wide.png": "15111db8141d50c98ec692d89953ad0e31fb97ab7115319d95ded84328f43f80",
     "assets/explainers/freight-obscur-wide.svg": "adf8b397525f19695388c6e633b5abe1d320cbc4fb8f3bbb5a7ee1fe282a20d2",
     "assets/explainers/freight-obscur-narrow.png": "de584c63fc1c0f6b75a8b7d71b8d11680d3432c02b9f151c47960bebde2f3080",
