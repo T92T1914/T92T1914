@@ -270,7 +270,7 @@
       "id": "atlas",
       "title": "Tornado Atlas",
       "repository": "tornado-atlas",
-      "source_revision": "365ddd252d0e62713ea2e88e3694c973d136d68c",
+      "source_revision": "bd971cc6ed5e85411d81714987854a7e4a8bee76",
       "source_paths": [
         "README.md",
         "docs/event-replay-packages.md",
@@ -284,7 +284,7 @@
       "renderer": "project-specific",
       "figure_class": "conceptual mechanism",
       "data": {
-        "source": "README.md of tornado-atlas at 365ddd2, paragraphs on the atlas record count, the evidence dossiers and the seven accounts. docs/event-replay-packages.md and the README say Joplin has no reviewed replay, so among the seven accounts the path replay is claimed for El Reno only. The Bridge Creek and Moore replay belongs to a storm outside the seven.",
+        "source": "README.md of tornado-atlas at bd971cc, paragraphs on the atlas record count, the evidence dossiers and the seven accounts. docs/event-replay-packages.md and the README say Joplin has no reviewed replay, so among the seven accounts the path replay is claimed for El Reno only. The Bridge Creek and Moore replay belongs to a storm outside the seven.",
         "steps": [
           {
             "title": "1 Search the records",

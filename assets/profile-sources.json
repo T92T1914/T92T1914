@@ -501,16 +501,16 @@
     {
       "section": "Tornado Atlas",
       "repository": "tornado-atlas",
-      "reviewed_head": "365ddd252d0e62713ea2e88e3694c973d136d68c",
+      "reviewed_head": "bd971cc6ed5e85411d81714987854a7e4a8bee76",
       "paths": [
         "README.md",
         "docs/el-reno-funnel-estimate.md"
       ],
       "pins": [
         {
-          "url": "https://github.com/T92T1914/tornado-atlas/blob/365ddd252d0e62713ea2e88e3694c973d136d68c/README.md",
+          "url": "https://github.com/T92T1914/tornado-atlas/blob/bd971cc6ed5e85411d81714987854a7e4a8bee76/README.md",
           "kind": "blob",
-          "ref": "365ddd252d0e62713ea2e88e3694c973d136d68c",
+          "ref": "bd971cc6ed5e85411d81714987854a7e4a8bee76",
           "path": "README.md"
         },
         {
@@ -888,7 +888,7 @@
     {
       "id": "atlas",
       "repository": "tornado-atlas",
-      "reviewed_head": "365ddd252d0e62713ea2e88e3694c973d136d68c",
+      "reviewed_head": "bd971cc6ed5e85411d81714987854a7e4a8bee76",
       "paths": [
         "README.md",
         "docs/event-replay-packages.md",
