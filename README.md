@@ -25,12 +25,12 @@ differ. Each project section says more about its result.
 | Project | Metric | Value | Hardware | Baseline | Results |
 | --- | --- | --- | --- | --- | --- |
 | Heterogeneous Batch Runtime | Median complete call, SYCL against CUDA, in nine conditions of two runs | median 0.7 to 11.3 percent lower, yet slower in 34 to 60 of 120 pairs | RTX 4090 under WSL, working desktop | The CUDA complete call | [file](https://github.com/T92T1914/heterogeneous-batch-runtime/blob/538697c8f62a7c1568bfd91863a418625ce7518d/docs/sycl-cuda-results.md) |
-| Ragged Pooling for PyTorch | Predictions on timing, admission share and output numbers that held, committed before the run | 66 of 73 | RTX 4090 | None, a count of predictions | [file](https://github.com/T92T1914/ragged-pool/blob/5dc129e50398b7edc47463542dc9d8689e17f225/cuda/COMPLETE_CALL.md) |
+| Ragged Pooling for PyTorch | Predictions on timing, admission share and output numbers that held, committed before the run | 66 of 73 | RTX 4090 | None, a count of predictions | [file](https://github.com/T92T1914/ragged-pool/blob/13f34332e1c0ed099c9b84bdc4421d2676b38d84/cuda/COMPLETE_CALL.md) |
 | MCTS Combat Engine | Mean first action reference loss with optional sequential halving, 32 simulations, sixteen modeled states | down 53.2184 percent | Not a timing | Standard UCT, which stays the default | [file](https://github.com/T92T1914/mcts-combat-engine/blob/04f6f43fbeb98593c3cff5b0a88c9885a962594d/docs/root-allocation.md) |
-| Exact Blackjack Solver | Largest floating point error over 16,734 values on five small shoes | 4.74e-16 wager units | Not a timing | Exact fractions | [file](https://github.com/T92T1914/exact-blackjack-solver/blob/095b6699129c0975c0c9ad347f7eb370c5989975/docs/rational-cross-check.md) |
+| Exact Blackjack Solver | Largest floating point error over 16,734 values on five small shoes | 4.74e-16 wager units | Not a timing | Exact fractions | [file](https://github.com/T92T1914/exact-blackjack-solver/blob/b429288b9327cbb6bd9d609d67b04a20b977c87a/docs/rational-cross-check.md) |
 | Shipment Exception Workspace | Requests completed correctly across 24 replicates of a small local synthetic load | 5,400 of 5,400 | Ryzen 7 7800X3D, logical CPUs 0 and 1 | Larger fixture at 4 requests a second: 99% completion and p95 under a second | [file](https://github.com/T92T1914/shipment-exception-workspace/blob/4926dbc01d19ac2c1144c102bca3d5884b964e4e/docs/capacity-study.md) |
 | Freight Forecast | Mean absolute error on 24 held out synthetic months | 226 moves a month | Not a timing | 327, the same month last year | [file](https://github.com/T92T1914/freight-forecast/blob/3c91521a3a4586b8a7e735052843e0ad1b484ed7/README.md) |
-| Adaptive Timing Engine | Calculations run for 101 requests in a gated worker experiment | 2, with one result rejected as obsolete | Not a timing | None stated | [file](https://github.com/T92T1914/adaptive-timing-engine/blob/ad4d2f2af5768da16af6f5ff1be971a6088fe36a/README.md) |
+| Adaptive Timing Engine | Calculations run for 101 requests in a gated worker experiment | 2, with one result rejected as obsolete | Not a timing | None stated | [file](https://github.com/T92T1914/adaptive-timing-engine/blob/123537b5d2719ae1ac0cabbbf98215e19189538c/README.md) |
 
 ## Start with the work
 
@@ -105,7 +105,7 @@ It was made from that page's tables of medians and adds no new timing.
 
 This small PyTorch component combines each group of items, whatever its length, into one vector using softmax weights.
 Ordinary PyTorch composition already expresses the operation, and the project claims no new algorithm and no general performance advantage.
-[Project README](https://github.com/T92T1914/ragged-pool/blob/5dc129e50398b7edc47463542dc9d8689e17f225/README.md)
+[Project README](https://github.com/T92T1914/ragged-pool/blob/13f34332e1c0ed099c9b84bdc4421d2676b38d84/README.md)
 
 C++ handles the CPU
 forward and backward operations, and Python connects them to training. The package
@@ -133,7 +133,7 @@ new sanitizer result.
 
 The companion's forward kernel, admission check and backward kernel now run in
 parallel by default, in place of the earlier versions, which stay
-selectable. The [complete call note](https://github.com/T92T1914/ragged-pool/blob/5dc129e50398b7edc47463542dc9d8689e17f225/cuda/COMPLETE_CALL.md)
+selectable. The [complete call note](https://github.com/T92T1914/ragged-pool/blob/13f34332e1c0ed099c9b84bdc4421d2676b38d84/cuda/COMPLETE_CALL.md)
 records its predictions, committed before that card was timed. The study held 66
 of its 73 predictions, and in its forward plus backward step the eager PyTorch
 composition still finished first on one of the fourteen shapes, Skewed full
@@ -143,17 +143,18 @@ batch. Compute Sanitizer ran on the build with those defaults. On December 16,
 tool in the first run, because the PyTorch profiler they read could not start its
 CUDA tracing beside a sanitizer tool. The second run left those three out and
 passed the other 504. The counts cover the launches those tests make on one card.
-[Sanitizer runs and their limits](https://github.com/T92T1914/ragged-pool/blob/5dc129e50398b7edc47463542dc9d8689e17f225/cuda/COMPLETE_CALL.md#compute-sanitizer)
+[Sanitizer runs and their limits](https://github.com/T92T1914/ragged-pool/blob/13f34332e1c0ed099c9b84bdc4421d2676b38d84/cuda/COMPLETE_CALL.md#compute-sanitizer)
 A third forward kernel, written in Triton, is an option and not the default. In
-its [study](https://github.com/T92T1914/ragged-pool/blob/5dc129e50398b7edc47463542dc9d8689e17f225/cuda/TRITON_KERNEL.md#results)
+its [study](https://github.com/T92T1914/ragged-pool/blob/13f34332e1c0ed099c9b84bdc4421d2676b38d84/cuda/TRITON_KERNEL.md#results)
 19 of 29 predictions held, it took less kernel time than the default on two of
 the fourteen shapes, and no Compute Sanitizer run covers it.
 The project makes no general speed claim.
 
 Separate bounded CUDA routes now cover padded inputs, dynamic training, trusted
 inference export and selected second derivatives. Later native derivative
-binaries have no new sanitizer qualification. CUDA graph capture and broader
-device portability remain outside the qualified scope.
+binaries have no new sanitizer qualification. A separate opt in forward route
+can be captured in a CUDA graph, with no timing run or Compute Sanitizer run
+over it yet. Broader device portability remains outside the qualified scope.
 
 The Linux CPU examples use two responsive ranks for unequal batches, accumulated
 updates, continuation, clipping and shared numerical admission. These fixed
@@ -282,7 +283,7 @@ The figure reuses saved evidence. It does not add a new experiment.</p>
 
 This solver computes blackjack action values from the cards left in the shoe, using binary floating point.
 Recomputed with exact fractions on five named small shoes, 16,734 values differed by at most 4.74e-16 units of the original wager, while the default split path remains an approximation.
-[Project README](https://github.com/T92T1914/exact-blackjack-solver/blob/095b6699129c0975c0c9ad347f7eb370c5989975/README.md)
+[Project README](https://github.com/T92T1914/exact-blackjack-solver/blob/b429288b9327cbb6bd9d609d67b04a20b977c87a/README.md)
 
 The same hand total does not always mean the same decision when different cards
 remain. I wanted to follow that difference down to the cards left in the shoe,
@@ -324,10 +325,10 @@ dealer ten up, which that change does not affect, was too close to call. A
 native harness with no Python and no nanobind later timed single core calls. In
 its one saved run the median repeated call took 40 ns on the dealer and 50 ns on
 the hands, and the p99 was 90 ns or less on all six, clock reads included.
-[Compiled core and its timings](https://github.com/T92T1914/exact-blackjack-solver/blob/095b6699129c0975c0c9ad347f7eb370c5989975/docs/compiled-core.md)
+[Compiled core and its timings](https://github.com/T92T1914/exact-blackjack-solver/blob/b429288b9327cbb6bd9d609d67b04a20b977c87a/docs/compiled-core.md)
 
 [Explore the models](https://t92t1914.github.io/exact-blackjack-solver/#model-route) ·
-[Calculate and replay the H17 request](https://github.com/T92T1914/exact-blackjack-solver/blob/095b6699129c0975c0c9ad347f7eb370c5989975/README.md#a-complete-h17-ace-calculation) ·
+[Calculate and replay the H17 request](https://github.com/T92T1914/exact-blackjack-solver/blob/b429288b9327cbb6bd9d609d67b04a20b977c87a/README.md#a-complete-h17-ace-calculation) ·
 [Read the completion evidence](https://github.com/T92T1914/exact-blackjack-solver/blob/259aa8aedf84510887d8dbf3e5bf928c1447458a/docs/ace-terminal-reuse.md)
 
 <picture>
@@ -353,13 +354,13 @@ are separate from the original approximate split route.
   </picture>
 </a>
 
-<a href="https://github.com/T92T1914/exact-blackjack-solver/blob/095b6699129c0975c0c9ad347f7eb370c5989975/docs/visual-example.md">
+<a href="https://github.com/T92T1914/exact-blackjack-solver/blob/b429288b9327cbb6bd9d609d67b04a20b977c87a/docs/visual-example.md">
   <picture>
-    <source media="(min-width: 1024px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/T92T1914/exact-blackjack-solver/095b6699129c0975c0c9ad347f7eb370c5989975/docs/blackjack-composition-obscur-wide.png">
-    <source media="(min-width: 1024px) and (prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/T92T1914/exact-blackjack-solver/095b6699129c0975c0c9ad347f7eb370c5989975/docs/blackjack-composition-clair-wide.png">
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/T92T1914/exact-blackjack-solver/095b6699129c0975c0c9ad347f7eb370c5989975/docs/blackjack-composition-obscur.png">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/T92T1914/exact-blackjack-solver/095b6699129c0975c0c9ad347f7eb370c5989975/docs/blackjack-composition-clair.png">
-    <img src="https://raw.githubusercontent.com/T92T1914/exact-blackjack-solver/095b6699129c0975c0c9ad347f7eb370c5989975/docs/blackjack-composition-clair.png" alt="Two recorded hard 16 hands against a dealer ten. Ten and six prefers hit, while eight, five and three prefers stand. Both expected returns are negative. The exact hit and stand examples are separate from the original approximate split path." width="900">
+    <source media="(min-width: 1024px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/T92T1914/exact-blackjack-solver/b429288b9327cbb6bd9d609d67b04a20b977c87a/docs/blackjack-composition-obscur-wide.png">
+    <source media="(min-width: 1024px) and (prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/T92T1914/exact-blackjack-solver/b429288b9327cbb6bd9d609d67b04a20b977c87a/docs/blackjack-composition-clair-wide.png">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/T92T1914/exact-blackjack-solver/b429288b9327cbb6bd9d609d67b04a20b977c87a/docs/blackjack-composition-obscur.png">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/T92T1914/exact-blackjack-solver/b429288b9327cbb6bd9d609d67b04a20b977c87a/docs/blackjack-composition-clair.png">
+    <img src="https://raw.githubusercontent.com/T92T1914/exact-blackjack-solver/b429288b9327cbb6bd9d609d67b04a20b977c87a/docs/blackjack-composition-clair.png" alt="Two recorded hard 16 hands against a dealer ten. Ten and six prefers hit, while eight, five and three prefers stand. Both expected returns are negative. The exact hit and stand examples are separate from the original approximate split path." width="900">
   </picture>
 </a>
 
@@ -369,7 +370,7 @@ are separate from the original approximate split route.
 
 Tornado Atlas is an interactive museum of historical tornadoes built around source records, documented paths, footage and the questions those records leave open.
 It holds 80,318 NOAA source records for US years 1950 through 2025 with a first detailed exhibit on El Reno, while historically registered 3D storm reconstructions are still ahead.
-[Project README](https://github.com/T92T1914/tornado-atlas/blob/ace00af04e5665f4f7dfac50a0abc785e04d93cf/README.md)
+[Project README](https://github.com/T92T1914/tornado-atlas/blob/365ddd252d0e62713ea2e88e3694c973d136d68c/README.md)
 
 I have always been interested in tornadoes. I wanted a place where I could look
 up a storm, follow where it went, see the evidence behind its history, and
@@ -577,7 +578,7 @@ where the simpler last observation baseline won.
 
 [Adaptive Timing Engine](https://github.com/T92T1914/adaptive-timing-engine) records the completion of an older calculation whose input has changed, without letting it replace the current answer.
 In a gated worker experiment, 101 requests led to two calculations, with 99 waiting requests replaced and one obsolete result rejected.
-[Project README](https://github.com/T92T1914/adaptive-timing-engine/blob/ad4d2f2af5768da16af6f5ff1be971a6088fe36a/README.md)
+[Project README](https://github.com/T92T1914/adaptive-timing-engine/blob/123537b5d2719ae1ac0cabbbf98215e19189538c/README.md)
 
 I use it to study what happens when new work arrives before the old calculation
 finishes.
