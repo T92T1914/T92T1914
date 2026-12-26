@@ -56,6 +56,11 @@ repositories using the linked source record, then review any changed provenance
 and consumers explicitly. `--check` validates all forty committed PNG/SVG files
 without plotting dependencies or executing any project.
 
+The measured results table near the top of the profile is recorded in
+`assets/profile-results.json`, where each row quotes its results file. The source
+check fails when a row differs from its record or the file no longer holds a
+quoted line.
+
 `python scripts/check_profile_sources.py --check` compares the head I last reviewed
 for each section and each explainer, listed in `assets/profile-sources.json`, with
 the default branch of that project. It says a section is stale when its README or

@@ -16,6 +16,22 @@ I like getting something working, finding the detail I missed and figuring out
 why it matters. I am looking for early career software and systems engineering
 opportunities, especially work involving C++, Python, research tools and software assurance.
 
+## Measured results
+
+Saved results from seven of the projects below. Every number comes from the
+linked file at the revision I reviewed, and the source check fails if the two
+differ. Each project section says more about its result.
+
+| Project | Metric | Value | Hardware | Baseline | Results |
+| --- | --- | --- | --- | --- | --- |
+| Heterogeneous Batch Runtime | Median complete call, SYCL against CUDA, in nine conditions of two runs | median 0.7 to 11.3 percent lower, yet slower in 34 to 60 of 120 pairs | RTX 4090 under WSL, working desktop | The CUDA complete call | [file](https://github.com/T92T1914/heterogeneous-batch-runtime/blob/538697c8f62a7c1568bfd91863a418625ce7518d/docs/sycl-cuda-results.md) |
+| Ragged Pooling for PyTorch | Predictions on timing, admission share and output numbers that held, committed before the run | 66 of 73 | RTX 4090 | None, a count of predictions | [file](https://github.com/T92T1914/ragged-pool/blob/5dc129e50398b7edc47463542dc9d8689e17f225/cuda/COMPLETE_CALL.md) |
+| MCTS Combat Engine | Mean first action reference loss with optional sequential halving, 32 simulations, sixteen modeled states | down 53.2184 percent | Not a timing | Standard UCT, which stays the default | [file](https://github.com/T92T1914/mcts-combat-engine/blob/04f6f43fbeb98593c3cff5b0a88c9885a962594d/docs/root-allocation.md) |
+| Exact Blackjack Solver | Largest floating point error over 16,734 values on five small shoes | 4.74e-16 wager units | Not a timing | Exact fractions | [file](https://github.com/T92T1914/exact-blackjack-solver/blob/095b6699129c0975c0c9ad347f7eb370c5989975/docs/rational-cross-check.md) |
+| Shipment Exception Workspace | Requests completed correctly across 24 replicates of a small local synthetic load | 5,400 of 5,400 | Ryzen 7 7800X3D, logical CPUs 0 and 1 | Larger fixture at 4 requests a second: 99% completion and p95 under a second | [file](https://github.com/T92T1914/shipment-exception-workspace/blob/4926dbc01d19ac2c1144c102bca3d5884b964e4e/docs/capacity-study.md) |
+| Freight Forecast | Mean absolute error on 24 held out synthetic months | 226 moves a month | Not a timing | 327, the same month last year | [file](https://github.com/T92T1914/freight-forecast/blob/3c91521a3a4586b8a7e735052843e0ad1b484ed7/README.md) |
+| Adaptive Timing Engine | Calculations run for 101 requests in a gated worker experiment | 2, with one result rejected as obsolete | Not a timing | None stated | [file](https://github.com/T92T1914/adaptive-timing-engine/blob/ad4d2f2af5768da16af6f5ff1be971a6088fe36a/README.md) |
+
 ## Start with the work
 
 | If you want to explore... | Start here |
