@@ -273,7 +273,7 @@
         "id": "atlas",
         "title": "Tornado Atlas",
         "repository": "tornado-atlas",
-        "source_revision": "365ddd252d0e62713ea2e88e3694c973d136d68c",
+        "source_revision": "bd971cc6ed5e85411d81714987854a7e4a8bee76",
         "source_paths": [
           "README.md",
           "docs/event-replay-packages.md",
@@ -287,7 +287,7 @@
         "renderer": "project-specific",
         "figure_class": "conceptual mechanism",
         "data": {
-          "source": "README.md of tornado-atlas at 365ddd2, paragraphs on the atlas record count, the evidence dossiers and the seven accounts. docs/event-replay-packages.md and the README say Joplin has no reviewed replay, so among the seven accounts the path replay is claimed for El Reno only. The Bridge Creek and Moore replay belongs to a storm outside the seven.",
+          "source": "README.md of tornado-atlas at bd971cc, paragraphs on the atlas record count, the evidence dossiers and the seven accounts. docs/event-replay-packages.md and the README say Joplin has no reviewed replay, so among the seven accounts the path replay is claimed for El Reno only. The Bridge Creek and Moore replay belongs to a storm outside the seven.",
           "steps": [
             {
               "title": "1 Search the records",
@@ -3762,7 +3762,7 @@
     "fonttools": "4.63.0"
   },
   "inputs_sha256_lf": {
-    "assets/profile-explainers-input.json": "7acd0ce64dd71667d769842a14f0981fac148cfc0019903b7d70f5827ceaba9b",
+    "assets/profile-explainers-input.json": "4f86a0a97918ff312c15c57430be44b6bec464aeddfb405c5501da84138fcfe0",
     "assets/profile-figure-tokens.json": "771f4e631191c42775c6a458a56f996ac0a947b70feb523e1f7a0a62076fc047",
     "scripts/render_project_explainers.py": "fc251bb957f83a0a4ad778375734b824d28720b1569a7450c56dd6326e108b10",
     "scripts/profile_mechanisms.py": "9f77009ac5f8477da145676bd9e64ef35c599a256f62258ad5a8da374e0840f0",
@@ -3785,10 +3785,10 @@
     "assets/explainers/solver-obscur-wide.svg": "2b169502fa82b6e58ed8fee00751451d8057e39c49f6b485eaa547c70612e4d7",
     "assets/explainers/solver-obscur-narrow.png": "7bc284375965334c61e353a71ea2aa27fd593a5b8e8c98379960fbd196b49063",
     "assets/explainers/solver-obscur-narrow.svg": "6410fc52647532729664585867b30be0a5174ab0c5ac4b9ea0812938b8942960",
-    "assets/explainers/atlas-obscur-wide.png": "3e5865e3c456ccb3d1fabf98ab4c1fb18653cc518b93a882c996ae479cdbffca",
-    "assets/explainers/atlas-obscur-wide.svg": "de971f50572e96b0b4773550a923557cbf5afb940c9e109ea383888431b0aff8",
-    "assets/explainers/atlas-obscur-narrow.png": "565ae4665f58e37b3b8e875cebf08fe45093b314224c09d5ca888c58319680b7",
-    "assets/explainers/atlas-obscur-narrow.svg": "dcd02ef8a5daf6e065b5a8cc30a573382f0fc091e1a4ddf03b54e6b05b795dba",
+    "assets/explainers/atlas-obscur-wide.png": "c51875411229960c4f45403e563ac8735e3e26665b848bc3322ffe4b53bb01b3",
+    "assets/explainers/atlas-obscur-wide.svg": "0061b0227ec8e8222853b561633fe8f2ac6296ad95be956d4c985bd653c9c0e7",
+    "assets/explainers/atlas-obscur-narrow.png": "8b057555cf5c32e3c0fbb98c8205131151aefd9af6c7da00c74a4b2cc6e4c88f",
+    "assets/explainers/atlas-obscur-narrow.svg": "668f47405fc6ba96087d49dd0aa9cd54a6843dcfd077f153d6970043559bff80",
     "assets/explainers/shipment-obscur-wide.png": "75167ce745280115db8ad35353b17a4aaf8afdcecfb31139b986bcb18cb5dfea",
     "assets/explainers/shipment-obscur-wide.svg": "e0a418b8e8239de35121076c6d9f66a51adf28c207e6e18d366482aac8110b45",
     "assets/explainers/shipment-obscur-narrow.png": "719cbf9e7d6b5c4a0972561dc6ee3b8886d64358dc12245deda355145f11e7e4",
