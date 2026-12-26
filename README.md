@@ -641,13 +641,14 @@ calculation has stopped. The retained worker example computes payloads `0` and
 
 [Clair and Obscur](https://t92t1914.github.io/clair-obscur-themes/) are two appearances built around black and white, covering application themes, phone icons and a Garmin watch face candidate.
 All downloads are labeled as previews while native acceptance remains open.
-[Project README](https://github.com/T92T1914/clair-obscur-themes/blob/59c8e54cd2de986fab64f0db565d947af6c13fd4/README.md)
+The browser and Discord downloads still use the earlier colored palette, not the black and white one.
+[Project README](https://github.com/T92T1914/clair-obscur-themes/blob/07216e6477aa28bd0b4d356623cf762b16fb2ed5/README.md)
 
 The shared visual theme family has downloadable packages and previews, installation guidance
 and recovery instructions. Package and browser preview checks remain separate from complete
 native compatibility, restart persistence, signing and store approval. The shared
-palette also supplies a [Garmin watch face candidate](https://github.com/T92T1914/clair-obscur-themes/blob/59c8e54cd2de986fab64f0db565d947af6c13fd4/docs/garmin-watchface.md)
-and [phone icons](https://github.com/T92T1914/clair-obscur-themes/blob/59c8e54cd2de986fab64f0db565d947af6c13fd4/docs/samsung-icons.md).
+palette also supplies a [Garmin watch face candidate](https://github.com/T92T1914/clair-obscur-themes/blob/07216e6477aa28bd0b4d356623cf762b16fb2ed5/docs/garmin-watchface.md)
+and [phone icons](https://github.com/T92T1914/clair-obscur-themes/blob/07216e6477aa28bd0b4d356623cf762b16fb2ed5/docs/samsung-icons.md).
 The current watch source is 0.15.0, a simulator checked candidate that offers
 Clair and Obscur as two styles in the face editor on the watch.
 The 0.12.0 watch face, the version recorded on the watch, has simulator results
@@ -665,7 +666,7 @@ checked yet.
 
 <picture>
   <source media="(max-width: 680px)" srcset="assets/explainers/themes-obscur-narrow.png">
-  <img src="assets/explainers/themes-obscur-wide.png" alt="Two palettes drawn as swatches with their hex values. Clair is light, with a white canvas and black text. Obscur is dark, with a black canvas and white text. Below, the hosts the family has packages and previews for: Chrome, Edge, Brave, Firefox, Vivaldi, Opera GX, Equibop, Vencord, BetterDiscord, phone icons and a Garmin watch face candidate." width="900">
+  <img src="assets/explainers/themes-obscur-wide.png" alt="Two palettes drawn as swatches with their hex values. Clair is light, with a white canvas and black text. Obscur is dark, with a black canvas and white text. Below, the hosts the family has packages and previews for: Chrome, Edge, Brave, Firefox, Vivaldi, Opera GX, Equibop, Vencord, BetterDiscord, phone icons and a Garmin watch face candidate. The browser and Discord downloads still use the earlier colored palette." width="900">
 </picture>
 
 The swatches show five of the shared color values in `tokens-monochrome.json`, version 1.0.0. A working preview does not
