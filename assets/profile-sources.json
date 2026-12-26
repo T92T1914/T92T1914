@@ -24,16 +24,16 @@
     {
       "section": "Measured results",
       "repository": "ragged-pool",
-      "reviewed_head": "5dc129e50398b7edc47463542dc9d8689e17f225",
+      "reviewed_head": "13f34332e1c0ed099c9b84bdc4421d2676b38d84",
       "paths": [
         "README.md",
         "cuda/COMPLETE_CALL.md"
       ],
       "pins": [
         {
-          "url": "https://github.com/T92T1914/ragged-pool/blob/5dc129e50398b7edc47463542dc9d8689e17f225/cuda/COMPLETE_CALL.md",
+          "url": "https://github.com/T92T1914/ragged-pool/blob/13f34332e1c0ed099c9b84bdc4421d2676b38d84/cuda/COMPLETE_CALL.md",
           "kind": "blob",
-          "ref": "5dc129e50398b7edc47463542dc9d8689e17f225",
+          "ref": "13f34332e1c0ed099c9b84bdc4421d2676b38d84",
           "path": "cuda/COMPLETE_CALL.md"
         }
       ]
@@ -58,16 +58,16 @@
     {
       "section": "Measured results",
       "repository": "exact-blackjack-solver",
-      "reviewed_head": "095b6699129c0975c0c9ad347f7eb370c5989975",
+      "reviewed_head": "b429288b9327cbb6bd9d609d67b04a20b977c87a",
       "paths": [
         "README.md",
         "docs/rational-cross-check.md"
       ],
       "pins": [
         {
-          "url": "https://github.com/T92T1914/exact-blackjack-solver/blob/095b6699129c0975c0c9ad347f7eb370c5989975/docs/rational-cross-check.md",
+          "url": "https://github.com/T92T1914/exact-blackjack-solver/blob/b429288b9327cbb6bd9d609d67b04a20b977c87a/docs/rational-cross-check.md",
           "kind": "blob",
-          "ref": "095b6699129c0975c0c9ad347f7eb370c5989975",
+          "ref": "b429288b9327cbb6bd9d609d67b04a20b977c87a",
           "path": "docs/rational-cross-check.md"
         }
       ]
@@ -108,15 +108,15 @@
     {
       "section": "Measured results",
       "repository": "adaptive-timing-engine",
-      "reviewed_head": "ad4d2f2af5768da16af6f5ff1be971a6088fe36a",
+      "reviewed_head": "123537b5d2719ae1ac0cabbbf98215e19189538c",
       "paths": [
         "README.md"
       ],
       "pins": [
         {
-          "url": "https://github.com/T92T1914/adaptive-timing-engine/blob/ad4d2f2af5768da16af6f5ff1be971a6088fe36a/README.md",
+          "url": "https://github.com/T92T1914/adaptive-timing-engine/blob/123537b5d2719ae1ac0cabbbf98215e19189538c/README.md",
           "kind": "blob",
-          "ref": "ad4d2f2af5768da16af6f5ff1be971a6088fe36a",
+          "ref": "123537b5d2719ae1ac0cabbbf98215e19189538c",
           "path": "README.md"
         }
       ]
@@ -203,7 +203,7 @@
     {
       "section": "Ragged Pooling for PyTorch",
       "repository": "ragged-pool",
-      "reviewed_head": "5dc129e50398b7edc47463542dc9d8689e17f225",
+      "reviewed_head": "13f34332e1c0ed099c9b84bdc4421d2676b38d84",
       "paths": [
         "README.md",
         "cuda/COMPLETE_CALL.md",
@@ -224,9 +224,9 @@
       ],
       "pins": [
         {
-          "url": "https://github.com/T92T1914/ragged-pool/blob/5dc129e50398b7edc47463542dc9d8689e17f225/README.md",
+          "url": "https://github.com/T92T1914/ragged-pool/blob/13f34332e1c0ed099c9b84bdc4421d2676b38d84/README.md",
           "kind": "blob",
-          "ref": "5dc129e50398b7edc47463542dc9d8689e17f225",
+          "ref": "13f34332e1c0ed099c9b84bdc4421d2676b38d84",
           "path": "README.md"
         },
         {
@@ -248,15 +248,15 @@
           "path": "docs/releases/v0.2.0.md"
         },
         {
-          "url": "https://github.com/T92T1914/ragged-pool/blob/5dc129e50398b7edc47463542dc9d8689e17f225/cuda/COMPLETE_CALL.md",
+          "url": "https://github.com/T92T1914/ragged-pool/blob/13f34332e1c0ed099c9b84bdc4421d2676b38d84/cuda/COMPLETE_CALL.md",
           "kind": "blob",
-          "ref": "5dc129e50398b7edc47463542dc9d8689e17f225",
+          "ref": "13f34332e1c0ed099c9b84bdc4421d2676b38d84",
           "path": "cuda/COMPLETE_CALL.md"
         },
         {
-          "url": "https://github.com/T92T1914/ragged-pool/blob/5dc129e50398b7edc47463542dc9d8689e17f225/cuda/TRITON_KERNEL.md",
+          "url": "https://github.com/T92T1914/ragged-pool/blob/13f34332e1c0ed099c9b84bdc4421d2676b38d84/cuda/TRITON_KERNEL.md",
           "kind": "blob",
-          "ref": "5dc129e50398b7edc47463542dc9d8689e17f225",
+          "ref": "13f34332e1c0ed099c9b84bdc4421d2676b38d84",
           "path": "cuda/TRITON_KERNEL.md"
         },
         {
@@ -423,7 +423,7 @@
     {
       "section": "Exact Blackjack Solver",
       "repository": "exact-blackjack-solver",
-      "reviewed_head": "095b6699129c0975c0c9ad347f7eb370c5989975",
+      "reviewed_head": "b429288b9327cbb6bd9d609d67b04a20b977c87a",
       "paths": [
         "README.md",
         "docs/ace-terminal-reuse.md",
@@ -437,9 +437,9 @@
       ],
       "pins": [
         {
-          "url": "https://github.com/T92T1914/exact-blackjack-solver/blob/095b6699129c0975c0c9ad347f7eb370c5989975/README.md",
+          "url": "https://github.com/T92T1914/exact-blackjack-solver/blob/b429288b9327cbb6bd9d609d67b04a20b977c87a/README.md",
           "kind": "blob",
-          "ref": "095b6699129c0975c0c9ad347f7eb370c5989975",
+          "ref": "b429288b9327cbb6bd9d609d67b04a20b977c87a",
           "path": "README.md"
         },
         {
@@ -449,9 +449,9 @@
           "path": "docs/bounded-resplit-calculation.md"
         },
         {
-          "url": "https://github.com/T92T1914/exact-blackjack-solver/blob/095b6699129c0975c0c9ad347f7eb370c5989975/docs/compiled-core.md",
+          "url": "https://github.com/T92T1914/exact-blackjack-solver/blob/b429288b9327cbb6bd9d609d67b04a20b977c87a/docs/compiled-core.md",
           "kind": "blob",
-          "ref": "095b6699129c0975c0c9ad347f7eb370c5989975",
+          "ref": "b429288b9327cbb6bd9d609d67b04a20b977c87a",
           "path": "docs/compiled-core.md"
         },
         {
@@ -467,33 +467,33 @@
           "path": "docs/ace-terminal-reuse.md"
         },
         {
-          "url": "https://github.com/T92T1914/exact-blackjack-solver/blob/095b6699129c0975c0c9ad347f7eb370c5989975/docs/visual-example.md",
+          "url": "https://github.com/T92T1914/exact-blackjack-solver/blob/b429288b9327cbb6bd9d609d67b04a20b977c87a/docs/visual-example.md",
           "kind": "blob",
-          "ref": "095b6699129c0975c0c9ad347f7eb370c5989975",
+          "ref": "b429288b9327cbb6bd9d609d67b04a20b977c87a",
           "path": "docs/visual-example.md"
         },
         {
-          "url": "https://raw.githubusercontent.com/T92T1914/exact-blackjack-solver/095b6699129c0975c0c9ad347f7eb370c5989975/docs/blackjack-composition-obscur-wide.png",
+          "url": "https://raw.githubusercontent.com/T92T1914/exact-blackjack-solver/b429288b9327cbb6bd9d609d67b04a20b977c87a/docs/blackjack-composition-obscur-wide.png",
           "kind": "raw",
-          "ref": "095b6699129c0975c0c9ad347f7eb370c5989975",
+          "ref": "b429288b9327cbb6bd9d609d67b04a20b977c87a",
           "path": "docs/blackjack-composition-obscur-wide.png"
         },
         {
-          "url": "https://raw.githubusercontent.com/T92T1914/exact-blackjack-solver/095b6699129c0975c0c9ad347f7eb370c5989975/docs/blackjack-composition-clair-wide.png",
+          "url": "https://raw.githubusercontent.com/T92T1914/exact-blackjack-solver/b429288b9327cbb6bd9d609d67b04a20b977c87a/docs/blackjack-composition-clair-wide.png",
           "kind": "raw",
-          "ref": "095b6699129c0975c0c9ad347f7eb370c5989975",
+          "ref": "b429288b9327cbb6bd9d609d67b04a20b977c87a",
           "path": "docs/blackjack-composition-clair-wide.png"
         },
         {
-          "url": "https://raw.githubusercontent.com/T92T1914/exact-blackjack-solver/095b6699129c0975c0c9ad347f7eb370c5989975/docs/blackjack-composition-obscur.png",
+          "url": "https://raw.githubusercontent.com/T92T1914/exact-blackjack-solver/b429288b9327cbb6bd9d609d67b04a20b977c87a/docs/blackjack-composition-obscur.png",
           "kind": "raw",
-          "ref": "095b6699129c0975c0c9ad347f7eb370c5989975",
+          "ref": "b429288b9327cbb6bd9d609d67b04a20b977c87a",
           "path": "docs/blackjack-composition-obscur.png"
         },
         {
-          "url": "https://raw.githubusercontent.com/T92T1914/exact-blackjack-solver/095b6699129c0975c0c9ad347f7eb370c5989975/docs/blackjack-composition-clair.png",
+          "url": "https://raw.githubusercontent.com/T92T1914/exact-blackjack-solver/b429288b9327cbb6bd9d609d67b04a20b977c87a/docs/blackjack-composition-clair.png",
           "kind": "raw",
-          "ref": "095b6699129c0975c0c9ad347f7eb370c5989975",
+          "ref": "b429288b9327cbb6bd9d609d67b04a20b977c87a",
           "path": "docs/blackjack-composition-clair.png"
         }
       ]
@@ -501,16 +501,16 @@
     {
       "section": "Tornado Atlas",
       "repository": "tornado-atlas",
-      "reviewed_head": "ace00af04e5665f4f7dfac50a0abc785e04d93cf",
+      "reviewed_head": "365ddd252d0e62713ea2e88e3694c973d136d68c",
       "paths": [
         "README.md",
         "docs/el-reno-funnel-estimate.md"
       ],
       "pins": [
         {
-          "url": "https://github.com/T92T1914/tornado-atlas/blob/ace00af04e5665f4f7dfac50a0abc785e04d93cf/README.md",
+          "url": "https://github.com/T92T1914/tornado-atlas/blob/365ddd252d0e62713ea2e88e3694c973d136d68c/README.md",
           "kind": "blob",
-          "ref": "ace00af04e5665f4f7dfac50a0abc785e04d93cf",
+          "ref": "365ddd252d0e62713ea2e88e3694c973d136d68c",
           "path": "README.md"
         },
         {
@@ -680,7 +680,7 @@
     {
       "section": "Adaptive Timing Engine",
       "repository": "adaptive-timing-engine",
-      "reviewed_head": "ad4d2f2af5768da16af6f5ff1be971a6088fe36a",
+      "reviewed_head": "123537b5d2719ae1ac0cabbbf98215e19189538c",
       "paths": [
         "README.md",
         "docs/adaptive-timing-clair-wide.png",
@@ -695,9 +695,9 @@
       ],
       "pins": [
         {
-          "url": "https://github.com/T92T1914/adaptive-timing-engine/blob/ad4d2f2af5768da16af6f5ff1be971a6088fe36a/README.md",
+          "url": "https://github.com/T92T1914/adaptive-timing-engine/blob/123537b5d2719ae1ac0cabbbf98215e19189538c/README.md",
           "kind": "blob",
-          "ref": "ad4d2f2af5768da16af6f5ff1be971a6088fe36a",
+          "ref": "123537b5d2719ae1ac0cabbbf98215e19189538c",
           "path": "README.md"
         },
         {
@@ -861,7 +861,7 @@
     {
       "id": "ragged",
       "repository": "ragged-pool",
-      "reviewed_head": "5dc129e50398b7edc47463542dc9d8689e17f225",
+      "reviewed_head": "13f34332e1c0ed099c9b84bdc4421d2676b38d84",
       "paths": [
         "README.md",
         "docs/contract.md"
@@ -879,7 +879,7 @@
     {
       "id": "solver",
       "repository": "exact-blackjack-solver",
-      "reviewed_head": "095b6699129c0975c0c9ad347f7eb370c5989975",
+      "reviewed_head": "b429288b9327cbb6bd9d609d67b04a20b977c87a",
       "paths": [
         "docs/visual-example.md",
         "docs/visual-example-data.json"
@@ -888,7 +888,7 @@
     {
       "id": "atlas",
       "repository": "tornado-atlas",
-      "reviewed_head": "38b46aa2c44c236f1fa9757273c5f621b7d74648",
+      "reviewed_head": "365ddd252d0e62713ea2e88e3694c973d136d68c",
       "paths": [
         "README.md",
         "docs/event-replay-packages.md",
