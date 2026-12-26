@@ -396,7 +396,7 @@
         "docs/acceptance.md",
         "tokens-monochrome.json"
       ],
-      "subtitle": "Two black and white appearances for applications, phone icons and a watch face.",
+      "subtitle": "Two appearances built around black and white, for applications, phone icons and a watch face.",
       "footer": "Browser and Discord downloads still use the earlier colored palette.",
       "essential_text": "Clair is a white background with black lettering and Obscur reverses it, with neutral gray for secondary text. Packages and previews cover Chrome, Edge, Brave, Firefox, Vivaldi, Opera GX, Equibop, Vencord and BetterDiscord, with phone icons and a Garmin watch face candidate. The browser and Discord downloads still use the earlier colored palette. All downloads are previews.",
       "page": "https://t92t1914.github.io/clair-obscur-themes/",
@@ -404,7 +404,7 @@
       "renderer": "project-specific",
       "figure_class": "conceptual mechanism",
       "data": {
-        "source": "tokens-monochrome.json version 1.0.0 and the README of clair-obscur-themes at 07216e6, application table and opening paragraph.",
+        "source": "tokens-monochrome.json version 1.0.0 and the README of clair-obscur-themes at 07216e6, application table, opening paragraph and How it is built.",
         "rows": [
           [
             "Background",

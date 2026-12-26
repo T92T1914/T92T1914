@@ -399,7 +399,7 @@
           "docs/acceptance.md",
           "tokens-monochrome.json"
         ],
-        "subtitle": "Two black and white appearances for applications, phone icons and a watch face.",
+        "subtitle": "Two appearances built around black and white, for applications, phone icons and a watch face.",
         "footer": "Browser and Discord downloads still use the earlier colored palette.",
         "essential_text": "Clair is a white background with black lettering and Obscur reverses it, with neutral gray for secondary text. Packages and previews cover Chrome, Edge, Brave, Firefox, Vivaldi, Opera GX, Equibop, Vencord and BetterDiscord, with phone icons and a Garmin watch face candidate. The browser and Discord downloads still use the earlier colored palette. All downloads are previews.",
         "page": "https://t92t1914.github.io/clair-obscur-themes/",
@@ -407,7 +407,7 @@
         "renderer": "project-specific",
         "figure_class": "conceptual mechanism",
         "data": {
-          "source": "tokens-monochrome.json version 1.0.0 and the README of clair-obscur-themes at 07216e6, application table and opening paragraph.",
+          "source": "tokens-monochrome.json version 1.0.0 and the README of clair-obscur-themes at 07216e6, application table, opening paragraph and How it is built.",
           "rows": [
             [
               "Background",
@@ -2536,7 +2536,7 @@
     "themes": {
       "wide": {
         "width": 1800,
-        "height": 1763,
+        "height": 1829,
         "composition": "Clair and Obscur palettes and the platforms they ship to",
         "labels": [
           {
@@ -2550,13 +2550,13 @@
             ]
           },
           {
-            "text": "Two black and white appearances for applications, phone icons and a watch face.",
+            "text": "Two appearances built around black and white, for applications, phone icons and a\nwatch face.",
             "size": 42,
             "bounds": [
               60.0,
               149.93925781250005,
-              1692.71875,
-              216.00312499999995
+              1710.6875,
+              282.0669921875001
             ]
           },
           {
@@ -2564,9 +2564,9 @@
             "size": 56,
             "bounds": [
               90.0,
-              301.00312499999995,
+              367.0669921875001,
               217.0,
-              389.0882812499999
+              455.15214843750005
             ]
           },
           {
@@ -2574,9 +2574,9 @@
             "size": 42,
             "bounds": [
               350.0,
-              316.00312499999995,
+              382.0669921875001,
               435.0,
-              382.06699218749986
+              448.130859375
             ]
           },
           {
@@ -2584,9 +2584,9 @@
             "size": 42,
             "bounds": [
               220.0,
-              418.00312499999995,
+              484.0669921875001,
               465.140625,
-              484.0669921875
+              550.1308593750001
             ]
           },
           {
@@ -2594,9 +2594,9 @@
             "size": 42,
             "bounds": [
               490.0,
-              418.00312499999995,
+              484.0669921875001,
               604.796875,
-              484.0669921875
+              550.1308593750001
             ]
           },
           {
@@ -2604,9 +2604,9 @@
             "size": 42,
             "bounds": [
               220.0,
-              543.003125,
+              609.0669921875001,
               403.578125,
-              609.0669921875
+              675.1308593750001
             ]
           },
           {
@@ -2614,9 +2614,9 @@
             "size": 42,
             "bounds": [
               490.0,
-              543.003125,
+              609.0669921875001,
               679.0,
-              609.0669921875
+              675.1308593750001
             ]
           },
           {
@@ -2624,9 +2624,9 @@
             "size": 42,
             "bounds": [
               220.0,
-              668.003125,
+              734.0669921875001,
               440.65625,
-              734.0669921875
+              800.1308593750001
             ]
           },
           {
@@ -2634,9 +2634,9 @@
             "size": 42,
             "bounds": [
               490.0,
-              668.003125,
+              734.0669921875001,
               679.0,
-              734.0669921875
+              800.1308593750001
             ]
           },
           {
@@ -2644,9 +2644,9 @@
             "size": 42,
             "bounds": [
               220.0,
-              793.003125,
+              859.0669921875001,
               332.625,
-              859.0669921875
+              925.1308593750001
             ]
           },
           {
@@ -2654,9 +2654,9 @@
             "size": 42,
             "bounds": [
               490.0,
-              793.003125,
+              859.0669921875001,
               646.0,
-              859.0669921875
+              925.1308593750001
             ]
           },
           {
@@ -2664,9 +2664,9 @@
             "size": 42,
             "bounds": [
               220.0,
-              918.003125,
+              984.0669921875001,
               366.078125,
-              984.0669921875
+              1050.130859375
             ]
           },
           {
@@ -2674,9 +2674,9 @@
             "size": 42,
             "bounds": [
               490.0,
-              918.003125,
+              984.0669921875001,
               673.0,
-              984.0669921875
+              1050.130859375
             ]
           },
           {
@@ -2684,9 +2684,9 @@
             "size": 56,
             "bounds": [
               960.0,
-              301.00312499999995,
+              367.0669921875001,
               1160.0,
-              389.0882812499999
+              455.15214843750005
             ]
           },
           {
@@ -2694,9 +2694,9 @@
             "size": 42,
             "bounds": [
               1250.0,
-              316.00312499999995,
+              382.0669921875001,
               1339.65625,
-              382.06699218749986
+              448.130859375
             ]
           },
           {
@@ -2704,9 +2704,9 @@
             "size": 42,
             "bounds": [
               1090.0,
-              418.00312499999995,
+              484.0669921875001,
               1335.140625,
-              484.0669921875
+              550.1308593750001
             ]
           },
           {
@@ -2714,9 +2714,9 @@
             "size": 42,
             "bounds": [
               1360.0,
-              418.00312499999995,
+              484.0669921875001,
               1549.0,
-              484.0669921875
+              550.1308593750001
             ]
           },
           {
@@ -2724,9 +2724,9 @@
             "size": 42,
             "bounds": [
               1090.0,
-              543.003125,
+              609.0669921875001,
               1273.578125,
-              609.0669921875
+              675.1308593750001
             ]
           },
           {
@@ -2734,9 +2734,9 @@
             "size": 42,
             "bounds": [
               1360.0,
-              543.003125,
+              609.0669921875001,
               1474.796875,
-              609.0669921875
+              675.1308593750001
             ]
           },
           {
@@ -2744,9 +2744,9 @@
             "size": 42,
             "bounds": [
               1090.0,
-              668.003125,
+              734.0669921875001,
               1310.65625,
-              734.0669921875
+              800.1308593750001
             ]
           },
           {
@@ -2754,9 +2754,9 @@
             "size": 42,
             "bounds": [
               1360.0,
-              668.003125,
+              734.0669921875001,
               1531.0,
-              734.0669921875
+              800.1308593750001
             ]
           },
           {
@@ -2764,9 +2764,9 @@
             "size": 42,
             "bounds": [
               1090.0,
-              793.003125,
+              859.0669921875001,
               1202.625,
-              859.0669921875
+              925.1308593750001
             ]
           },
           {
@@ -2774,9 +2774,9 @@
             "size": 42,
             "bounds": [
               1360.0,
-              793.003125,
+              859.0669921875001,
               1513.0,
-              859.0669921875
+              925.1308593750001
             ]
           },
           {
@@ -2784,9 +2784,9 @@
             "size": 42,
             "bounds": [
               1090.0,
-              918.003125,
+              984.0669921875001,
               1236.078125,
-              984.0669921875
+              1050.130859375
             ]
           },
           {
@@ -2794,9 +2794,9 @@
             "size": 42,
             "bounds": [
               1360.0,
-              918.003125,
+              984.0669921875001,
               1543.0,
-              984.0669921875
+              1050.130859375
             ]
           },
           {
@@ -2804,9 +2804,9 @@
             "size": 46,
             "bounds": [
               60.0,
-              1091.003125,
+              1157.0669921875,
               268.28125,
-              1163.3587890625
+              1229.42265625
             ]
           },
           {
@@ -2814,9 +2814,9 @@
             "size": 42,
             "bounds": [
               60.0,
-              1173.3587890625,
+              1239.42265625,
               1101.578125,
-              1239.4226562499998
+              1305.4865234375002
             ]
           },
           {
@@ -2824,9 +2824,9 @@
             "size": 46,
             "bounds": [
               60.0,
-              1274.4226562499998,
+              1340.4865234375002,
               230.984375,
-              1346.7783203124998
+              1412.8421875000001
             ]
           },
           {
@@ -2834,9 +2834,9 @@
             "size": 42,
             "bounds": [
               60.0,
-              1356.7783203124998,
+              1422.8421875000001,
               795.71875,
-              1422.8421874999997
+              1488.9060546875
             ]
           },
           {
@@ -2844,9 +2844,9 @@
             "size": 46,
             "bounds": [
               60.0,
-              1457.8421874999997,
+              1523.9060546875,
               158.0,
-              1530.1978515624996
+              1596.26171875
             ]
           },
           {
@@ -2854,9 +2854,9 @@
             "size": 42,
             "bounds": [
               60.0,
-              1540.1978515624996,
+              1606.26171875,
               1035.59375,
-              1606.2617187499995
+              1672.3255859375
             ]
           },
           {
@@ -2864,84 +2864,84 @@
             "size": 42,
             "bounds": [
               60.0,
-              1656.2617187499995,
+              1722.3255859375,
               1396.828125,
-              1722.3255859374995
+              1788.3894531249998
             ]
           }
         ],
         "shapes": [
           [
             60,
-            276.00312499999995,
+            342.0669921875001,
             870,
-            1031.003125
+            1097.0669921875
           ],
           [
             90,
-            406.00312499999995,
+            472.0669921875001,
             190,
-            496.00312499999995
+            562.0669921875001
           ],
           [
             90,
-            531.003125,
+            597.0669921875001,
             190,
-            621.003125
+            687.0669921875001
           ],
           [
             90,
-            656.003125,
+            722.0669921875001,
             190,
-            746.003125
+            812.0669921875001
           ],
           [
             90,
-            781.003125,
+            847.0669921875001,
             190,
-            871.003125
+            937.0669921875001
           ],
           [
             90,
-            906.003125,
+            972.0669921875001,
             190,
-            996.003125
+            1062.0669921875
           ],
           [
             930,
-            276.00312499999995,
+            342.0669921875001,
             1740,
-            1031.003125
+            1097.0669921875
           ],
           [
             960,
-            406.00312499999995,
+            472.0669921875001,
             1060,
-            496.00312499999995
+            562.0669921875001
           ],
           [
             960,
-            531.003125,
+            597.0669921875001,
             1060,
-            621.003125
+            687.0669921875001
           ],
           [
             960,
-            656.003125,
+            722.0669921875001,
             1060,
-            746.003125
+            812.0669921875001
           ],
           [
             960,
-            781.003125,
+            847.0669921875001,
             1060,
-            871.003125
+            937.0669921875001
           ],
           [
             960,
-            906.003125,
+            972.0669921875001,
             1060,
-            996.003125
+            1062.0669921875
           ]
         ],
         "main_label_pixels": 40,
@@ -2964,12 +2964,12 @@
             ]
           },
           {
-            "text": "Two black and white appearances for\napplications, phone icons and a watch\nface.",
+            "text": "Two appearances built around black and\nwhite, for applications, phone icons and a\nwatch face.",
             "size": 42,
             "bounds": [
               60.0,
               153.08515625000018,
-              823.0,
+              888.765625,
               351.27675781250014
             ]
           },
@@ -3762,7 +3762,7 @@
     "fonttools": "4.63.0"
   },
   "inputs_sha256_lf": {
-    "assets/profile-explainers-input.json": "310948c9fd23ecf2e5a76194ab7e0c403f4764861f2e8a680c317536fcf11fb6",
+    "assets/profile-explainers-input.json": "3793b262f43f65d30581d3e4182dc661008f0933e11da0717ea9e782b815368c",
     "assets/profile-figure-tokens.json": "771f4e631191c42775c6a458a56f996ac0a947b70feb523e1f7a0a62076fc047",
     "scripts/render_project_explainers.py": "fc251bb957f83a0a4ad778375734b824d28720b1569a7450c56dd6326e108b10",
     "scripts/profile_mechanisms.py": "9f77009ac5f8477da145676bd9e64ef35c599a256f62258ad5a8da374e0840f0",
@@ -3801,10 +3801,10 @@
     "assets/explainers/adaptive-obscur-wide.svg": "4c79e9d825f85d0239e9441c82c2856ad3d560f175aa11a9a2c226e760ddee28",
     "assets/explainers/adaptive-obscur-narrow.png": "2bd20f5822b7d2aa4c62abe8324f2472db257d878b0d36e929a04ae3bcd07d36",
     "assets/explainers/adaptive-obscur-narrow.svg": "248b0b093ad538fee40174515184bf4c30a78e28ccb225cfda9a71303e29b999",
-    "assets/explainers/themes-obscur-wide.png": "1a25e0bc7b70380aaa653427241ceed45e686408c969f0d18ae07306136e3ce9",
-    "assets/explainers/themes-obscur-wide.svg": "c25b463359c6ecad3684de1dc7707c751a07460f2e54d2076b2dd56327dc443d",
-    "assets/explainers/themes-obscur-narrow.png": "b35dcb8a470dd1289639ee781c3f9e7d73ef5c88a4cc03212eabd257ddf468fc",
-    "assets/explainers/themes-obscur-narrow.svg": "76a035c5e28c85c952c38c1489dd5110d24310893cbcd9e6a83a7968a15c3a23",
+    "assets/explainers/themes-obscur-wide.png": "b56e0386bcb20ad28ac708810b6f89bd41c876efdaeda606ca6692683b841dce",
+    "assets/explainers/themes-obscur-wide.svg": "74455b5a72ca58dce378cd06db63395b1356f75d204b8b573c6e5bff190fec0d",
+    "assets/explainers/themes-obscur-narrow.png": "ac426888e58a2c0d0a952141a933f25be012e89080b55e8a84d13c7f8b1017eb",
+    "assets/explainers/themes-obscur-narrow.svg": "7795f162ac586ca2627a5c2a17329be7e32ea149a9abf29dfd16098bda319daa",
     "assets/explainers/calendar-obscur-wide.png": "49f0c1851ad77b84c4ebe1589691191769f075186d79745bb9705d2009e0cca2",
     "assets/explainers/calendar-obscur-wide.svg": "8bb7d9ac985417c09cb188449deef73e17122965530231ca91c9e1522e29859a",
     "assets/explainers/calendar-obscur-narrow.png": "619b22830b1ce63493f33f89c39a1af48a5f85d764e4c7c410ba78f2b1c3553c",
