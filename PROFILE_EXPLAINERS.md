@@ -33,7 +33,7 @@ white lettering and gray for secondary marks. The values come from
 `tokens-monochrome.json` version 1.0.0 in `clair-obscur-themes` at revision
 `4693831`. No label is smaller than 42 px, which is about 30 pt at 100 dpi. The four reused families keep
 the palette and type they were made with. Ragged's copy at `aef163e` of `ragged-pool` and the Solver copy at `b429288` of `exact-blackjack-solver` draw only the same black, gray and white values, and so does the Freight copy at
-`3c91521` of `freight-forecast`. The MCTS copy is not on this palette yet.
+`78ae26d` of `freight-forecast`. The MCTS copy is not on this palette yet.
 
 ## Maintain the figures
 

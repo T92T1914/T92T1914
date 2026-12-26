@@ -331,7 +331,7 @@
         "id": "freight",
         "title": "Freight Forecast",
         "repository": "freight-forecast",
-        "source_revision": "3c91521a3a4586b8a7e735052843e0ad1b484ed7",
+        "source_revision": "78ae26deddedf7babf9734f5178598e327b2c053",
         "source_paths": [
           "README.md",
           "docs/visual-example.md"
@@ -345,25 +345,25 @@
         "reused_artifacts": {
           "wide.png": {
             "repository": "freight-forecast",
-            "revision": "3c91521a3a4586b8a7e735052843e0ad1b484ed7",
+            "revision": "78ae26deddedf7babf9734f5178598e327b2c053",
             "path": "docs/freight-forecast-obscur-wide.png",
             "sha256": "15111db8141d50c98ec692d89953ad0e31fb97ab7115319d95ded84328f43f80"
           },
           "wide.svg": {
             "repository": "freight-forecast",
-            "revision": "3c91521a3a4586b8a7e735052843e0ad1b484ed7",
+            "revision": "78ae26deddedf7babf9734f5178598e327b2c053",
             "path": "docs/freight-forecast-obscur-wide.svg",
             "sha256": "adf8b397525f19695388c6e633b5abe1d320cbc4fb8f3bbb5a7ee1fe282a20d2"
           },
           "narrow.png": {
             "repository": "freight-forecast",
-            "revision": "3c91521a3a4586b8a7e735052843e0ad1b484ed7",
+            "revision": "78ae26deddedf7babf9734f5178598e327b2c053",
             "path": "docs/freight-forecast-obscur.png",
             "sha256": "de584c63fc1c0f6b75a8b7d71b8d11680d3432c02b9f151c47960bebde2f3080"
           },
           "narrow.svg": {
             "repository": "freight-forecast",
-            "revision": "3c91521a3a4586b8a7e735052843e0ad1b484ed7",
+            "revision": "78ae26deddedf7babf9734f5178598e327b2c053",
             "path": "docs/freight-forecast-obscur.svg",
             "sha256": "94144e0f81ffa47fe46f1a3312f4f7e189296cdfc7d4361007295d03b23b8a8e"
           }
@@ -2103,13 +2103,13 @@
         "provenance": {
           "wide.png": {
             "repository": "freight-forecast",
-            "revision": "3c91521a3a4586b8a7e735052843e0ad1b484ed7",
+            "revision": "78ae26deddedf7babf9734f5178598e327b2c053",
             "path": "docs/freight-forecast-obscur-wide.png",
             "sha256": "15111db8141d50c98ec692d89953ad0e31fb97ab7115319d95ded84328f43f80"
           },
           "wide.svg": {
             "repository": "freight-forecast",
-            "revision": "3c91521a3a4586b8a7e735052843e0ad1b484ed7",
+            "revision": "78ae26deddedf7babf9734f5178598e327b2c053",
             "path": "docs/freight-forecast-obscur-wide.svg",
             "sha256": "adf8b397525f19695388c6e633b5abe1d320cbc4fb8f3bbb5a7ee1fe282a20d2"
           }
@@ -2124,13 +2124,13 @@
         "provenance": {
           "narrow.png": {
             "repository": "freight-forecast",
-            "revision": "3c91521a3a4586b8a7e735052843e0ad1b484ed7",
+            "revision": "78ae26deddedf7babf9734f5178598e327b2c053",
             "path": "docs/freight-forecast-obscur.png",
             "sha256": "de584c63fc1c0f6b75a8b7d71b8d11680d3432c02b9f151c47960bebde2f3080"
           },
           "narrow.svg": {
             "repository": "freight-forecast",
-            "revision": "3c91521a3a4586b8a7e735052843e0ad1b484ed7",
+            "revision": "78ae26deddedf7babf9734f5178598e327b2c053",
             "path": "docs/freight-forecast-obscur.svg",
             "sha256": "94144e0f81ffa47fe46f1a3312f4f7e189296cdfc7d4361007295d03b23b8a8e"
           }
@@ -3762,7 +3762,7 @@
     "fonttools": "4.63.0"
   },
   "inputs_sha256_lf": {
-    "assets/profile-explainers-input.json": "559eb11f1c8916cee790e790dd14120463b312932ee0d290433a43606fa961c5",
+    "assets/profile-explainers-input.json": "7acd0ce64dd71667d769842a14f0981fac148cfc0019903b7d70f5827ceaba9b",
     "assets/profile-figure-tokens.json": "771f4e631191c42775c6a458a56f996ac0a947b70feb523e1f7a0a62076fc047",
     "scripts/render_project_explainers.py": "fc251bb957f83a0a4ad778375734b824d28720b1569a7450c56dd6326e108b10",
     "scripts/profile_mechanisms.py": "9f77009ac5f8477da145676bd9e64ef35c599a256f62258ad5a8da374e0840f0",
