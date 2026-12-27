@@ -29,7 +29,7 @@ differ. Each project section says more about its result.
 | MCTS Combat Engine | Mean first action reference loss with optional sequential halving, 32 simulations, sixteen modeled states | down 53.2184 percent | Not a timing | Standard UCT, which stays the default | [file](https://github.com/T92T1914/mcts-combat-engine/blob/04f6f43fbeb98593c3cff5b0a88c9885a962594d/docs/root-allocation.md) |
 | Exact Blackjack Solver | Largest floating point error over 16,734 values on five small shoes | 4.74e-16 wager units | Not a timing | Exact fractions | [file](https://github.com/T92T1914/exact-blackjack-solver/blob/b429288b9327cbb6bd9d609d67b04a20b977c87a/docs/rational-cross-check.md) |
 | Shipment Exception Workspace | Requests completed correctly across 24 replicates of a small local synthetic load | 5,400 of 5,400 | Ryzen 7 7800X3D, logical CPUs 0 and 1 | Larger fixture at 4 requests a second: 99% completion and p95 under a second | [file](https://github.com/T92T1914/shipment-exception-workspace/blob/4926dbc01d19ac2c1144c102bca3d5884b964e4e/docs/capacity-study.md) |
-| Freight Forecast | Mean absolute error on 24 held out synthetic months | 226 moves a month | Not a timing | 327, the same month last year | [file](https://github.com/T92T1914/freight-forecast/blob/78ae26deddedf7babf9734f5178598e327b2c053/README.md) |
+| Freight Forecast | Mean absolute error on 24 held out synthetic months | 226 moves a month | Not a timing | 327, the same month last year | [file](https://github.com/T92T1914/freight-forecast/blob/713743b5bd8d062cbafeee3a2b25b097aaa4f7c3/README.md) |
 | Adaptive Timing Engine | Calculations run for 101 requests in a gated worker experiment | 2, with one result rejected as obsolete | Not a timing | None stated | [file](https://github.com/T92T1914/adaptive-timing-engine/blob/5c56c000ced1c85503daa8f60db38cee0b483860/README.md) |
 
 ## Start with the work
@@ -110,7 +110,7 @@ It was made from that page's tables of medians and adds no new timing.
 
 This small PyTorch component combines each group of items, whatever its length, into one vector using softmax weights.
 Ordinary PyTorch composition already expresses the operation, and the project claims no new algorithm and no general performance advantage.
-[Project README](https://github.com/T92T1914/ragged-pool/blob/95dbbc68126f5f8c94c68aaf74b3d59109dede26/README.md)
+[Project README](https://github.com/T92T1914/ragged-pool/blob/4325e7a3c262f375d2c6c25392ab63a414119525/README.md)
 
 C++ handles the CPU
 forward and backward operations, and Python connects them to training. The package
@@ -138,7 +138,7 @@ new sanitizer result.
 
 The companion's forward kernel, admission check and backward kernel now run in
 parallel by default, in place of the earlier versions, which stay
-selectable. The [complete call note](https://github.com/T92T1914/ragged-pool/blob/95dbbc68126f5f8c94c68aaf74b3d59109dede26/cuda/COMPLETE_CALL.md)
+selectable. The [complete call note](https://github.com/T92T1914/ragged-pool/blob/4325e7a3c262f375d2c6c25392ab63a414119525/cuda/COMPLETE_CALL.md)
 records its predictions, committed before any timing run of that work. The study held 66
 of its 73 predictions, and in its forward plus backward step the eager PyTorch
 composition still finished first on one of the fourteen shapes, Skewed full
@@ -151,9 +151,9 @@ passed the other 504. The counts cover the launches those tests make on one card
 The loop in which both parallel kernels add the weighted rows was rewritten after
 both runs, and no run covers the new one. The complete call has not been timed
 with the new loop.
-[Sanitizer runs and their limits](https://github.com/T92T1914/ragged-pool/blob/95dbbc68126f5f8c94c68aaf74b3d59109dede26/cuda/COMPLETE_CALL.md#compute-sanitizer)
+[Sanitizer runs and their limits](https://github.com/T92T1914/ragged-pool/blob/4325e7a3c262f375d2c6c25392ab63a414119525/cuda/COMPLETE_CALL.md#compute-sanitizer)
 A third forward kernel, written in Triton, is an option and not the default. In
-its [study](https://github.com/T92T1914/ragged-pool/blob/95dbbc68126f5f8c94c68aaf74b3d59109dede26/cuda/TRITON_KERNEL.md#results)
+its [study](https://github.com/T92T1914/ragged-pool/blob/4325e7a3c262f375d2c6c25392ab63a414119525/cuda/TRITON_KERNEL.md#results)
 19 of 29 predictions held, it took less kernel time than the default on two of
 the fourteen shapes, and no Compute Sanitizer run covers it. That study used the
 default kernel from before the rewrite. In a later separate timing the rewritten
@@ -165,7 +165,7 @@ Separate bounded CUDA routes now cover padded inputs, dynamic training, trusted
 inference export and selected second derivatives. Later native derivative
 binaries have no new sanitizer qualification. A separate opt in forward route
 can be captured in a CUDA graph. In its
-[study](https://github.com/T92T1914/ragged-pool/blob/95dbbc68126f5f8c94c68aaf74b3d59109dede26/cuda/CUDA_GRAPH.md#results)
+[study](https://github.com/T92T1914/ragged-pool/blob/4325e7a3c262f375d2c6c25392ab63a414119525/cuda/CUDA_GRAPH.md#results)
 22 of 48 predictions held, and the captured call with its copies and its status
 read took longer than the default call on twelve of the fourteen shapes. The
 loop of its kernel that adds the weighted rows has since been rewritten, the
@@ -386,7 +386,7 @@ are separate from the original approximate split route.
 
 Tornado Atlas is an interactive museum of historical tornadoes built around source records, documented paths, footage and the questions those records leave open.
 It holds 80,318 NOAA source records for US years 1950 through 2025 with a first detailed exhibit on El Reno, while historically registered 3D storm reconstructions are still ahead.
-[Project README](https://github.com/T92T1914/tornado-atlas/blob/b288f4be30e28eeceba56763864d50136ecffce7/README.md)
+[Project README](https://github.com/T92T1914/tornado-atlas/blob/1a8f551a8c18f8261859141685a7c66127166374/README.md)
 
 I have always been interested in tornadoes. I wanted a place where I could look
 up a storm, follow where it went, see the evidence behind its history, and
@@ -528,7 +528,7 @@ version 4. This conceptual explanation follows the installed walkthrough.
 
 My logistics background is the starting point for [Freight Forecast](https://github.com/T92T1914/freight-forecast), which forecasts monthly shipment volume on seeded synthetic data and serves the forecasts as a containerized API.
 On 24 held out synthetic months the model's mean absolute error is 226 moves per month against 327 for the same month last year, while a separate study on real index data favors the last observation over the fitted model.
-[Project README](https://github.com/T92T1914/freight-forecast/blob/78ae26deddedf7babf9734f5178598e327b2c053/README.md)
+[Project README](https://github.com/T92T1914/freight-forecast/blob/713743b5bd8d062cbafeee3a2b25b097aaa4f7c3/README.md)
 
 The project connects
 chronological evaluation to a FastAPI service, containers and monitoring.
@@ -543,7 +543,7 @@ slightly kinder to the model than real time would be. All 72 starting versions a
 month being forecast had ended, so this is not a month of notice. In 8 of them
 the target month was already there, and the replay dropped it before
 forecasting. A later
-[comparison](https://github.com/T92T1914/freight-forecast/blob/78ae26deddedf7babf9734f5178598e327b2c053/docs/forecast-comparison.md),
+[comparison](https://github.com/T92T1914/freight-forecast/blob/713743b5bd8d062cbafeee3a2b25b097aaa4f7c3/docs/forecast-comparison.md),
 planned after I knew the average errors, could not clearly tell that first
 release gap apart from noise. Only one of its two paired tests flagged it on
 absolute error and neither did on squared error, although a second method in the
@@ -556,7 +556,7 @@ record on November 16, 2026, for December 2026, and a second, targeting January
 2027, on December 16. Neither has an outcome yet. The December record can first
 be scored with the BTS release scheduled for February 10, 2027, and the January
 record with the one scheduled for March 10.
-A [three step report](https://github.com/T92T1914/freight-forecast/blob/78ae26deddedf7babf9734f5178598e327b2c053/docs/horizon-evaluation.md)
+A [three step report](https://github.com/T92T1914/freight-forecast/blob/713743b5bd8d062cbafeee3a2b25b097aaa4f7c3/docs/horizon-evaluation.md)
 tests the outlook at the horizon the ledger publishes. Over 72 months from 2020
 through 2025, scored on first releases, the last observation's mean absolute
 error is 2.282 index points at three steps against 1.551 at one. Neither the
@@ -571,20 +571,20 @@ Earlier observations supply the features and later months test the predictions.
 This conceptual route keeps the synthetic series separate from the BTS index,
 where the simpler last observation baseline won.
 [Explore the project](https://t92t1914.github.io/freight-forecast/) ·
-[Read the real time replay](https://github.com/T92T1914/freight-forecast/blob/78ae26deddedf7babf9734f5178598e327b2c053/docs/real-time-evaluation.md) ·
+[Read the real time replay](https://github.com/T92T1914/freight-forecast/blob/713743b5bd8d062cbafeee3a2b25b097aaa4f7c3/docs/real-time-evaluation.md) ·
 [Source and limits](PROFILE_EXPLAINERS.md) ·
 [Full size infographic](assets/explainers/freight-obscur-wide.png)
 
 <details>
 <summary>Open the retained synthetic forecast figure and appearance alternatives</summary>
 
-<a href="https://github.com/T92T1914/freight-forecast/blob/78ae26deddedf7babf9734f5178598e327b2c053/docs/visual-example.md">
+<a href="https://github.com/T92T1914/freight-forecast/blob/713743b5bd8d062cbafeee3a2b25b097aaa4f7c3/docs/visual-example.md">
   <picture>
-    <source media="(min-width: 1024px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/T92T1914/freight-forecast/78ae26deddedf7babf9734f5178598e327b2c053/docs/freight-forecast-obscur-wide.png">
-    <source media="(min-width: 1024px) and (prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/T92T1914/freight-forecast/78ae26deddedf7babf9734f5178598e327b2c053/docs/freight-forecast-clair-wide.png">
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/T92T1914/freight-forecast/78ae26deddedf7babf9734f5178598e327b2c053/docs/freight-forecast-obscur.png">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/T92T1914/freight-forecast/78ae26deddedf7babf9734f5178598e327b2c053/docs/freight-forecast-clair.png">
-    <img src="https://raw.githubusercontent.com/T92T1914/freight-forecast/78ae26deddedf7babf9734f5178598e327b2c053/docs/freight-forecast-clair.png" alt="Recorded synthetic shipments over 24 test months. Model mean absolute error is 226 moves per month versus 327 for the same month last year. Each prediction uses prior observations." width="900">
+    <source media="(min-width: 1024px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/T92T1914/freight-forecast/713743b5bd8d062cbafeee3a2b25b097aaa4f7c3/docs/freight-forecast-obscur-wide.png">
+    <source media="(min-width: 1024px) and (prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/T92T1914/freight-forecast/713743b5bd8d062cbafeee3a2b25b097aaa4f7c3/docs/freight-forecast-clair-wide.png">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/T92T1914/freight-forecast/713743b5bd8d062cbafeee3a2b25b097aaa4f7c3/docs/freight-forecast-obscur.png">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/T92T1914/freight-forecast/713743b5bd8d062cbafeee3a2b25b097aaa4f7c3/docs/freight-forecast-clair.png">
+    <img src="https://raw.githubusercontent.com/T92T1914/freight-forecast/713743b5bd8d062cbafeee3a2b25b097aaa4f7c3/docs/freight-forecast-clair.png" alt="Recorded synthetic shipments over 24 test months. Model mean absolute error is 226 moves per month versus 327 for the same month last year. Each prediction uses prior observations." width="900">
   </picture>
 </a>
 
