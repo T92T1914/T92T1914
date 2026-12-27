@@ -144,7 +144,7 @@
         "id": "ragged",
         "title": "Ragged Pooling for PyTorch",
         "repository": "ragged-pool",
-        "source_revision": "13f34332e1c0ed099c9b84bdc4421d2676b38d84",
+        "source_revision": "95dbbc68126f5f8c94c68aaf74b3d59109dede26",
         "source_paths": [
           "README.md",
           "docs/contract.md"
@@ -3762,7 +3762,7 @@
     "fonttools": "4.63.0"
   },
   "inputs_sha256_lf": {
-    "assets/profile-explainers-input.json": "99e4ab63b7fb8a768b2bb500eba4e7adac2a637cfb444b84d7af4219251b38b1",
+    "assets/profile-explainers-input.json": "bc646b428b5bd28a05d4267aa00b79b6122844c16a4ac2139431eeb2c686cb77",
     "assets/profile-figure-tokens.json": "771f4e631191c42775c6a458a56f996ac0a947b70feb523e1f7a0a62076fc047",
     "scripts/render_project_explainers.py": "fc251bb957f83a0a4ad778375734b824d28720b1569a7450c56dd6326e108b10",
     "scripts/profile_mechanisms.py": "9f77009ac5f8477da145676bd9e64ef35c599a256f62258ad5a8da374e0840f0",

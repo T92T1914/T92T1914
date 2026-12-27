@@ -25,7 +25,7 @@ differ. Each project section says more about its result.
 | Project | Metric | Value | Hardware | Baseline | Results |
 | --- | --- | --- | --- | --- | --- |
 | Heterogeneous Batch Runtime | Median complete call, SYCL against CUDA, in nine conditions of two runs | median 0.7 to 11.3 percent lower, yet slower in 34 to 60 of 120 pairs | RTX 4090 under WSL, working desktop | The CUDA complete call | [file](https://github.com/T92T1914/heterogeneous-batch-runtime/blob/44ffac5bbc03b4550b65a7f38f80d1b12a273bb3/docs/sycl-cuda-results.md) |
-| Ragged Pooling for PyTorch | Predictions on timing, admission share and output numbers that held, committed before the run | 66 of 73 | RTX 4090 | None, a count of predictions | [file](https://github.com/T92T1914/ragged-pool/blob/13f34332e1c0ed099c9b84bdc4421d2676b38d84/cuda/COMPLETE_CALL.md) |
+| Ragged Pooling for PyTorch | Predictions on timing, admission share and output numbers that held, committed before the run | 66 of 73 | RTX 4090 | None, a count of predictions | [file](https://github.com/T92T1914/ragged-pool/blob/95dbbc68126f5f8c94c68aaf74b3d59109dede26/cuda/COMPLETE_CALL.md) |
 | MCTS Combat Engine | Mean first action reference loss with optional sequential halving, 32 simulations, sixteen modeled states | down 53.2184 percent | Not a timing | Standard UCT, which stays the default | [file](https://github.com/T92T1914/mcts-combat-engine/blob/04f6f43fbeb98593c3cff5b0a88c9885a962594d/docs/root-allocation.md) |
 | Exact Blackjack Solver | Largest floating point error over 16,734 values on five small shoes | 4.74e-16 wager units | Not a timing | Exact fractions | [file](https://github.com/T92T1914/exact-blackjack-solver/blob/b429288b9327cbb6bd9d609d67b04a20b977c87a/docs/rational-cross-check.md) |
 | Shipment Exception Workspace | Requests completed correctly across 24 replicates of a small local synthetic load | 5,400 of 5,400 | Ryzen 7 7800X3D, logical CPUs 0 and 1 | Larger fixture at 4 requests a second: 99% completion and p95 under a second | [file](https://github.com/T92T1914/shipment-exception-workspace/blob/4926dbc01d19ac2c1144c102bca3d5884b964e4e/docs/capacity-study.md) |
@@ -105,7 +105,7 @@ It was made from that page's tables of medians and adds no new timing.
 
 This small PyTorch component combines each group of items, whatever its length, into one vector using softmax weights.
 Ordinary PyTorch composition already expresses the operation, and the project claims no new algorithm and no general performance advantage.
-[Project README](https://github.com/T92T1914/ragged-pool/blob/13f34332e1c0ed099c9b84bdc4421d2676b38d84/README.md)
+[Project README](https://github.com/T92T1914/ragged-pool/blob/95dbbc68126f5f8c94c68aaf74b3d59109dede26/README.md)
 
 C++ handles the CPU
 forward and backward operations, and Python connects them to training. The package
@@ -133,8 +133,8 @@ new sanitizer result.
 
 The companion's forward kernel, admission check and backward kernel now run in
 parallel by default, in place of the earlier versions, which stay
-selectable. The [complete call note](https://github.com/T92T1914/ragged-pool/blob/13f34332e1c0ed099c9b84bdc4421d2676b38d84/cuda/COMPLETE_CALL.md)
-records its predictions, committed before that card was timed. The study held 66
+selectable. The [complete call note](https://github.com/T92T1914/ragged-pool/blob/95dbbc68126f5f8c94c68aaf74b3d59109dede26/cuda/COMPLETE_CALL.md)
+records its predictions, committed before any timing run of that work. The study held 66
 of its 73 predictions, and in its forward plus backward step the eager PyTorch
 composition still finished first on one of the fourteen shapes, Skewed full
 batch. Compute Sanitizer ran on the build with those defaults. On December 16,
@@ -143,25 +143,36 @@ batch. Compute Sanitizer ran on the build with those defaults. On December 16,
 tool in the first run, because the PyTorch profiler they read could not start its
 CUDA tracing beside a sanitizer tool. The second run left those three out and
 passed the other 504. The counts cover the launches those tests make on one card.
-[Sanitizer runs and their limits](https://github.com/T92T1914/ragged-pool/blob/13f34332e1c0ed099c9b84bdc4421d2676b38d84/cuda/COMPLETE_CALL.md#compute-sanitizer)
+The loop in which both parallel kernels add the weighted rows was rewritten after
+both runs, and no run covers the new one. The complete call has not been timed
+with the new loop.
+[Sanitizer runs and their limits](https://github.com/T92T1914/ragged-pool/blob/95dbbc68126f5f8c94c68aaf74b3d59109dede26/cuda/COMPLETE_CALL.md#compute-sanitizer)
 A third forward kernel, written in Triton, is an option and not the default. In
-its [study](https://github.com/T92T1914/ragged-pool/blob/13f34332e1c0ed099c9b84bdc4421d2676b38d84/cuda/TRITON_KERNEL.md#results)
+its [study](https://github.com/T92T1914/ragged-pool/blob/95dbbc68126f5f8c94c68aaf74b3d59109dede26/cuda/TRITON_KERNEL.md#results)
 19 of 29 predictions held, it took less kernel time than the default on two of
-the fourteen shapes, and no Compute Sanitizer run covers it.
+the fourteen shapes, and no Compute Sanitizer run covers it. That study used the
+default kernel from before the rewrite. In a later separate timing the rewritten
+default took less time on those two shapes than the Triton kernel had taken, and
+the two have not been timed together since.
 The project makes no general speed claim.
 
 Separate bounded CUDA routes now cover padded inputs, dynamic training, trusted
 inference export and selected second derivatives. Later native derivative
 binaries have no new sanitizer qualification. A separate opt in forward route
-can be captured in a CUDA graph, with no timing run or Compute Sanitizer run
-over it yet. Broader device portability remains outside the qualified scope.
+can be captured in a CUDA graph. In its
+[study](https://github.com/T92T1914/ragged-pool/blob/95dbbc68126f5f8c94c68aaf74b3d59109dede26/cuda/CUDA_GRAPH.md#results)
+22 of 48 predictions held, and the captured call with its copies and its status
+read took longer than the default call on twelve of the fourteen shapes. The
+loop of its kernel that adds the weighted rows has since been rewritten, the
+route has not been timed again, and no Compute Sanitizer run covers it yet. Broader device portability remains
+outside the qualified scope.
 
 The Linux CPU examples use two responsive ranks for unequal batches, accumulated
 updates, continuation, clipping and shared numerical admission. These fixed
 synthetic consumers do not establish GPU distributed training or general crash
 recovery.
 
-The studies use synthetic data and declared CPU environments. They do not establish
+The CPU training studies use synthetic data and declared CPU environments. They do not establish
 a general performance advantage or real world model accuracy. Third derivatives
 remain outside the accepted routes.
 
