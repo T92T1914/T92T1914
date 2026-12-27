@@ -409,6 +409,9 @@ covers Bridge Creek and Moore on May 3, 1999. It places the 15 times that
 Speheger, Doswell and Stumpf (2002) print along the path, 13 pinned to a midline
 computed from the published damage outline and 2 carried as stretches of it.
 Every position is labeled an estimate, and it draws no funnel, width or wind.
+It also draws 11 radar points of the parent circulation, each placed by a
+[stated rule](https://github.com/T92T1914/tornado-atlas/blob/1a8f551a8c18f8261859141685a7c66127166374/docs/bridge-creek-moore-radar-track.md) from one sweep of the NWS radar KTLX.
+A radar point is not a position of the tornado.
 
 Reported times, camera observations and illustrative models remain separate.
 The local research desk exports reviewed publication candidates without private
