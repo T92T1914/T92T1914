@@ -203,7 +203,7 @@
     {
       "section": "Ragged Pooling for PyTorch",
       "repository": "ragged-pool",
-      "reviewed_head": "95dbbc68126f5f8c94c68aaf74b3d59109dede26",
+      "reviewed_head": "4325e7a3c262f375d2c6c25392ab63a414119525",
       "paths": [
         "README.md",
         "cuda/COMPLETE_CALL.md",
@@ -225,9 +225,9 @@
       ],
       "pins": [
         {
-          "url": "https://github.com/T92T1914/ragged-pool/blob/95dbbc68126f5f8c94c68aaf74b3d59109dede26/README.md",
+          "url": "https://github.com/T92T1914/ragged-pool/blob/4325e7a3c262f375d2c6c25392ab63a414119525/README.md",
           "kind": "blob",
-          "ref": "95dbbc68126f5f8c94c68aaf74b3d59109dede26",
+          "ref": "4325e7a3c262f375d2c6c25392ab63a414119525",
           "path": "README.md"
         },
         {
@@ -249,21 +249,21 @@
           "path": "docs/releases/v0.2.0.md"
         },
         {
-          "url": "https://github.com/T92T1914/ragged-pool/blob/95dbbc68126f5f8c94c68aaf74b3d59109dede26/cuda/COMPLETE_CALL.md",
+          "url": "https://github.com/T92T1914/ragged-pool/blob/4325e7a3c262f375d2c6c25392ab63a414119525/cuda/COMPLETE_CALL.md",
           "kind": "blob",
-          "ref": "95dbbc68126f5f8c94c68aaf74b3d59109dede26",
+          "ref": "4325e7a3c262f375d2c6c25392ab63a414119525",
           "path": "cuda/COMPLETE_CALL.md"
         },
         {
-          "url": "https://github.com/T92T1914/ragged-pool/blob/95dbbc68126f5f8c94c68aaf74b3d59109dede26/cuda/TRITON_KERNEL.md",
+          "url": "https://github.com/T92T1914/ragged-pool/blob/4325e7a3c262f375d2c6c25392ab63a414119525/cuda/TRITON_KERNEL.md",
           "kind": "blob",
-          "ref": "95dbbc68126f5f8c94c68aaf74b3d59109dede26",
+          "ref": "4325e7a3c262f375d2c6c25392ab63a414119525",
           "path": "cuda/TRITON_KERNEL.md"
         },
         {
-          "url": "https://github.com/T92T1914/ragged-pool/blob/95dbbc68126f5f8c94c68aaf74b3d59109dede26/cuda/CUDA_GRAPH.md",
+          "url": "https://github.com/T92T1914/ragged-pool/blob/4325e7a3c262f375d2c6c25392ab63a414119525/cuda/CUDA_GRAPH.md",
           "kind": "blob",
-          "ref": "95dbbc68126f5f8c94c68aaf74b3d59109dede26",
+          "ref": "4325e7a3c262f375d2c6c25392ab63a414119525",
           "path": "cuda/CUDA_GRAPH.md"
         },
         {

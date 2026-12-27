@@ -105,7 +105,7 @@ It was made from that page's tables of medians and adds no new timing.
 
 This small PyTorch component combines each group of items, whatever its length, into one vector using softmax weights.
 Ordinary PyTorch composition already expresses the operation, and the project claims no new algorithm and no general performance advantage.
-[Project README](https://github.com/T92T1914/ragged-pool/blob/95dbbc68126f5f8c94c68aaf74b3d59109dede26/README.md)
+[Project README](https://github.com/T92T1914/ragged-pool/blob/4325e7a3c262f375d2c6c25392ab63a414119525/README.md)
 
 C++ handles the CPU
 forward and backward operations, and Python connects them to training. The package
@@ -133,7 +133,7 @@ new sanitizer result.
 
 The companion's forward kernel, admission check and backward kernel now run in
 parallel by default, in place of the earlier versions, which stay
-selectable. The [complete call note](https://github.com/T92T1914/ragged-pool/blob/95dbbc68126f5f8c94c68aaf74b3d59109dede26/cuda/COMPLETE_CALL.md)
+selectable. The [complete call note](https://github.com/T92T1914/ragged-pool/blob/4325e7a3c262f375d2c6c25392ab63a414119525/cuda/COMPLETE_CALL.md)
 records its predictions, committed before any timing run of that work. The study held 66
 of its 73 predictions, and in its forward plus backward step the eager PyTorch
 composition still finished first on one of the fourteen shapes, Skewed full
@@ -146,9 +146,9 @@ passed the other 504. The counts cover the launches those tests make on one card
 The loop in which both parallel kernels add the weighted rows was rewritten after
 both runs, and no run covers the new one. The complete call has not been timed
 with the new loop.
-[Sanitizer runs and their limits](https://github.com/T92T1914/ragged-pool/blob/95dbbc68126f5f8c94c68aaf74b3d59109dede26/cuda/COMPLETE_CALL.md#compute-sanitizer)
+[Sanitizer runs and their limits](https://github.com/T92T1914/ragged-pool/blob/4325e7a3c262f375d2c6c25392ab63a414119525/cuda/COMPLETE_CALL.md#compute-sanitizer)
 A third forward kernel, written in Triton, is an option and not the default. In
-its [study](https://github.com/T92T1914/ragged-pool/blob/95dbbc68126f5f8c94c68aaf74b3d59109dede26/cuda/TRITON_KERNEL.md#results)
+its [study](https://github.com/T92T1914/ragged-pool/blob/4325e7a3c262f375d2c6c25392ab63a414119525/cuda/TRITON_KERNEL.md#results)
 19 of 29 predictions held, it took less kernel time than the default on two of
 the fourteen shapes, and no Compute Sanitizer run covers it. That study used the
 default kernel from before the rewrite. In a later separate timing the rewritten
@@ -160,7 +160,7 @@ Separate bounded CUDA routes now cover padded inputs, dynamic training, trusted
 inference export and selected second derivatives. Later native derivative
 binaries have no new sanitizer qualification. A separate opt in forward route
 can be captured in a CUDA graph. In its
-[study](https://github.com/T92T1914/ragged-pool/blob/95dbbc68126f5f8c94c68aaf74b3d59109dede26/cuda/CUDA_GRAPH.md#results)
+[study](https://github.com/T92T1914/ragged-pool/blob/4325e7a3c262f375d2c6c25392ab63a414119525/cuda/CUDA_GRAPH.md#results)
 22 of 48 predictions held, and the captured call with its copies and its status
 read took longer than the default call on twelve of the fourteen shapes. The
 loop of its kernel that adds the weighted rows has since been rewritten, the
