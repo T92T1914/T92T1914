@@ -273,7 +273,7 @@
         "id": "atlas",
         "title": "Tornado Atlas",
         "repository": "tornado-atlas",
-        "source_revision": "b288f4be30e28eeceba56763864d50136ecffce7",
+        "source_revision": "1a8f551a8c18f8261859141685a7c66127166374",
         "source_paths": [
           "README.md",
           "docs/event-replay-packages.md",
@@ -287,7 +287,7 @@
         "renderer": "project-specific",
         "figure_class": "conceptual mechanism",
         "data": {
-          "source": "README.md of tornado-atlas at b288f4b, paragraphs on the atlas record count, the evidence dossiers and the seven accounts. docs/event-replay-packages.md and the README say Joplin has no reviewed replay, so among the seven accounts the path replay is claimed for El Reno only. The Bridge Creek and Moore replay belongs to a storm outside the seven.",
+          "source": "README.md of tornado-atlas at 1a8f551, paragraphs on the atlas record count, the evidence dossiers and the seven accounts. docs/event-replay-packages.md and the README say Joplin has no reviewed replay, so among the seven accounts the path replay is claimed for El Reno only. The Bridge Creek and Moore replay belongs to a storm outside the seven.",
           "steps": [
             {
               "title": "1 Search the records",
@@ -331,7 +331,7 @@
         "id": "freight",
         "title": "Freight Forecast",
         "repository": "freight-forecast",
-        "source_revision": "78ae26deddedf7babf9734f5178598e327b2c053",
+        "source_revision": "713743b5bd8d062cbafeee3a2b25b097aaa4f7c3",
         "source_paths": [
           "README.md",
           "docs/visual-example.md"
@@ -345,25 +345,25 @@
         "reused_artifacts": {
           "wide.png": {
             "repository": "freight-forecast",
-            "revision": "78ae26deddedf7babf9734f5178598e327b2c053",
+            "revision": "713743b5bd8d062cbafeee3a2b25b097aaa4f7c3",
             "path": "docs/freight-forecast-obscur-wide.png",
             "sha256": "15111db8141d50c98ec692d89953ad0e31fb97ab7115319d95ded84328f43f80"
           },
           "wide.svg": {
             "repository": "freight-forecast",
-            "revision": "78ae26deddedf7babf9734f5178598e327b2c053",
+            "revision": "713743b5bd8d062cbafeee3a2b25b097aaa4f7c3",
             "path": "docs/freight-forecast-obscur-wide.svg",
             "sha256": "adf8b397525f19695388c6e633b5abe1d320cbc4fb8f3bbb5a7ee1fe282a20d2"
           },
           "narrow.png": {
             "repository": "freight-forecast",
-            "revision": "78ae26deddedf7babf9734f5178598e327b2c053",
+            "revision": "713743b5bd8d062cbafeee3a2b25b097aaa4f7c3",
             "path": "docs/freight-forecast-obscur.png",
             "sha256": "de584c63fc1c0f6b75a8b7d71b8d11680d3432c02b9f151c47960bebde2f3080"
           },
           "narrow.svg": {
             "repository": "freight-forecast",
-            "revision": "78ae26deddedf7babf9734f5178598e327b2c053",
+            "revision": "713743b5bd8d062cbafeee3a2b25b097aaa4f7c3",
             "path": "docs/freight-forecast-obscur.svg",
             "sha256": "94144e0f81ffa47fe46f1a3312f4f7e189296cdfc7d4361007295d03b23b8a8e"
           }
@@ -2103,13 +2103,13 @@
         "provenance": {
           "wide.png": {
             "repository": "freight-forecast",
-            "revision": "78ae26deddedf7babf9734f5178598e327b2c053",
+            "revision": "713743b5bd8d062cbafeee3a2b25b097aaa4f7c3",
             "path": "docs/freight-forecast-obscur-wide.png",
             "sha256": "15111db8141d50c98ec692d89953ad0e31fb97ab7115319d95ded84328f43f80"
           },
           "wide.svg": {
             "repository": "freight-forecast",
-            "revision": "78ae26deddedf7babf9734f5178598e327b2c053",
+            "revision": "713743b5bd8d062cbafeee3a2b25b097aaa4f7c3",
             "path": "docs/freight-forecast-obscur-wide.svg",
             "sha256": "adf8b397525f19695388c6e633b5abe1d320cbc4fb8f3bbb5a7ee1fe282a20d2"
           }
@@ -2124,13 +2124,13 @@
         "provenance": {
           "narrow.png": {
             "repository": "freight-forecast",
-            "revision": "78ae26deddedf7babf9734f5178598e327b2c053",
+            "revision": "713743b5bd8d062cbafeee3a2b25b097aaa4f7c3",
             "path": "docs/freight-forecast-obscur.png",
             "sha256": "de584c63fc1c0f6b75a8b7d71b8d11680d3432c02b9f151c47960bebde2f3080"
           },
           "narrow.svg": {
             "repository": "freight-forecast",
-            "revision": "78ae26deddedf7babf9734f5178598e327b2c053",
+            "revision": "713743b5bd8d062cbafeee3a2b25b097aaa4f7c3",
             "path": "docs/freight-forecast-obscur.svg",
             "sha256": "94144e0f81ffa47fe46f1a3312f4f7e189296cdfc7d4361007295d03b23b8a8e"
           }
@@ -3762,7 +3762,7 @@
     "fonttools": "4.63.0"
   },
   "inputs_sha256_lf": {
-    "assets/profile-explainers-input.json": "bc646b428b5bd28a05d4267aa00b79b6122844c16a4ac2139431eeb2c686cb77",
+    "assets/profile-explainers-input.json": "2b4ba5242d0ebbb4a1a0798767e72f58f6f3ffc55cfdaca3ee898e88932b802e",
     "assets/profile-figure-tokens.json": "771f4e631191c42775c6a458a56f996ac0a947b70feb523e1f7a0a62076fc047",
     "scripts/render_project_explainers.py": "fc251bb957f83a0a4ad778375734b824d28720b1569a7450c56dd6326e108b10",
     "scripts/profile_mechanisms.py": "9f77009ac5f8477da145676bd9e64ef35c599a256f62258ad5a8da374e0840f0",
@@ -3785,10 +3785,10 @@
     "assets/explainers/solver-obscur-wide.svg": "2b169502fa82b6e58ed8fee00751451d8057e39c49f6b485eaa547c70612e4d7",
     "assets/explainers/solver-obscur-narrow.png": "7bc284375965334c61e353a71ea2aa27fd593a5b8e8c98379960fbd196b49063",
     "assets/explainers/solver-obscur-narrow.svg": "6410fc52647532729664585867b30be0a5174ab0c5ac4b9ea0812938b8942960",
-    "assets/explainers/atlas-obscur-wide.png": "7ef809d920f4a87e53425f032d3cec06ef7722c9f8fa6586af6778e97c0bd658",
-    "assets/explainers/atlas-obscur-wide.svg": "9bfa3200ca2ff559cf9991fd2e655785275677a2180d1ad456370d4cee9b93d0",
-    "assets/explainers/atlas-obscur-narrow.png": "6f06d69d1f88cbdaaecd444aedde2d60fbe05095a359446ff6ce751034579e1e",
-    "assets/explainers/atlas-obscur-narrow.svg": "7acc5daf697ddde94412d1fdd7b7fef1a41050e5f47992de2784f4f3f7b588ba",
+    "assets/explainers/atlas-obscur-wide.png": "bbd4c250e9df638f82a3af7bb545d6e08c9a844a931413c4a16ed66465e52430",
+    "assets/explainers/atlas-obscur-wide.svg": "40299eee9f4bb80f4d9772ab0701d991f4ae41e027c7623a62c04a49a89297d0",
+    "assets/explainers/atlas-obscur-narrow.png": "3d70d396841d89b021f21f9b2a736b5236e029d17c605026a581ed88f5a1f7e8",
+    "assets/explainers/atlas-obscur-narrow.svg": "4455d4802fc6355447c914c568936864aa63136b76f1267523627f534cd41293",
     "assets/explainers/shipment-obscur-wide.png": "75167ce745280115db8ad35353b17a4aaf8afdcecfb31139b986bcb18cb5dfea",
     "assets/explainers/shipment-obscur-wide.svg": "e0a418b8e8239de35121076c6d9f66a51adf28c207e6e18d366482aac8110b45",
     "assets/explainers/shipment-obscur-narrow.png": "719cbf9e7d6b5c4a0972561dc6ee3b8886d64358dc12245deda355145f11e7e4",
