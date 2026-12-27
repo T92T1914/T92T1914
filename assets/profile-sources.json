@@ -92,15 +92,15 @@
     {
       "section": "Measured results",
       "repository": "freight-forecast",
-      "reviewed_head": "78ae26deddedf7babf9734f5178598e327b2c053",
+      "reviewed_head": "713743b5bd8d062cbafeee3a2b25b097aaa4f7c3",
       "paths": [
         "README.md"
       ],
       "pins": [
         {
-          "url": "https://github.com/T92T1914/freight-forecast/blob/78ae26deddedf7babf9734f5178598e327b2c053/README.md",
+          "url": "https://github.com/T92T1914/freight-forecast/blob/713743b5bd8d062cbafeee3a2b25b097aaa4f7c3/README.md",
           "kind": "blob",
-          "ref": "78ae26deddedf7babf9734f5178598e327b2c053",
+          "ref": "713743b5bd8d062cbafeee3a2b25b097aaa4f7c3",
           "path": "README.md"
         }
       ]
@@ -508,16 +508,16 @@
     {
       "section": "Tornado Atlas",
       "repository": "tornado-atlas",
-      "reviewed_head": "b288f4be30e28eeceba56763864d50136ecffce7",
+      "reviewed_head": "1a8f551a8c18f8261859141685a7c66127166374",
       "paths": [
         "README.md",
         "docs/el-reno-funnel-estimate.md"
       ],
       "pins": [
         {
-          "url": "https://github.com/T92T1914/tornado-atlas/blob/b288f4be30e28eeceba56763864d50136ecffce7/README.md",
+          "url": "https://github.com/T92T1914/tornado-atlas/blob/1a8f551a8c18f8261859141685a7c66127166374/README.md",
           "kind": "blob",
-          "ref": "b288f4be30e28eeceba56763864d50136ecffce7",
+          "ref": "1a8f551a8c18f8261859141685a7c66127166374",
           "path": "README.md"
         },
         {
@@ -615,7 +615,7 @@
     {
       "section": "Freight Forecast",
       "repository": "freight-forecast",
-      "reviewed_head": "78ae26deddedf7babf9734f5178598e327b2c053",
+      "reviewed_head": "713743b5bd8d062cbafeee3a2b25b097aaa4f7c3",
       "paths": [
         "README.md",
         "docs/forecast-comparison.md",
@@ -629,57 +629,57 @@
       ],
       "pins": [
         {
-          "url": "https://github.com/T92T1914/freight-forecast/blob/78ae26deddedf7babf9734f5178598e327b2c053/README.md",
+          "url": "https://github.com/T92T1914/freight-forecast/blob/713743b5bd8d062cbafeee3a2b25b097aaa4f7c3/README.md",
           "kind": "blob",
-          "ref": "78ae26deddedf7babf9734f5178598e327b2c053",
+          "ref": "713743b5bd8d062cbafeee3a2b25b097aaa4f7c3",
           "path": "README.md"
         },
         {
-          "url": "https://github.com/T92T1914/freight-forecast/blob/78ae26deddedf7babf9734f5178598e327b2c053/docs/forecast-comparison.md",
+          "url": "https://github.com/T92T1914/freight-forecast/blob/713743b5bd8d062cbafeee3a2b25b097aaa4f7c3/docs/forecast-comparison.md",
           "kind": "blob",
-          "ref": "78ae26deddedf7babf9734f5178598e327b2c053",
+          "ref": "713743b5bd8d062cbafeee3a2b25b097aaa4f7c3",
           "path": "docs/forecast-comparison.md"
         },
         {
-          "url": "https://github.com/T92T1914/freight-forecast/blob/78ae26deddedf7babf9734f5178598e327b2c053/docs/horizon-evaluation.md",
+          "url": "https://github.com/T92T1914/freight-forecast/blob/713743b5bd8d062cbafeee3a2b25b097aaa4f7c3/docs/horizon-evaluation.md",
           "kind": "blob",
-          "ref": "78ae26deddedf7babf9734f5178598e327b2c053",
+          "ref": "713743b5bd8d062cbafeee3a2b25b097aaa4f7c3",
           "path": "docs/horizon-evaluation.md"
         },
         {
-          "url": "https://github.com/T92T1914/freight-forecast/blob/78ae26deddedf7babf9734f5178598e327b2c053/docs/real-time-evaluation.md",
+          "url": "https://github.com/T92T1914/freight-forecast/blob/713743b5bd8d062cbafeee3a2b25b097aaa4f7c3/docs/real-time-evaluation.md",
           "kind": "blob",
-          "ref": "78ae26deddedf7babf9734f5178598e327b2c053",
+          "ref": "713743b5bd8d062cbafeee3a2b25b097aaa4f7c3",
           "path": "docs/real-time-evaluation.md"
         },
         {
-          "url": "https://github.com/T92T1914/freight-forecast/blob/78ae26deddedf7babf9734f5178598e327b2c053/docs/visual-example.md",
+          "url": "https://github.com/T92T1914/freight-forecast/blob/713743b5bd8d062cbafeee3a2b25b097aaa4f7c3/docs/visual-example.md",
           "kind": "blob",
-          "ref": "78ae26deddedf7babf9734f5178598e327b2c053",
+          "ref": "713743b5bd8d062cbafeee3a2b25b097aaa4f7c3",
           "path": "docs/visual-example.md"
         },
         {
-          "url": "https://raw.githubusercontent.com/T92T1914/freight-forecast/78ae26deddedf7babf9734f5178598e327b2c053/docs/freight-forecast-obscur-wide.png",
+          "url": "https://raw.githubusercontent.com/T92T1914/freight-forecast/713743b5bd8d062cbafeee3a2b25b097aaa4f7c3/docs/freight-forecast-obscur-wide.png",
           "kind": "raw",
-          "ref": "78ae26deddedf7babf9734f5178598e327b2c053",
+          "ref": "713743b5bd8d062cbafeee3a2b25b097aaa4f7c3",
           "path": "docs/freight-forecast-obscur-wide.png"
         },
         {
-          "url": "https://raw.githubusercontent.com/T92T1914/freight-forecast/78ae26deddedf7babf9734f5178598e327b2c053/docs/freight-forecast-clair-wide.png",
+          "url": "https://raw.githubusercontent.com/T92T1914/freight-forecast/713743b5bd8d062cbafeee3a2b25b097aaa4f7c3/docs/freight-forecast-clair-wide.png",
           "kind": "raw",
-          "ref": "78ae26deddedf7babf9734f5178598e327b2c053",
+          "ref": "713743b5bd8d062cbafeee3a2b25b097aaa4f7c3",
           "path": "docs/freight-forecast-clair-wide.png"
         },
         {
-          "url": "https://raw.githubusercontent.com/T92T1914/freight-forecast/78ae26deddedf7babf9734f5178598e327b2c053/docs/freight-forecast-obscur.png",
+          "url": "https://raw.githubusercontent.com/T92T1914/freight-forecast/713743b5bd8d062cbafeee3a2b25b097aaa4f7c3/docs/freight-forecast-obscur.png",
           "kind": "raw",
-          "ref": "78ae26deddedf7babf9734f5178598e327b2c053",
+          "ref": "713743b5bd8d062cbafeee3a2b25b097aaa4f7c3",
           "path": "docs/freight-forecast-obscur.png"
         },
         {
-          "url": "https://raw.githubusercontent.com/T92T1914/freight-forecast/78ae26deddedf7babf9734f5178598e327b2c053/docs/freight-forecast-clair.png",
+          "url": "https://raw.githubusercontent.com/T92T1914/freight-forecast/713743b5bd8d062cbafeee3a2b25b097aaa4f7c3/docs/freight-forecast-clair.png",
           "kind": "raw",
-          "ref": "78ae26deddedf7babf9734f5178598e327b2c053",
+          "ref": "713743b5bd8d062cbafeee3a2b25b097aaa4f7c3",
           "path": "docs/freight-forecast-clair.png"
         }
       ]
@@ -895,7 +895,7 @@
     {
       "id": "atlas",
       "repository": "tornado-atlas",
-      "reviewed_head": "b288f4be30e28eeceba56763864d50136ecffce7",
+      "reviewed_head": "1a8f551a8c18f8261859141685a7c66127166374",
       "paths": [
         "README.md",
         "docs/event-replay-packages.md",
@@ -915,7 +915,7 @@
     {
       "id": "freight",
       "repository": "freight-forecast",
-      "reviewed_head": "78ae26deddedf7babf9734f5178598e327b2c053",
+      "reviewed_head": "713743b5bd8d062cbafeee3a2b25b097aaa4f7c3",
       "paths": [
         "README.md",
         "docs/visual-example.md"
