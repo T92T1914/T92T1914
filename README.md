@@ -61,10 +61,11 @@ remains the default.
 Before masked reduction starts, the host checks its input for NaN, infinity and
 sums too large to hold. Built with MSVC on Windows, those checks took most of a
 call at 1024 by 1024, so [I made both faster](https://github.com/T92T1914/heterogeneous-batch-runtime/blob/72e8c23b143ca806f97242d917d39a4e97c0e6c3/docs/complete-call-results.md).
-On December 26, 2026, on the benchmark's input, the median complete CUDA call went
-from 5,952.90 to 1,842.65 microseconds and the CPU call from 5,071.15 to 872.35.
 
-Reusing the C++ session reduced repeated call cost, but the direct
+On December 26, 2026, on the benchmark's input, the median complete CUDA call went
+from about 6 milliseconds to under 2. The CPU call went from about 5 to under 1 and stayed ahead of CUDA.
+
+In the classifier comparisons, reusing the C++ session reduced repeated call cost, but the direct
 Python CPU baseline was faster at every tested batch size in both retained collections.
 The CUDA followup records GPU operator placement. These results do not measure
 recognition accuracy or establish general GPU superiority. A
@@ -83,8 +84,8 @@ runs all three workloads on the RTX 4090 through the oneAPI CUDA backend, checke
 against the scalar reference there, and its tests measure no time. A separate
 [timing comparison](https://github.com/T92T1914/heterogeneous-batch-runtime/blob/72e8c23b143ca806f97242d917d39a4e97c0e6c3/docs/sycl-cuda-results.md),
 measured on a working desktop with its load stated, found the SYCL complete call's
-median 0.7 to 11.3 percent below the CUDA call's in all nine conditions of two
-runs. In each condition SYCL was slower in 34 to 60 of the 120 back to back pairs.
+median below the CUDA call's in all nine conditions of two runs, by under 1
+percent to about 11. In each condition SYCL was slower in 34 to 60 of the 120 back to back pairs.
 A hosted workflow only builds it. Every run was on NVIDIA hardware, so no second
 vendor is shown.
 
@@ -210,7 +211,7 @@ training mechanism, while the supported derivative boundaries remain above.
 ### MCTS Combat Engine
 
 This project uses Monte Carlo tree search to choose actions in a small combat simulator.
-On sixteen controlled modeled states at 32 simulations and a one round horizon, an optional root allocation treatment reduced mean first action reference loss by about 53.2 percent, from 0.01099 to 0.00514, but the later encounter comparison was inconclusive about which policy wins more often and the standard search policy remains the default.
+On sixteen controlled modeled states at 32 simulations and a one round horizon, an optional root allocation treatment reduced mean first action reference loss by about 53 percent, but the later encounter comparison was inconclusive about which policy wins more often and the standard search policy remains the default.
 [Project README](https://github.com/T92T1914/mcts-combat-engine/blob/04f6f43fbeb98593c3cff5b0a88c9885a962594d/README.md)
 
 I built this to explore how a search chooses an action when the outcome can
@@ -240,6 +241,9 @@ I also counted whether an exact solver could check the search at full depth. Of
 the solver. The [counting record](https://github.com/T92T1914/mcts-combat-engine/blob/04f6f43fbeb98593c3cff5b0a88c9885a962594d/docs/endgame-values.md)
 keeps every count and states what the pass did not test.
 
+The useful part for me is being able to trace a choice back to its samples, its
+assumptions and the benchmark that tested it.
+
 [Explore the decisions](https://t92t1914.github.io/mcts-combat-engine/) ·
 [Read the encounter finding](https://github.com/T92T1914/mcts-combat-engine/blob/2a8d2ac354415d765542d61b195dd01baf9c475c/docs/encounter-outcomes.md) ·
 [Use the managed consumer](https://github.com/T92T1914/mcts-combat-engine/blob/2a8d2ac354415d765542d61b195dd01baf9c475c/docs/managed-encounters.md)
@@ -249,7 +253,7 @@ keeps every count and states what the pass did not test.
   <img src="assets/explainers/mcts-obscur-wide.png" alt="Retained action and reward bars and separate visit counts for one 10000 simulation modeled decision. Spark has mean shaped reward 0.532, not a win probability." width="900">
 </picture>
 
-The retained decision ranks Spark at mean shaped reward `0.532` after `10,000`
+The retained decision ranks Spark at a mean shaped reward of about `0.53` after `10,000`
 simulations. This compact explanation reuses that one modeled decision. It adds no
 search run and does not describe an encounter win rate.
 [Explore the project](https://t92t1914.github.io/mcts-combat-engine/) ·
@@ -295,7 +299,7 @@ The figure reuses saved evidence. It does not add a new experiment.</p>
 ### Exact Blackjack Solver
 
 This solver computes blackjack action values from the cards left in the shoe, using binary floating point.
-Recomputed with exact fractions on five named small shoes, 16,734 values differed by at most 4.74e-16 units of the original wager, while the default split path remains an approximation.
+Recomputed with exact fractions on five named small shoes, about 17,000 values differed by less than a millionth of a billionth of the original wager, while the default split path remains an approximation.
 [Project README](https://github.com/T92T1914/exact-blackjack-solver/blob/b429288b9327cbb6bd9d609d67b04a20b977c87a/README.md)
 
 Against a dealer ten, this solver hits a 16 made of 10 and 6 and stands on one
@@ -305,8 +309,12 @@ through explicit finite shoe models and hidden dealer information. Separate
 bounded common shoe models preserve shared depletion and combined settlement,
 with their own information and wager conventions.
 
+This project gives me a concrete way to work on dynamic programming, state
+representation and independent verification. I want someone to be able to
+inspect a result, reproduce it and see where the supported model stops.
+
 One H17 ace request, where the dealer hits soft 17, returns all four original
-action values at 82,780 states under the unchanged 100,000 state cap. This is one
+action values at about 83,000 states under the unchanged 100,000 state cap. This is one
 specific completion result, not a general speedup or a full shoe guarantee.
 [Completed settlement reuse](https://github.com/T92T1914/exact-blackjack-solver/blob/689a6ee94b8be3948ab384c869f3476a0e396773/docs/bounded-resplit-calculation.md#reuse-completed-settlement-states)
 also lets two declared sixteen card non ace requests finish after earlier refusal,
@@ -322,12 +330,12 @@ hit and double values, not splits, and is tested against the Python route within
 repeated, the core took longer on all six in that run, by less than 5 percent on
 the dealer and about 7 times as long on the hands, where only the core's route
 checked its arguments. In later runs with the checks removed from both sides of
-the timing, Python took 3.3 to 3.4 times as long as the core's own function on the
-repeated hands, while that function took 1.5 to 1.6 times as long as Python's on
-the repeated dealer requests. The checks have since been made cheaper for shoes
+the timing, Python took a bit over 3 times as long as the core's own function on the
+repeated hands, while that function took about one and a half times as long as
+Python's on the repeated dealer requests. The checks have since been made cheaper for shoes
 given as plain int counts. In the December 17 runs after that change the core
-still took longer on all six repeated requests. Python took 0.74 to 0.78 times as
-long as the core on the dealer and 0.54 to 0.58 times as long on the hands, where
+still took longer on all six repeated requests. Python took about three quarters as
+long as the core on the dealer and a bit over half as long on the hands, where
 again only the core's route checked its arguments. In the December 24 runs, after
 a later change to the rank lookup, the core took longer on five of the six. The
 dealer ten up, which that change does not affect, was too close to call. A
@@ -377,7 +385,7 @@ are separate from the original approximate split route.
 ### Tornado Atlas
 
 Tornado Atlas is an interactive museum of historical tornadoes built around source records, documented paths, footage and the questions those records leave open.
-It holds 80,318 NOAA source records for US years 1950 through 2025 with a first detailed exhibit on El Reno, while historically registered 3D storm reconstructions are still ahead.
+It holds about 80,000 NOAA source records for US years 1950 through 2025 with a first detailed exhibit on El Reno, while historically registered 3D storm reconstructions are still ahead.
 [Project README](https://github.com/T92T1914/tornado-atlas/blob/1a8f551a8c18f8261859141685a7c66127166374/README.md)
 
 I have always been interested in tornadoes. I wanted a place where I could look
@@ -389,9 +397,9 @@ working outward.
 Atlas combines a searchable NOAA record collection with seven historical accounts:
 El Reno, Joplin, Blackwell, Tuscaloosa and Birmingham, Newcastle and Moore,
 Udall, and Greensburg. Maps, photographs and evidence dossiers connect
-observations to their sources. Separate browsers hold 2,914 cases of the Japan
-Meteorological Agency from 1961 to 2026, 1,577 of them classified as tornadoes,
-and 738 mainland China cases from 2003 to 2019. These are counts of source
+observations to their sources. Separate browsers hold about 2,900 cases of the Japan
+Meteorological Agency from 1961 to 2026, about 1,600 of them classified as
+tornadoes, and about 740 mainland China cases from 2003 to 2019. These are counts of source
 records as of December 2026, not of unique storms.
 
 In the two short periods where a visible funnel width is reported, the El Reno
@@ -514,7 +522,7 @@ use synthetic records. There is no carrier integration or production deployment.
 Casey assignment commits version 3, its history event and saved response together.
 When that reply is lost, a still authorized retry with the original key and body
 recovers the saved response without another event. Later resolution reaches
-version 4. The figure follows that walkthrough.
+version 4. This conceptual figure follows the installed walkthrough.
 [Explore the project](https://t92t1914.github.io/shipment-exception-workspace/) ·
 [Source and limits](PROFILE_EXPLAINERS.md) ·
 [Full size infographic](assets/explainers/shipment-obscur-wide.png)
@@ -531,8 +539,8 @@ Synthetic shipments and the separate Bureau of Transportation Statistics freight
 activity index stay distinct.
 On that index, carrying forward the last observation beat the learned model.
 It still did in a replay where each forecast saw only the values in the archive
-version it started from, with 1.551 against 1.878 mean absolute error for the
-model on first releases. On seven component series the model beat it on one.
+version it started from, with a mean absolute error on first releases of about 1.6 points
+against about 1.9 for the model. On seven component series the model beat it on one.
 The dates on those archive versions trail the real release, so the replay is
 slightly kinder to the model than real time would be. All 72 starting versions are dated after the
 month being forecast had ended, so this is not a month of notice. In 8 of them
@@ -554,7 +562,7 @@ record with the one scheduled for March 10.
 A [three step report](https://github.com/T92T1914/freight-forecast/blob/713743b5bd8d062cbafeee3a2b25b097aaa4f7c3/docs/horizon-evaluation.md)
 tests the outlook at the horizon the ledger publishes. Over 72 months from 2020
 through 2025, scored on first releases, the last observation's mean absolute
-error is 2.282 index points at three steps against 1.551 at one. Neither the
+error is about 2.3 index points at three steps against about 1.6 at one. Neither the
 ledger records nor the service gives an uncertainty range.
 
 <picture>
@@ -591,9 +599,10 @@ where the simpler last observation baseline won.
 In a gated worker experiment, 101 requests led to two calculations, with 99 waiting requests replaced and one obsolete result rejected.
 [Project README](https://github.com/T92T1914/adaptive-timing-engine/blob/5c56c000ced1c85503daa8f60db38cee0b483860/README.md)
 
-In the worker example, request 0 is still being calculated when requests 1 to 100
-arrive. Only the newest of them waits. The late answer to 0 is rejected, then 100
-is calculated and adopted at revision 101.
+I use it to study what happens when new work arrives before the old calculation
+finishes. In the worker example, requests 1 to 100 arrive while request 0 is
+still being calculated, and only the newest of them waits. The late answer to 0
+is rejected, then 100 is calculated and adopted at revision 101.
 
 An
 [installed consumer](https://github.com/T92T1914/adaptive-timing-engine/blob/9cadd27c8c72f07c371c54525671c0254a160f20/docs/revision-file.md)
@@ -617,8 +626,8 @@ A
 varies how many chunks of that calculation stay queued on one CUDA stream, on one
 card. Its runs show fewer synchronizes per pass at greater depth. The median time
 from a newer request to the end of a stopped pass was longer with every chunk
-queued than with at most one. Against predictions committed beforehand, 596 of
-960 predicted cells miss by more than 25 percent. No queued chunk is removed, and
+queued than with at most one. Against predictions committed beforehand, about
+600 of 960 predicted cells miss by more than 25 percent. No queued chunk is removed, and
 nothing there is a latency bound.
 These studies do not establish real time guarantees or a validated model of
 human behavior.
@@ -689,16 +698,20 @@ establish native installation, restart persistence or complete host compatibilit
 
 ## Newer projects
 
-- [Small Language Model Study](https://github.com/T92T1914/small-lm-study) plans five measured experiments on a GPT-2 124M shaped model to be trained from scratch on one RTX 4090. The first two of six scaling sweep runs, both at 30.3 million parameters, ended with a validation loss of 4.8607 nats per token after 0.607 billion tokens and 4.0325 after 2.427 billion, each from one seed with no interval. No test set has been scored. [Project README](https://github.com/T92T1914/small-lm-study/blob/9c01d719f41f9eeb96f84a7116c28f5e72e66e3b/README.md)
+- [Small Language Model Study](https://github.com/T92T1914/small-lm-study) plans five measured experiments on a GPT-2 124M shaped model to be trained from scratch on one RTX 4090. The first two of six scaling sweep runs are done at about 30 million parameters, each from one seed with no interval. Validation loss ended at about 4.9 nats per token, and at about 4.0 with four times the training tokens. No test set has been scored. [Project README](https://github.com/T92T1914/small-lm-study/blob/9c01d719f41f9eeb96f84a7116c28f5e72e66e3b/README.md)
 - [Quantized decode kernels](https://github.com/T92T1914/quantized-decode-kernels) holds weight only 4 bit and 8 bit matrix kernels for the decode step of a small transformer model on one RTX 4090, each written in CUDA and in Triton and timed against predictions. [Project README](https://github.com/T92T1914/quantized-decode-kernels/blob/ea42aba28fa89e03901754a7ce9131cd849a3422/README.md)
 - [Replay order book](https://github.com/T92T1914/replay-order-book) builds a limit order book in C++20 from a replayed public market data feed. On December 26 and 27, 2026 I timed 36 runs on messages from one recorded AAPL day on my desktop, and one result is in the table above. Nearly all of that time is waiting before the book thread takes a message, so it says more about my PC with its other programs open than about the book. The messages came from memory, so no network is in the time. [Project README](https://github.com/T92T1914/replay-order-book/blob/d8f995328a4b597eca3abf694adb9b55c4879922/README.md)
 
 ## How I approach the work
 
 I keep examples, tests, measurements and design notes close to the code because
-I want to understand the decisions and be able to explain them. In my
-first release freight replay, carrying the last BTS value forward missed
-by 1.551 points on average and my model by 1.878.
+I want to understand the decisions and be able to explain them.
+
+Sometimes the
+useful result is an improvement. Sometimes the simpler approach wins or the
+evidence does not settle the question. In my freight replay on first releases,
+carrying the last BTS value forward missed by about 1.6 points on average and
+my model by about 1.9.
 
 These projects matter to me outside a job search. They are not claims of
 deployment in a live logistics or emergency operation.
