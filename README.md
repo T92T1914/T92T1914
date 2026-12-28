@@ -18,7 +18,7 @@ opportunities, especially work involving C++, Python, research tools and softwar
 
 ## Measured results
 
-Saved results from seven of the projects below. Every number comes from the
+Saved results from eight of the projects below. Every number comes from the
 linked file at the revision I reviewed, and the source check fails if the two
 differ. Each project section says more about its result.
 
@@ -31,6 +31,7 @@ differ. Each project section says more about its result.
 | Shipment Exception Workspace | Requests completed correctly across 24 replicates of a small local synthetic load | 5,400 of 5,400 | Ryzen 7 7800X3D, logical CPUs 0 and 1 | Larger fixture at 4 requests a second: 99% completion and p95 under a second | [file](https://github.com/T92T1914/shipment-exception-workspace/blob/4926dbc01d19ac2c1144c102bca3d5884b964e4e/docs/capacity-study.md) |
 | Freight Forecast | Mean absolute error on 24 held out synthetic months | 226 moves a month | Not a timing | 327, the same month last year | [file](https://github.com/T92T1914/freight-forecast/blob/713743b5bd8d062cbafeee3a2b25b097aaa4f7c3/README.md) |
 | Adaptive Timing Engine | Calculations run for 101 requests in a gated worker experiment | 2, with one result rejected as obsolete | Not a timing | None stated | [file](https://github.com/T92T1914/adaptive-timing-engine/blob/5c56c000ced1c85503daa8f60db38cee0b483860/README.md) |
+| Replay Order Book | 99th percentile time from when a message was due to when the book was updated, at 600,000 messages a second, middle of six runs | 1,148,494.2 nanoseconds | Ryzen 7 7800X3D on a desktop with other programs open | 510.0 nanoseconds, counted only from when the book thread took the message | [file](https://github.com/T92T1914/replay-order-book/blob/d8f995328a4b597eca3abf694adb9b55c4879922/README.md) |
 
 ## Start with the work
 
@@ -699,7 +700,7 @@ establish native installation, restart persistence or complete host compatibilit
 
 - [Small Language Model Study](https://github.com/T92T1914/small-lm-study) plans five measured experiments on a GPT-2 124M shaped model to be trained from scratch on one RTX 4090. The first two of six scaling sweep runs, both at 30.3 million parameters, ended with a validation loss of 4.8607 nats per token after 0.607 billion tokens and 4.0325 after 2.427 billion, each from one seed with no interval. No test set has been scored. [Project README](https://github.com/T92T1914/small-lm-study/blob/9c01d719f41f9eeb96f84a7116c28f5e72e66e3b/README.md)
 - [Quantized decode kernels](https://github.com/T92T1914/quantized-decode-kernels) holds weight only 4 bit and 8 bit matrix kernels for the decode step of a small transformer model on one RTX 4090, each written in CUDA and in Triton and timed against predictions. [Project README](https://github.com/T92T1914/quantized-decode-kernels/blob/ea42aba28fa89e03901754a7ce9131cd849a3422/README.md)
-- [Replay order book](https://github.com/T92T1914/replay-order-book) builds a limit order book in C++20 from a replayed public market data feed. It reports no latency figure yet. [Project README](https://github.com/T92T1914/replay-order-book/blob/c68c341b81bb7a1d024be268f6f691565c174999/README.md)
+- [Replay order book](https://github.com/T92T1914/replay-order-book) builds a limit order book in C++20 from a replayed public market data feed. On December 26 and 27, 2026 I timed 36 runs of one recorded AAPL day on my desktop, and the table above holds one of the results. [Project README](https://github.com/T92T1914/replay-order-book/blob/d8f995328a4b597eca3abf694adb9b55c4879922/README.md)
 
 ## How I approach the work
 
