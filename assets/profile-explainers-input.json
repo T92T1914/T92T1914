@@ -270,7 +270,7 @@
       "id": "atlas",
       "title": "Tornado Atlas",
       "repository": "tornado-atlas",
-      "source_revision": "1a8f551a8c18f8261859141685a7c66127166374",
+      "source_revision": "6f083a18bb92d0b7111ba054020532b3f6f47cac",
       "source_paths": [
         "README.md",
         "docs/event-replay-packages.md",
@@ -284,7 +284,7 @@
       "renderer": "project-specific",
       "figure_class": "conceptual mechanism",
       "data": {
-        "source": "README.md of tornado-atlas at 1a8f551, paragraphs on the atlas record count, the evidence dossiers and the seven accounts. docs/event-replay-packages.md and the README say Joplin has no reviewed replay, so among the seven accounts the path replay is claimed for El Reno only. The Bridge Creek and Moore replay belongs to a storm outside the seven.",
+        "source": "README.md of tornado-atlas at 6f083a1, paragraphs on the atlas record count, the evidence dossiers and the seven accounts. docs/event-replay-packages.md and the README say Joplin has no reviewed replay, so among the seven accounts the path replay is claimed for El Reno only. The Bridge Creek and Moore replay belongs to a storm outside the seven.",
         "steps": [
           {
             "title": "1 Search the records",
@@ -390,7 +390,7 @@
       "id": "themes",
       "title": "Clair and Obscur",
       "repository": "clair-obscur-themes",
-      "source_revision": "a7b799916c7ec4381b550edb491a7f999eca173d",
+      "source_revision": "67663ce3347f44e63437f743770b62c48c0fda3f",
       "source_paths": [
         "README.md",
         "docs/acceptance.md",
@@ -404,7 +404,7 @@
       "renderer": "project-specific",
       "figure_class": "conceptual mechanism",
       "data": {
-        "source": "tokens-monochrome.json version 1.0.0 and the README of clair-obscur-themes at a7b7999, application table, opening paragraph and How it is built.",
+        "source": "tokens-monochrome.json version 1.0.0 and the README of clair-obscur-themes at 67663ce, application table, opening paragraph and How it is built.",
         "rows": [
           [
             "Background",

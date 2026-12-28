@@ -386,7 +386,7 @@ are separate from the original approximate split route.
 
 Tornado Atlas is an interactive museum of historical tornadoes built around source records, documented paths, footage and the questions those records leave open.
 It holds about 80,000 NOAA source records for US years 1950 through 2025 with a first detailed exhibit on El Reno, while historically registered 3D storm reconstructions are still ahead.
-[Project README](https://github.com/T92T1914/tornado-atlas/blob/1a8f551a8c18f8261859141685a7c66127166374/README.md)
+[Project README](https://github.com/T92T1914/tornado-atlas/blob/6f083a18bb92d0b7111ba054020532b3f6f47cac/README.md)
 
 I have always been interested in tornadoes. I wanted a place where I could look
 up a storm, follow where it went, see the evidence behind its history, and
@@ -415,7 +415,7 @@ Speheger, Doswell and Stumpf (2002) print along the path, 13 pinned to a midline
 computed from the published damage outline and 2 carried as stretches of it.
 Every position is labeled an estimate, and it draws no funnel, width or wind.
 It also draws 11 radar points of the parent circulation, each placed by a
-[stated rule](https://github.com/T92T1914/tornado-atlas/blob/1a8f551a8c18f8261859141685a7c66127166374/docs/bridge-creek-moore-radar-track.md) from one sweep of the NWS radar KTLX.
+[stated rule](https://github.com/T92T1914/tornado-atlas/blob/6f083a18bb92d0b7111ba054020532b3f6f47cac/docs/bridge-creek-moore-radar-track.md) from one sweep of the NWS radar KTLX.
 A radar point is not a position of the tornado.
 
 Reported times, camera observations and illustrative models remain separate.
@@ -663,13 +663,13 @@ calculation has stopped.
 [Clair and Obscur](https://t92t1914.github.io/clair-obscur-themes/) are two appearances built around black and white, covering application themes, phone icons and a Garmin watch face candidate.
 All downloads are labeled as previews while native acceptance remains open.
 The browser and Discord downloads still use the earlier colored palette, not the black and white one.
-[Project README](https://github.com/T92T1914/clair-obscur-themes/blob/a7b799916c7ec4381b550edb491a7f999eca173d/README.md)
+[Project README](https://github.com/T92T1914/clair-obscur-themes/blob/67663ce3347f44e63437f743770b62c48c0fda3f/README.md)
 
 The shared visual theme family has downloadable packages and previews, installation guidance
 and recovery instructions. Package and browser preview checks remain separate from complete
 native compatibility, restart persistence, signing and store approval. The shared
-palette also supplies a [Garmin watch face candidate](https://github.com/T92T1914/clair-obscur-themes/blob/a7b799916c7ec4381b550edb491a7f999eca173d/docs/garmin-watchface.md)
-and [phone icons](https://github.com/T92T1914/clair-obscur-themes/blob/a7b799916c7ec4381b550edb491a7f999eca173d/docs/samsung-icons.md).
+palette also supplies a [Garmin watch face candidate](https://github.com/T92T1914/clair-obscur-themes/blob/67663ce3347f44e63437f743770b62c48c0fda3f/docs/garmin-watchface.md)
+and [phone icons](https://github.com/T92T1914/clair-obscur-themes/blob/67663ce3347f44e63437f743770b62c48c0fda3f/docs/samsung-icons.md).
 The current watch source is 0.15.0, a simulator checked candidate that offers
 Clair and Obscur as two styles in the face editor on the watch.
 The 0.12.0 watch face, the version recorded on the watch, has simulator results

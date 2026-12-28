@@ -531,7 +531,7 @@
     {
       "section": "Tornado Atlas",
       "repository": "tornado-atlas",
-      "reviewed_head": "1a8f551a8c18f8261859141685a7c66127166374",
+      "reviewed_head": "6f083a18bb92d0b7111ba054020532b3f6f47cac",
       "paths": [
         "README.md",
         "docs/bridge-creek-moore-radar-track.md",
@@ -539,9 +539,9 @@
       ],
       "pins": [
         {
-          "url": "https://github.com/T92T1914/tornado-atlas/blob/1a8f551a8c18f8261859141685a7c66127166374/README.md",
+          "url": "https://github.com/T92T1914/tornado-atlas/blob/6f083a18bb92d0b7111ba054020532b3f6f47cac/README.md",
           "kind": "blob",
-          "ref": "1a8f551a8c18f8261859141685a7c66127166374",
+          "ref": "6f083a18bb92d0b7111ba054020532b3f6f47cac",
           "path": "README.md"
         },
         {
@@ -551,9 +551,9 @@
           "path": "docs/el-reno-funnel-estimate.md"
         },
         {
-          "url": "https://github.com/T92T1914/tornado-atlas/blob/1a8f551a8c18f8261859141685a7c66127166374/docs/bridge-creek-moore-radar-track.md",
+          "url": "https://github.com/T92T1914/tornado-atlas/blob/6f083a18bb92d0b7111ba054020532b3f6f47cac/docs/bridge-creek-moore-radar-track.md",
           "kind": "blob",
-          "ref": "1a8f551a8c18f8261859141685a7c66127166374",
+          "ref": "6f083a18bb92d0b7111ba054020532b3f6f47cac",
           "path": "docs/bridge-creek-moore-radar-track.md"
         }
       ]
@@ -802,7 +802,7 @@
     {
       "section": "Clair and Obscur",
       "repository": "clair-obscur-themes",
-      "reviewed_head": "a7b799916c7ec4381b550edb491a7f999eca173d",
+      "reviewed_head": "67663ce3347f44e63437f743770b62c48c0fda3f",
       "paths": [
         "README.md",
         "docs/clone-hero.md",
@@ -811,21 +811,21 @@
       ],
       "pins": [
         {
-          "url": "https://github.com/T92T1914/clair-obscur-themes/blob/a7b799916c7ec4381b550edb491a7f999eca173d/README.md",
+          "url": "https://github.com/T92T1914/clair-obscur-themes/blob/67663ce3347f44e63437f743770b62c48c0fda3f/README.md",
           "kind": "blob",
-          "ref": "a7b799916c7ec4381b550edb491a7f999eca173d",
+          "ref": "67663ce3347f44e63437f743770b62c48c0fda3f",
           "path": "README.md"
         },
         {
-          "url": "https://github.com/T92T1914/clair-obscur-themes/blob/a7b799916c7ec4381b550edb491a7f999eca173d/docs/garmin-watchface.md",
+          "url": "https://github.com/T92T1914/clair-obscur-themes/blob/67663ce3347f44e63437f743770b62c48c0fda3f/docs/garmin-watchface.md",
           "kind": "blob",
-          "ref": "a7b799916c7ec4381b550edb491a7f999eca173d",
+          "ref": "67663ce3347f44e63437f743770b62c48c0fda3f",
           "path": "docs/garmin-watchface.md"
         },
         {
-          "url": "https://github.com/T92T1914/clair-obscur-themes/blob/a7b799916c7ec4381b550edb491a7f999eca173d/docs/samsung-icons.md",
+          "url": "https://github.com/T92T1914/clair-obscur-themes/blob/67663ce3347f44e63437f743770b62c48c0fda3f/docs/samsung-icons.md",
           "kind": "blob",
-          "ref": "a7b799916c7ec4381b550edb491a7f999eca173d",
+          "ref": "67663ce3347f44e63437f743770b62c48c0fda3f",
           "path": "docs/samsung-icons.md"
         },
         {
@@ -925,7 +925,7 @@
     {
       "id": "atlas",
       "repository": "tornado-atlas",
-      "reviewed_head": "1a8f551a8c18f8261859141685a7c66127166374",
+      "reviewed_head": "6f083a18bb92d0b7111ba054020532b3f6f47cac",
       "paths": [
         "README.md",
         "docs/event-replay-packages.md",
@@ -964,7 +964,7 @@
     {
       "id": "themes",
       "repository": "clair-obscur-themes",
-      "reviewed_head": "a7b799916c7ec4381b550edb491a7f999eca173d",
+      "reviewed_head": "67663ce3347f44e63437f743770b62c48c0fda3f",
       "paths": [
         "README.md",
         "docs/acceptance.md",
