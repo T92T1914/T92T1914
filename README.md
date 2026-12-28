@@ -65,7 +65,7 @@ On December 26, 2026, on the benchmark's input, the median complete CUDA call we
 from 5,952.90 to 1,842.65 microseconds and the CPU call from 5,071.15 to 872.35.
 
 Reusing the C++ session reduced repeated call cost, but the direct
-Python CPU baseline was faster at every tested batch size in both collections.
+Python CPU baseline was faster at every tested batch size in both retained collections.
 The CUDA followup records GPU operator placement. These results do not measure
 recognition accuracy or establish general GPU superiority. A
 [transfer and fixed cost model](https://github.com/T92T1914/heterogeneous-batch-runtime/blob/72e8c23b143ca806f97242d917d39a4e97c0e6c3/docs/cost-model.md)
@@ -514,7 +514,7 @@ use synthetic records. There is no carrier integration or production deployment.
 Casey assignment commits version 3, its history event and saved response together.
 When that reply is lost, a still authorized retry with the original key and body
 recovers the saved response without another event. Later resolution reaches
-version 4. It follows the installed walkthrough.
+version 4. The figure follows that walkthrough.
 [Explore the project](https://t92t1914.github.io/shipment-exception-workspace/) ·
 [Source and limits](PROFILE_EXPLAINERS.md) ·
 [Full size infographic](assets/explainers/shipment-obscur-wide.png)
@@ -697,8 +697,8 @@ establish native installation, restart persistence or complete host compatibilit
 
 I keep examples, tests, measurements and design notes close to the code because
 I want to understand the decisions and be able to explain them. In my
-freight replay on first releases, the last BTS value missed by 1.551 points on
-average and my model by 1.878.
+first release freight replay, carrying the last BTS value forward missed
+by 1.551 points on average and my model by 1.878.
 
 These projects matter to me outside a job search. They are not claims of
 deployment in a live logistics or emergency operation.
