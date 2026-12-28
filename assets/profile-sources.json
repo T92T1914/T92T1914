@@ -122,6 +122,22 @@
       ]
     },
     {
+      "section": "Measured results",
+      "repository": "replay-order-book",
+      "reviewed_head": "d8f995328a4b597eca3abf694adb9b55c4879922",
+      "paths": [
+        "README.md"
+      ],
+      "pins": [
+        {
+          "url": "https://github.com/T92T1914/replay-order-book/blob/d8f995328a4b597eca3abf694adb9b55c4879922/README.md",
+          "kind": "blob",
+          "ref": "d8f995328a4b597eca3abf694adb9b55c4879922",
+          "path": "README.md"
+        }
+      ]
+    },
+    {
       "section": "Heterogeneous Batch Runtime",
       "repository": "heterogeneous-batch-runtime",
       "reviewed_head": "72e8c23b143ca806f97242d917d39a4e97c0e6c3",
@@ -855,15 +871,15 @@
     {
       "section": "Newer projects",
       "repository": "replay-order-book",
-      "reviewed_head": "c68c341b81bb7a1d024be268f6f691565c174999",
+      "reviewed_head": "d8f995328a4b597eca3abf694adb9b55c4879922",
       "paths": [
         "README.md"
       ],
       "pins": [
         {
-          "url": "https://github.com/T92T1914/replay-order-book/blob/c68c341b81bb7a1d024be268f6f691565c174999/README.md",
+          "url": "https://github.com/T92T1914/replay-order-book/blob/d8f995328a4b597eca3abf694adb9b55c4879922/README.md",
           "kind": "blob",
-          "ref": "c68c341b81bb7a1d024be268f6f691565c174999",
+          "ref": "d8f995328a4b597eca3abf694adb9b55c4879922",
           "path": "README.md"
         }
       ]

@@ -148,6 +148,32 @@
           "101 requests → {0} calculations"
         ]
       }
+    },
+    {
+      "project": "Replay Order Book",
+      "repository": "replay-order-book",
+      "path": "README.md",
+      "metric": "99th percentile time from when a message was due to when the book was updated, at 600,000 messages a second, middle of six runs",
+      "value": "1,148,494.2 nanoseconds",
+      "hardware": "Ryzen 7 7800X3D on a desktop with other programs open",
+      "baseline": "None. In the same runs, 510.0 nanoseconds when counted from when the book thread took the message",
+      "evidence": [
+        "| `open-600000-tsc-q1024-cpu8-12` | 6 | response | 254.3 (239.3 to 262.1) | 1,148,494.2 (900,620.4",
+        "| `open-600000-tsc-q1024-cpu8-12` | 6 | service | 80.0 (80.0 to 90.0) | 510.0 (500.0 to 550.0)",
+        "nearly all of the response time at p99 is waiting before the book thread takes a message",
+        "In the one at 600,000 messages a second",
+        "on a desktop PC with an AMD Ryzen 7 7800X3D under Windows 11",
+        "other programs stayed open",
+        "Response time is the last minus the first"
+      ],
+      "binds": {
+        "value": [
+          "| response | 254.3 (239.3 to 262.1) | {0} (900,620.4"
+        ],
+        "baseline": [
+          "| service | 80.0 (80.0 to 90.0) | {0} (500.0 to 550.0)"
+        ]
+      }
     }
   ]
 }
