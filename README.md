@@ -51,21 +51,20 @@ In its optional image classifier, [batching](https://github.com/T92T1914/heterog
 [Project README](https://github.com/T92T1914/heterogeneous-batch-runtime/blob/72e8c23b143ca806f97242d917d39a4e97c0e6c3/README.md)
 
 The runtime has scalar, optimized CPU and optional
-CUDA paths. Installed consumers can discover compiled backends without confusing
-them with a working device. That classifier connects ONNX Runtime
+CUDA paths. That classifier connects ONNX Runtime
 through C++. Each request owns its input and output, and an obsolete result
 cannot replace the current one while its underlying work finishes. Optional
 [model batching](https://github.com/T92T1914/heterogeneous-batch-runtime/blob/72e8c23b143ca806f97242d917d39a4e97c0e6c3/docs/model-batching.md)
 processes a nonempty batch of up to eight images in one invocation while serial
 remains the default.
 
-Two host checks of masked reduction [were made faster](https://github.com/T92T1914/heterogeneous-batch-runtime/blob/72e8c23b143ca806f97242d917d39a4e97c0e6c3/docs/complete-call-results.md),
-and in one December session on the benchmark's input the same change took its median complete CUDA call
-at 1024 by 1024 from 5,952.90 to 1,842.65 microseconds in a build made with
-MSVC on Windows. The CPU stayed ahead of CUDA for that workload at that size.
+Before masked reduction starts, the host checks its input for NaN, infinity and
+sums too large to hold. Built with MSVC on Windows, those checks took most of a
+call at 1024 by 1024, so [I made both faster](https://github.com/T92T1914/heterogeneous-batch-runtime/blob/72e8c23b143ca806f97242d917d39a4e97c0e6c3/docs/complete-call-results.md).
+On December 26, 2026, on the benchmark's input, the median complete CUDA call went
+from 5,952.90 to 1,842.65 microseconds and the CPU call from 5,071.15 to 872.35.
 
-The retained inference comparisons check complete output tensors, session reuse
-and memory. Reusing the C++ session reduced repeated call cost, but the direct
+Reusing the C++ session reduced repeated call cost, but the direct
 Python CPU baseline was faster at every tested batch size in both collections.
 The CUDA followup records GPU operator placement. These results do not measure
 recognition accuracy or establish general GPU superiority. A
@@ -211,7 +210,7 @@ training mechanism, while the supported derivative boundaries remain above.
 ### MCTS Combat Engine
 
 This project uses Monte Carlo tree search to choose actions in a small combat simulator.
-On sixteen controlled modeled states at 32 simulations and a one round horizon, an optional root allocation treatment reduced mean first action reference loss by about 53.2 percent, but the later encounter comparison was inconclusive about which policy wins more often and the standard search policy remains the default.
+On sixteen controlled modeled states at 32 simulations and a one round horizon, an optional root allocation treatment reduced mean first action reference loss by about 53.2 percent, from 0.01099 to 0.00514, but the later encounter comparison was inconclusive about which policy wins more often and the standard search policy remains the default.
 [Project README](https://github.com/T92T1914/mcts-combat-engine/blob/04f6f43fbeb98593c3cff5b0a88c9885a962594d/README.md)
 
 I built this to explore how a search chooses an action when the outcome can
@@ -240,9 +239,6 @@ I also counted whether an exact solver could check the search at full depth. Of
 425 saved states, 6 fit under a cap of 1,000,000 branches, so I did not build
 the solver. The [counting record](https://github.com/T92T1914/mcts-combat-engine/blob/04f6f43fbeb98593c3cff5b0a88c9885a962594d/docs/endgame-values.md)
 keeps every count and states what the pass did not test.
-
-The useful part for me is being able to trace a choice back to its samples, its
-assumptions and the benchmark that tested it.
 
 [Explore the decisions](https://t92t1914.github.io/mcts-combat-engine/) ·
 [Read the encounter finding](https://github.com/T92T1914/mcts-combat-engine/blob/2a8d2ac354415d765542d61b195dd01baf9c475c/docs/encounter-outcomes.md) ·
@@ -302,16 +298,12 @@ This solver computes blackjack action values from the cards left in the shoe, us
 Recomputed with exact fractions on five named small shoes, 16,734 values differed by at most 4.74e-16 units of the original wager, while the default split path remains an approximation.
 [Project README](https://github.com/T92T1914/exact-blackjack-solver/blob/b429288b9327cbb6bd9d609d67b04a20b977c87a/README.md)
 
-The same hand total does not always mean the same decision when different cards
-remain. I wanted to follow that difference down to the cards left in the shoe,
+Against a dealer ten, this solver hits a 16 made of 10 and 6 and stands on one
+made of 8, 5 and 3, in six deck examples. I wanted to follow that difference down to the cards left in the shoe,
 then check the calculations with an independent simulation. The solver does this
 through explicit finite shoe models and hidden dealer information. Separate
 bounded common shoe models preserve shared depletion and combined settlement,
 with their own information and wager conventions.
-
-This project gives me a concrete way to work on dynamic programming, state
-representation and independent verification. I want someone to be able to
-inspect a result, reproduce it and see where the supported model stops.
 
 One H17 ace request, where the dealer hits soft 17, returns all four original
 action values at 82,780 states under the unchanged 100,000 state cap. This is one
@@ -353,8 +345,7 @@ the hands, and the p99 was 90 ns or less on all six, clock reads included.
   <img src="assets/explainers/solver-obscur-wide.png" alt="Two hard 16 hands against a dealer ten have different remaining card compositions and exact hit/stand expected returns. Hit 10 plus 6 and stand on 8 plus 5 plus 3. Both returns remain negative." width="900">
 </picture>
 
-The retained six deck examples hit `10 + 6` and stand on `8 + 5 + 3` against a
-dealer ten. Both expected returns remain negative. These exact hit/stand examples
+Both expected returns in the figure remain negative. Its exact hit/stand examples
 are separate from the original approximate split route.
 [Explore the project](https://t92t1914.github.io/exact-blackjack-solver/#model-route) ·
 [Source and limits](PROFILE_EXPLAINERS.md) ·
@@ -443,7 +434,7 @@ Two storms have a replay so far, El Reno and Bridge Creek and Moore. Illustratio
 ### Shipment Exception Workspace
 
 [Shipment Exception Workspace](https://github.com/T92T1914/shipment-exception-workspace) is a small React and Python application for creating, finding, inspecting, assigning and resolving synthetic shipment exceptions.
-On one declared synthetic local Windows and PostgreSQL workload, all 5,400 measured requests completed correctly across 24 fresh state replicates.
+On November 1, 2026, on one declared synthetic local Windows and PostgreSQL workload, all 5,400 measured requests completed correctly across 24 fresh state replicates.
 [Project README](https://github.com/T92T1914/shipment-exception-workspace/blob/4926dbc01d19ac2c1144c102bca3d5884b964e4e/README.md)
 
 The application is built with React and TypeScript, FastAPI and
@@ -523,7 +514,7 @@ use synthetic records. There is no carrier integration or production deployment.
 Casey assignment commits version 3, its history event and saved response together.
 When that reply is lost, a still authorized retry with the original key and body
 recovers the saved response without another event. Later resolution reaches
-version 4. This conceptual explanation follows the installed walkthrough.
+version 4. It follows the installed walkthrough.
 [Explore the project](https://t92t1914.github.io/shipment-exception-workspace/) ·
 [Source and limits](PROFILE_EXPLAINERS.md) ·
 [Full size infographic](assets/explainers/shipment-obscur-wide.png)
@@ -600,8 +591,9 @@ where the simpler last observation baseline won.
 In a gated worker experiment, 101 requests led to two calculations, with 99 waiting requests replaced and one obsolete result rejected.
 [Project README](https://github.com/T92T1914/adaptive-timing-engine/blob/5c56c000ced1c85503daa8f60db38cee0b483860/README.md)
 
-I use it to study what happens when new work arrives before the old calculation
-finishes.
+In the worker example, request 0 is still being calculated when requests 1 to 100
+arrive. Only the newest of them waits. The late answer to 0 is rejected, then 100
+is calculated and adopted at revision 101.
 
 An
 [installed consumer](https://github.com/T92T1914/adaptive-timing-engine/blob/9cadd27c8c72f07c371c54525671c0254a160f20/docs/revision-file.md)
@@ -637,8 +629,7 @@ human behavior.
 </picture>
 
 A newer request can replace waiting work without claiming that an older running
-calculation has stopped. The retained worker example computes payloads `0` and
-`100`, rejects the obsolete result and retains payload `100` at revision `101`.
+calculation has stopped.
 [Explore the project](https://t92t1914.github.io/adaptive-timing-engine/) ·
 [Source and limits](PROFILE_EXPLAINERS.md) ·
 [Full size infographic](assets/explainers/adaptive-obscur-wide.png)
@@ -705,9 +696,9 @@ establish native installation, restart persistence or complete host compatibilit
 ## How I approach the work
 
 I keep examples, tests, measurements and design notes close to the code because
-I want to understand the decisions and be able to explain them. Sometimes the
-useful result is an improvement. Sometimes the simpler approach wins or the
-evidence does not settle the question.
+I want to understand the decisions and be able to explain them. In my
+freight replay on first releases, the last BTS value missed by 1.551 points on
+average and my model by 1.878.
 
 These projects matter to me outside a job search. They are not claims of
 deployment in a live logistics or emergency operation.
