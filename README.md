@@ -24,7 +24,7 @@ differ. Each project section says more about its result.
 
 | Project | Metric | Value | Hardware | Baseline | Results |
 | --- | --- | --- | --- | --- | --- |
-| Heterogeneous Batch Runtime | Median complete call, SYCL against CUDA, in nine conditions of two runs | median 0.7 to 11.3 percent lower, yet slower in 34 to 60 of 120 pairs | RTX 4090 under WSL, working desktop | The CUDA complete call | [file](https://github.com/T92T1914/heterogeneous-batch-runtime/blob/44ffac5bbc03b4550b65a7f38f80d1b12a273bb3/docs/sycl-cuda-results.md) |
+| Heterogeneous Batch Runtime | Median complete masked reduction at 1024 by 1024 on the CPU, on the benchmark's input | 872.35 microseconds, after two host checks were made faster | Ryzen 7 7800X3D on a working desktop, up to two threads, built with MSVC on Windows | 5,071.15 microseconds, before the change | [file](https://github.com/T92T1914/heterogeneous-batch-runtime/blob/72e8c23b143ca806f97242d917d39a4e97c0e6c3/docs/complete-call-results.md) |
 | Ragged Pooling for PyTorch | Predictions on timing, admission share and output numbers that held, committed before the run | 66 of 73 | RTX 4090 | None, a count of predictions | [file](https://github.com/T92T1914/ragged-pool/blob/95dbbc68126f5f8c94c68aaf74b3d59109dede26/cuda/COMPLETE_CALL.md) |
 | MCTS Combat Engine | Mean first action reference loss with optional sequential halving, 32 simulations, sixteen modeled states | down 53.2184 percent | Not a timing | Standard UCT, which stays the default | [file](https://github.com/T92T1914/mcts-combat-engine/blob/04f6f43fbeb98593c3cff5b0a88c9885a962594d/docs/root-allocation.md) |
 | Exact Blackjack Solver | Largest floating point error over 16,734 values on five small shoes | 4.74e-16 wager units | Not a timing | Exact fractions | [file](https://github.com/T92T1914/exact-blackjack-solver/blob/b429288b9327cbb6bd9d609d67b04a20b977c87a/docs/rational-cross-check.md) |
@@ -46,37 +46,42 @@ differ. Each project section says more about its result.
 ### Heterogeneous Batch Runtime
 
 My main systems project is a C++20 runtime that compares three numerical workloads across CPU and GPU execution.
-In its optional image classifier, [batching](https://github.com/T92T1914/heterogeneous-batch-runtime/blob/5d51afd321fc56e1e316ec3ce202d03cd6279146/docs/batching-results.md) reduced complete request cost for two and eight images within each provider, but the CPU stayed faster in every tested batch and the one image CPU result was inconclusive.
-[Project README](https://github.com/T92T1914/heterogeneous-batch-runtime/blob/44ffac5bbc03b4550b65a7f38f80d1b12a273bb3/README.md)
+In its optional image classifier, [batching](https://github.com/T92T1914/heterogeneous-batch-runtime/blob/72e8c23b143ca806f97242d917d39a4e97c0e6c3/docs/batching-results.md) reduced complete request cost for two and eight images within each provider, but the CPU stayed faster in every tested batch and the one image CPU result was inconclusive.
+[Project README](https://github.com/T92T1914/heterogeneous-batch-runtime/blob/72e8c23b143ca806f97242d917d39a4e97c0e6c3/README.md)
 
 The runtime has scalar, optimized CPU and optional
 CUDA paths. Installed consumers can discover compiled backends without confusing
 them with a working device. That classifier connects ONNX Runtime
 through C++. Each request owns its input and output, and an obsolete result
 cannot replace the current one while its underlying work finishes. Optional
-[model batching](https://github.com/T92T1914/heterogeneous-batch-runtime/blob/5d51afd321fc56e1e316ec3ce202d03cd6279146/docs/model-batching.md)
+[model batching](https://github.com/T92T1914/heterogeneous-batch-runtime/blob/72e8c23b143ca806f97242d917d39a4e97c0e6c3/docs/model-batching.md)
 processes a nonempty batch of up to eight images in one invocation while serial
 remains the default.
+
+Two host checks of masked reduction [were made faster](https://github.com/T92T1914/heterogeneous-batch-runtime/blob/72e8c23b143ca806f97242d917d39a4e97c0e6c3/docs/complete-call-results.md),
+and in one December session on the benchmark's input the same change took its median complete CUDA call
+at 1024 by 1024 from 5,952.90 to 1,842.65 microseconds in a build made with
+MSVC on Windows. The CPU stayed ahead of CUDA for that workload at that size.
 
 The retained inference comparisons check complete output tensors, session reuse
 and memory. Reusing the C++ session reduced repeated call cost, but the direct
 Python CPU baseline was faster at every tested batch size in both collections.
 The CUDA followup records GPU operator placement. These results do not measure
 recognition accuracy or establish general GPU superiority. A
-[transfer and fixed cost model](https://github.com/T92T1914/heterogeneous-batch-runtime/blob/aa7fcafe5dde9f33707e0c1029a8bd67bc9ec240/docs/cost-model.md)
+[transfer and fixed cost model](https://github.com/T92T1914/heterogeneous-batch-runtime/blob/72e8c23b143ca806f97242d917d39a4e97c0e6c3/docs/cost-model.md)
 fits the retained CUDA calls on two image sizes and tests each fit on the third.
 It predicts the large uploads within 14%, but it misses most of the smallest
 copies by 40% or more and overshoots the large stencil download by 84%. One
 fixed cost and one rate per byte cannot describe the complete calls of all three
 workloads, and its worst complete call miss is 50%. The project keeps every miss.
-A [forecast committed before a second CUDA run at PCIe generation 4](https://github.com/T92T1914/heterogeneous-batch-runtime/blob/bd29ccd4e08adb55ff06f0d042f38a074b8d2185/docs/cuda-gen4-results.md)
+A [forecast committed before a second CUDA run at PCIe generation 4](https://github.com/T92T1914/heterogeneous-batch-runtime/blob/72e8c23b143ca806f97242d917d39a4e97c0e6c3/docs/cuda-gen4-results.md)
 predicted the uploads better with its terms per byte scaled by the ratio the
 two pinned input runs measured, and 53 of its 108 predictions missed by more than 25%.
 GPU sanitizer and hardware counter acceptance remain open. HIP is not implemented.
-An optional [SYCL backend](https://github.com/T92T1914/heterogeneous-batch-runtime/blob/23de9b31fa89956fe2e8c278dcd601d656772424/docs/sycl.md)
+An optional [SYCL backend](https://github.com/T92T1914/heterogeneous-batch-runtime/blob/72e8c23b143ca806f97242d917d39a4e97c0e6c3/docs/sycl.md)
 runs all three workloads on the RTX 4090 through the oneAPI CUDA backend, checked
 against the scalar reference there, and its tests measure no time. A separate
-[timing comparison](https://github.com/T92T1914/heterogeneous-batch-runtime/blob/cd42a3f0039c5a66f489430baeeaf8888ee4f6ef/docs/sycl-cuda-results.md),
+[timing comparison](https://github.com/T92T1914/heterogeneous-batch-runtime/blob/72e8c23b143ca806f97242d917d39a4e97c0e6c3/docs/sycl-cuda-results.md),
 measured on a working desktop with its load stated, found the SYCL complete call's
 median 0.7 to 11.3 percent below the CUDA call's in all nine conditions of two
 runs. In each condition SYCL was slower in 34 to 60 of the 120 back to back pairs.
@@ -84,9 +89,9 @@ A hosted workflow only builds it. Every run was on NVIDIA hardware, so no second
 vendor is shown.
 
 [Explore the project](https://t92t1914.github.io/heterogeneous-batch-runtime/) ·
-[Read the CPU comparison](https://github.com/T92T1914/heterogeneous-batch-runtime/blob/e9346dac005e8dc4558b029cd813e260dce0236a/docs/inference-results.md) ·
-[Read the CUDA followup](https://github.com/T92T1914/heterogeneous-batch-runtime/blob/e9346dac005e8dc4558b029cd813e260dce0236a/docs/inference-cuda-results.md) ·
-[Inspect the backend contract](https://github.com/T92T1914/heterogeneous-batch-runtime/blob/e9346dac005e8dc4558b029cd813e260dce0236a/docs/backend-discovery.md)
+[Read the CPU comparison](https://github.com/T92T1914/heterogeneous-batch-runtime/blob/72e8c23b143ca806f97242d917d39a4e97c0e6c3/docs/inference-results.md) ·
+[Read the CUDA followup](https://github.com/T92T1914/heterogeneous-batch-runtime/blob/72e8c23b143ca806f97242d917d39a4e97c0e6c3/docs/inference-cuda-results.md) ·
+[Inspect the backend contract](https://github.com/T92T1914/heterogeneous-batch-runtime/blob/72e8c23b143ca806f97242d917d39a4e97c0e6c3/docs/backend-discovery.md)
 
 <picture>
   <source media="(max-width: 680px)" srcset="assets/explainers/runtime-obscur-narrow.png">
@@ -94,7 +99,7 @@ vendor is shown.
 </picture>
 
 The figure plots the nine conditions of the SYCL and CUDA
-[timing comparison](https://github.com/T92T1914/heterogeneous-batch-runtime/blob/cd42a3f0039c5a66f489430baeeaf8888ee4f6ef/docs/sycl-cuda-results.md)
+[timing comparison](https://github.com/T92T1914/heterogeneous-batch-runtime/blob/72e8c23b143ca806f97242d917d39a4e97c0e6c3/docs/sycl-cuda-results.md)
 named above, with the first run as a hollow dot and the second as a filled one.
 It was made from that page's tables of medians and adds no new timing.
 [Explore the project](https://t92t1914.github.io/heterogeneous-batch-runtime/) ·

@@ -6,22 +6,25 @@
     {
       "project": "Heterogeneous Batch Runtime",
       "repository": "heterogeneous-batch-runtime",
-      "path": "docs/sycl-cuda-results.md",
-      "metric": "Median complete call, SYCL against CUDA, in nine conditions of two runs",
-      "value": "median 0.7 to 11.3 percent lower, yet slower in 34 to 60 of 120 pairs",
-      "hardware": "RTX 4090 under WSL, working desktop",
-      "baseline": "The CUDA complete call",
+      "path": "docs/complete-call-results.md",
+      "metric": "Median complete masked reduction at 1024 by 1024 on the CPU, on the benchmark's input",
+      "value": "872.35 microseconds, after two host checks were made faster",
+      "hardware": "Ryzen 7 7800X3D on a working desktop, up to two threads, built with MSVC on Windows",
+      "baseline": "5,071.15 microseconds, before the change",
       "evidence": [
-        "The gap was between 0.7 and 11.3 percent of the CUDA median.",
-        "all three workloads at all three image sizes",
-        "# SYCL and CUDA on one RTX 4090, measured on a working desktop",
-        "between 34 and 60 of the 120 back to back pairs had SYCL slower than CUDA",
-        "on one card under WSL"
+        "A complete masked reduction at 1024 by 1024 fell from 5,071.15 to 872.35 us on the CPU",
+        "The processor was an AMD Ryzen 7 7800X3D 8-Core Processor",
+        "The CPU calls run on up to two threads.",
+        "The computer was a working desktop",
+        "No complete call was timed on an input the checks reject",
+        "Both were made by MSVC 19.44.35228.0"
       ],
       "binds": {
         "value": [
-          "between {0} and {1} percent of the CUDA median",
-          "between {2} and {3} of the {4} back to back pairs had SYCL slower than CUDA"
+          "fell from 5,071.15 to {0} us on the CPU"
+        ],
+        "baseline": [
+          "fell from {0} to 872.35 us on the CPU"
         ]
       }
     },

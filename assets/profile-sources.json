@@ -7,17 +7,17 @@
     {
       "section": "Measured results",
       "repository": "heterogeneous-batch-runtime",
-      "reviewed_head": "44ffac5bbc03b4550b65a7f38f80d1b12a273bb3",
+      "reviewed_head": "72e8c23b143ca806f97242d917d39a4e97c0e6c3",
       "paths": [
         "README.md",
-        "docs/sycl-cuda-results.md"
+        "docs/complete-call-results.md"
       ],
       "pins": [
         {
-          "url": "https://github.com/T92T1914/heterogeneous-batch-runtime/blob/44ffac5bbc03b4550b65a7f38f80d1b12a273bb3/docs/sycl-cuda-results.md",
+          "url": "https://github.com/T92T1914/heterogeneous-batch-runtime/blob/72e8c23b143ca806f97242d917d39a4e97c0e6c3/docs/complete-call-results.md",
           "kind": "blob",
-          "ref": "44ffac5bbc03b4550b65a7f38f80d1b12a273bb3",
-          "path": "docs/sycl-cuda-results.md"
+          "ref": "72e8c23b143ca806f97242d917d39a4e97c0e6c3",
+          "path": "docs/complete-call-results.md"
         }
       ]
     },
@@ -124,11 +124,12 @@
     {
       "section": "Heterogeneous Batch Runtime",
       "repository": "heterogeneous-batch-runtime",
-      "reviewed_head": "44ffac5bbc03b4550b65a7f38f80d1b12a273bb3",
+      "reviewed_head": "72e8c23b143ca806f97242d917d39a4e97c0e6c3",
       "paths": [
         "README.md",
         "docs/backend-discovery.md",
         "docs/batching-results.md",
+        "docs/complete-call-results.md",
         "docs/cost-model.md",
         "docs/cuda-gen4-results.md",
         "docs/inference-cuda-results.md",
@@ -139,63 +140,69 @@
       ],
       "pins": [
         {
-          "url": "https://github.com/T92T1914/heterogeneous-batch-runtime/blob/5d51afd321fc56e1e316ec3ce202d03cd6279146/docs/batching-results.md",
+          "url": "https://github.com/T92T1914/heterogeneous-batch-runtime/blob/72e8c23b143ca806f97242d917d39a4e97c0e6c3/docs/batching-results.md",
           "kind": "blob",
-          "ref": "5d51afd321fc56e1e316ec3ce202d03cd6279146",
+          "ref": "72e8c23b143ca806f97242d917d39a4e97c0e6c3",
           "path": "docs/batching-results.md"
         },
         {
-          "url": "https://github.com/T92T1914/heterogeneous-batch-runtime/blob/44ffac5bbc03b4550b65a7f38f80d1b12a273bb3/README.md",
+          "url": "https://github.com/T92T1914/heterogeneous-batch-runtime/blob/72e8c23b143ca806f97242d917d39a4e97c0e6c3/README.md",
           "kind": "blob",
-          "ref": "44ffac5bbc03b4550b65a7f38f80d1b12a273bb3",
+          "ref": "72e8c23b143ca806f97242d917d39a4e97c0e6c3",
           "path": "README.md"
         },
         {
-          "url": "https://github.com/T92T1914/heterogeneous-batch-runtime/blob/5d51afd321fc56e1e316ec3ce202d03cd6279146/docs/model-batching.md",
+          "url": "https://github.com/T92T1914/heterogeneous-batch-runtime/blob/72e8c23b143ca806f97242d917d39a4e97c0e6c3/docs/model-batching.md",
           "kind": "blob",
-          "ref": "5d51afd321fc56e1e316ec3ce202d03cd6279146",
+          "ref": "72e8c23b143ca806f97242d917d39a4e97c0e6c3",
           "path": "docs/model-batching.md"
         },
         {
-          "url": "https://github.com/T92T1914/heterogeneous-batch-runtime/blob/aa7fcafe5dde9f33707e0c1029a8bd67bc9ec240/docs/cost-model.md",
+          "url": "https://github.com/T92T1914/heterogeneous-batch-runtime/blob/72e8c23b143ca806f97242d917d39a4e97c0e6c3/docs/complete-call-results.md",
           "kind": "blob",
-          "ref": "aa7fcafe5dde9f33707e0c1029a8bd67bc9ec240",
+          "ref": "72e8c23b143ca806f97242d917d39a4e97c0e6c3",
+          "path": "docs/complete-call-results.md"
+        },
+        {
+          "url": "https://github.com/T92T1914/heterogeneous-batch-runtime/blob/72e8c23b143ca806f97242d917d39a4e97c0e6c3/docs/cost-model.md",
+          "kind": "blob",
+          "ref": "72e8c23b143ca806f97242d917d39a4e97c0e6c3",
           "path": "docs/cost-model.md"
         },
         {
-          "url": "https://github.com/T92T1914/heterogeneous-batch-runtime/blob/bd29ccd4e08adb55ff06f0d042f38a074b8d2185/docs/cuda-gen4-results.md",
+          "url": "https://github.com/T92T1914/heterogeneous-batch-runtime/blob/72e8c23b143ca806f97242d917d39a4e97c0e6c3/docs/cuda-gen4-results.md",
           "kind": "blob",
-          "ref": "bd29ccd4e08adb55ff06f0d042f38a074b8d2185",
+          "ref": "72e8c23b143ca806f97242d917d39a4e97c0e6c3",
           "path": "docs/cuda-gen4-results.md"
         },
         {
-          "url": "https://github.com/T92T1914/heterogeneous-batch-runtime/blob/23de9b31fa89956fe2e8c278dcd601d656772424/docs/sycl.md",
+          "url": "https://github.com/T92T1914/heterogeneous-batch-runtime/blob/72e8c23b143ca806f97242d917d39a4e97c0e6c3/docs/sycl.md",
           "kind": "blob",
-          "ref": "23de9b31fa89956fe2e8c278dcd601d656772424",
+          "ref": "72e8c23b143ca806f97242d917d39a4e97c0e6c3",
           "path": "docs/sycl.md"
         },
         {
-          "url": "https://github.com/T92T1914/heterogeneous-batch-runtime/blob/cd42a3f0039c5a66f489430baeeaf8888ee4f6ef/docs/sycl-cuda-results.md",
+          "url": "https://github.com/T92T1914/heterogeneous-batch-runtime/blob/72e8c23b143ca806f97242d917d39a4e97c0e6c3/docs/sycl-cuda-results.md",
           "kind": "blob",
-          "ref": "cd42a3f0039c5a66f489430baeeaf8888ee4f6ef",
+          "ref": "72e8c23b143ca806f97242d917d39a4e97c0e6c3",
           "path": "docs/sycl-cuda-results.md"
         },
         {
-          "url": "https://github.com/T92T1914/heterogeneous-batch-runtime/blob/e9346dac005e8dc4558b029cd813e260dce0236a/docs/inference-results.md",
+          "url": "https://github.com/T92T1914/heterogeneous-batch-runtime/blob/72e8c23b143ca806f97242d917d39a4e97c0e6c3/docs/inference-results.md",
           "kind": "blob",
-          "ref": "e9346dac005e8dc4558b029cd813e260dce0236a",
+          "ref": "72e8c23b143ca806f97242d917d39a4e97c0e6c3",
           "path": "docs/inference-results.md"
         },
         {
-          "url": "https://github.com/T92T1914/heterogeneous-batch-runtime/blob/e9346dac005e8dc4558b029cd813e260dce0236a/docs/inference-cuda-results.md",
+          "url": "https://github.com/T92T1914/heterogeneous-batch-runtime/blob/72e8c23b143ca806f97242d917d39a4e97c0e6c3/docs/inference-cuda-results.md",
           "kind": "blob",
-          "ref": "e9346dac005e8dc4558b029cd813e260dce0236a",
+          "ref": "72e8c23b143ca806f97242d917d39a4e97c0e6c3",
           "path": "docs/inference-cuda-results.md"
         },
         {
-          "url": "https://github.com/T92T1914/heterogeneous-batch-runtime/blob/e9346dac005e8dc4558b029cd813e260dce0236a/docs/backend-discovery.md",
+          "url": "https://github.com/T92T1914/heterogeneous-batch-runtime/blob/72e8c23b143ca806f97242d917d39a4e97c0e6c3/docs/backend-discovery.md",
           "kind": "blob",
-          "ref": "e9346dac005e8dc4558b029cd813e260dce0236a",
+          "ref": "72e8c23b143ca806f97242d917d39a4e97c0e6c3",
           "path": "docs/backend-discovery.md"
         }
       ]
