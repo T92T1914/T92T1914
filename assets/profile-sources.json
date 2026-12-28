@@ -518,6 +518,7 @@
       "reviewed_head": "1a8f551a8c18f8261859141685a7c66127166374",
       "paths": [
         "README.md",
+        "docs/bridge-creek-moore-radar-track.md",
         "docs/el-reno-funnel-estimate.md"
       ],
       "pins": [
@@ -532,6 +533,12 @@
           "kind": "blob",
           "ref": "648b6bf",
           "path": "docs/el-reno-funnel-estimate.md"
+        },
+        {
+          "url": "https://github.com/T92T1914/tornado-atlas/blob/1a8f551a8c18f8261859141685a7c66127166374/docs/bridge-creek-moore-radar-track.md",
+          "kind": "blob",
+          "ref": "1a8f551a8c18f8261859141685a7c66127166374",
+          "path": "docs/bridge-creek-moore-radar-track.md"
         }
       ]
     },
